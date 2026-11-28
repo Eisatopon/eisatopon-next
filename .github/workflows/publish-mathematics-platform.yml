@@ -71,12 +71,16 @@ jobs:
           routes.extend(f"grade/{grade['id']}" for grade in grades)
           routes.extend(f"lesson/{lesson['id']}" for lesson in lessons)
 
+          created = 0
           for route in routes:
               destination = target / route
               destination.mkdir(parents=True, exist_ok=True)
-              shutil.copy2(index, destination / "index.html")
+              # Keep the SEO pages the platform build already prerendered.
+              if not (destination / "index.html").exists():
+                  shutil.copy2(index, destination / "index.html")
+                  created += 1
 
-          print(f"Created {len(routes)} direct-link fallback pages.")
+          print(f"Created {created} direct-link fallback pages.")
           PY
 
       - name: Commit and push
