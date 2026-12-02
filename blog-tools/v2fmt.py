@@ -26,3 +26,20 @@ def block(cat,statement_html,statement_txt,hint,answers=None,answer_html=None,ki
     out.append('</div>')
     if answers: out.append(SCRIPT)
     return '\n'.join(out)
+
+def article(kind_label,body_html,info=None,links=None,source=None):
+    """Επιμελημένη μορφή για αναρτήσεις που δεν είναι γρίφοι (ανακοινώσεις, άρθρα, διαλέξεις)."""
+    c,t=GREY
+    out=[f'<div class="eis-v2 eis-article" style="--c:{c}">',
+     f'<span style="display:inline-block;background:{c};color:#fff;font:700 12.5px/1 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin:4px 0 12px;">{kind_label}</span>']
+    if info:
+        rows=''.join(f'<div style="margin:2px 0;"><b>{k}:</b> {v}</div>' for k,v in info)
+        out.append(f'<div style="background:{t};border-left:5px solid {c};border-radius:10px;padding:12px 18px;margin:0 0 16px;text-align:left;">{rows}</div>')
+    out.append(f'<section style="text-align:left;margin:0 0 16px;">{body_html}</section>')
+    if links:
+        btns=''.join(f'<a href="{u}" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;font:700 15px Arial,sans-serif;color:#fff;background:#1d5fbf;border-radius:8px;padding:10px 16px;margin:4px 6px 4px 0;">{n}</a>' for n,u in links)
+        out.append(f'<div style="border:1px solid #d6dde4;border-radius:10px;padding:12px 16px;margin:0 0 14px;text-align:left;"><b style="display:block;margin-bottom:6px;">🔗 Σύνδεσμοι</b>{btns}</div>')
+    if source:
+        out.append(f'<p style="font-size:14px;color:#5b6b7a;text-align:left;margin:6px 0 0;"><i>{source}</i></p>')
+    out.append('</div>')
+    return '\n'.join(out)
