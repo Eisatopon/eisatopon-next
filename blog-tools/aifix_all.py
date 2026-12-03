@@ -27,7 +27,7 @@ if __name__=='__main__':
     print('live',len(posts),'to fix',len(todo))
     json.dump([(p['id'],o,t) for p,_,o,t in todo],open('/tmp/claude-0/sp/aifix_plan.json','w'),ensure_ascii=False)
     if mode=='apply':
-        bk='/home/user/eisatopon-next/blog-tools/aifix-backup'; os.makedirs(bk,exist_ok=True)
+        bk='/home/user/work/aifix-backup'; os.makedirs(bk,exist_ok=True)
         done=0
         for p,new,_,_ in todo:
             f=f'{bk}/{p["id"]}.json'
