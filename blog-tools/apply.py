@@ -20,7 +20,8 @@ for pid in ids:
         if mode=='apply':
             r=bl.patch(pid,d); assert r['status']=='LIVE',r['status']; urls.append(r['url'])
     else:
-        json.dump(cur,open(f'/home/user/eisatopon-next/blog-tools/removed-posts/{pid}.json','w'),ensure_ascii=False)
+        rp=f'/home/user/eisatopon-next/blog-tools/removed-posts/{pid}.json'
+        if not os.path.exists(rp): json.dump(cur,open(rp,'w'),ensure_ascii=False)
         print(pid,'DRAFT',cur['title'][:50],cur['status'])
         if mode=='apply' and cur['status']=='LIVE': print(' ->',bl.revert(pid).get('status'))
 json.dump(urls,open(f'{D}/urls.json','w'))
