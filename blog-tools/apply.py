@@ -4,6 +4,8 @@ n=sys.argv[1]; mode=sys.argv[2] if len(sys.argv)>2 else 'dry'
 D=f'/home/user/eisatopon-next/blog-tools/batches/b{n}'
 ids=open(f'{D}/ids.txt').read().split()
 new=json.load(open(f'{D}/new-content.json'))
+from checkbatch import check
+_b=check(f'{D}/new-content.json'); assert not _b,_b
 urls=[]
 for pid in ids:
     cur=bl.get(pid)
