@@ -5,7 +5,7 @@ const fs=require('fs');const urls=JSON.parse(fs.readFileSync(process.argv[2]));c
 let i=0;for(const u of urls){i++;
  try{await p.goto(u+'?m=1&x='+Date.now(),{waitUntil:'networkidle',timeout:60000});}catch(e){}
  await p.waitForTimeout(3500);
- const el=await p.$('.eis-v2'); if(!el){console.log(i,'NO BLOCK',u);continue}
+ const el=await p.$(process.env.SEL||'.eis-v2'); if(!el){console.log(i,'NO BLOCK',u);continue}
  const txt=await el.evaluate(e=>{const c=e.cloneNode(true);c.querySelectorAll('script,style,mjx-container,.MathJax,mjx-assistive-mml').forEach(x=>x.remove());return c.textContent});
  const raw=(txt.match(/\$[^$\n]{0,40}|\\(frac|cdot|lt|gt|le|ge|sqrt|times|dots)\b/g)||[]);
  const broken=await el.evaluate(e=>[...e.querySelectorAll('img')].filter(im=>!im.complete||im.naturalWidth===0).length);
