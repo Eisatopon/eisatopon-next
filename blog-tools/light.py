@@ -2,10 +2,23 @@
 import re,html
 WRAP='<article style="color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;">'
 OK_HOSTS=('eisatopon','blogger.googleusercontent','bp.blogspot','chatgpt.com','claude.ai')
+TRUSTED=('wikipedia.org','wikimedia.org','wolfram.com','ams.org','maa.org','cms.math.ca','arxiv.org','jstor.org','mathematica.gr','hms.gr',
+ 'imo-official.org','amnh.org','nasa.gov','sciencedirect.com','nih.gov','quantamagazine.org','cut-the-knot.org','artofproblemsolving.com',
+ 'oeis.org','st-andrews.ac.uk','nature.com','springer.com','britannica.com','geogebra.org','futilitycloset.com','visitmath.eu','ukmt.org.uk',
+ 'plus.maths.org','nrich.maths.org','maths.org','scientificamerican.com','newscientist.com','theguardian.com','nytimes.com','bbc.co.uk','bbc.com',
+ 'youtube.com','youtu.be','ted.com','numberphile.com','cambridge.org','oup.com','wiley.com','tandfonline.com','sciencemag.org','science.org',
+ 'cmi.ac.in','claymath.org','mathunion.org','simonsfoundation.org','ias.edu','ekt.gr','uoa.gr','auth.gr','ntua.gr','uoc.gr','upatras.gr','minedu.gov.gr','iep.edu.gr',
+ 'archive.org','gutenberg.org','khanacademy.org','brilliant.org','desmos.com','mathsisfun.com','mathigon.org','smithsonianmag.com','phys.org','sciencedaily.com','eso.org','esa.int')
+def trusted(u):
+    h=u.split('/')[2].lower().split(':')[0]
+    return any(h==t or h.endswith('.'+t) for t in TRUSTED) or h.endswith(('.edu','.gov','.ac.uk','.edu.gr'))
 def _clean_html(h):
     def unlink(m):
         u,t=m.group(1),m.group(2)
         if any(o in u for o in OK_HOSTS): return m.group(0)
+        if trusted(u):
+            a=re.sub(r'\s(target|rel)="[^"]*"','',m.group(0).split('>',1)[0])
+            return a+' target="_blank" rel="nofollow noopener">'+t+'</a>'
         host=re.sub(r'^www\.','',u.split('/')[2])
         if re.sub(r'<[^>]+>|\s','',t).lower() in ('πηγή','πηγη','εδώ','εδω','link','here','σύνδεσμος',''): return 'Πηγή: '+host
         return t
@@ -43,4 +56,4 @@ def build(content,title,desc,alts=None):
 def audit(c):
     imgs=re.findall(r'<img[^>]*>',c)
     return dict(weakalt=[i for i,t in enumerate(imgs) if not re.search(r'alt="[^"]{25,}"',t)],
-        ext=[h for h in re.findall(r'href="(https?://[^"]+)"',c) if not any(o in h for o in OK_HOSTS)],nbsp=c.count('&nbsp;'),blog='blog' in re.sub(r'(src|href)="[^"]*"','',c).lower())
+        ext=[h for h in re.findall(r'href="(https?://[^"]+)"',c) if not any(o in h for o in OK_HOSTS) and not trusted(h)],nbsp=c.count('&nbsp;'),blog='blog' in re.sub(r'(src|href)="[^"]*"','',c).lower())
