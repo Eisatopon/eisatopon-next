@@ -24,8 +24,8 @@ T={
 FIX={
 '6241637889228341392':[('Καλείσθε να βρείτε πως','Καλείστε να βρείτε πώς')],
 '8869170597890976384':[(r'Αν <img[^>]*fa868488[^>]*/>','Αν $AT$'),(r'να δείξετε ότι <img[^>]*4e76f786[^>]*/>','να δείξετε ότι $$AB^2+AC^2=4AT^2.$$')],
-'7488237163175978505':[(r'(<div style="text-align: left;" trbidi="on">|<div dir="ltr" style="text-align: left;" trbidi="on">)',r'\1<p style="text-align:left;"><b>Θεώρημα του Brahmagupta.</b> Αν ένα εγγεγραμμένο τετράπλευρο $ABCD$ έχει κάθετες διαγωνίους που τέμνονται στο $M$, τότε η κάθετη από το $M$ σε μία πλευρά, π.χ. η $ME\\perp BC$, προεκτεινόμενη διχοτομεί την απέναντι πλευρά: $AF=FD$.</p>')],
-'6786870993025946309':[(r'(<article[^>]*>\s*)',r'\1<p style="text-align:left;"><b>Θεώρημα του Brianchon.</b> Αν οι έξι πλευρές ενός εξαγώνου $ABCDEF$ εφάπτονται σε μια κωνική τομή (κύκλο, έλλειψη, παραβολή ή υπερβολή), τότε οι τρεις κύριες διαγώνιοί του $AD$, $BE$ και $CF$ διέρχονται από το ίδιο σημείο. Είναι το δυϊκό του θεωρήματος του Pascal.</p>'),(r'<a href="https://en.wikipedia.org/wiki/Brianchon%27s_theorem">Brianchon\'s Theorem</a>','')],
+'7488237163175978505':[(r'(<div style="text-align: left;" trbidi="on">|<div dir="ltr" style="text-align: left;" trbidi="on">)',r'\1<p style="text-align:left;margin:0 0 4px;"><b>Θεώρημα του Brahmagupta</b></p><p style="text-align:left;">Αν ένα εγγεγραμμένο τετράπλευρο $ABCD$ έχει κάθετες διαγωνίους που τέμνονται στο $M$, τότε η κάθετη από το $M$ σε μία πλευρά, π.χ. η $ME\\perp BC$, προεκτεινόμενη διχοτομεί την απέναντι πλευρά: $AF=FD$.</p>')],
+'6786870993025946309':[(r'(<article[^>]*>\s*)',r'\1<p style="text-align:left;margin:0 0 4px;"><b>Θεώρημα του Brianchon</b></p><p style="text-align:left;">Αν οι έξι πλευρές ενός εξαγώνου $ABCDEF$ εφάπτονται σε μια κωνική τομή (κύκλο, έλλειψη, παραβολή ή υπερβολή), τότε οι τρεις κύριες διαγώνιοί του $AD$, $BE$ και $CF$ διέρχονται από το ίδιο σημείο. Είναι το δυϊκό του θεωρήματος του Pascal.</p>'),(r'<a href="https://en.wikipedia.org/wiki/Brianchon%27s_theorem">Brianchon\'s Theorem</a>','')],
 }
 out={}
 for pid,(title,desc,alts) in T.items():
