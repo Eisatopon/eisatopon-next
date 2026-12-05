@@ -56,4 +56,4 @@ def build(content,title,desc,alts=None):
 def audit(c):
     imgs=re.findall(r'<img[^>]*>',c)
     return dict(weakalt=[i for i,t in enumerate(imgs) if not re.search(r'alt="[^"]{25,}"',t)],
-        ext=[h for h in re.findall(r'href="(https?://[^"]+)"',c) if not any(o in h for o in OK_HOSTS) and not trusted(h)],nbsp=c.count('&nbsp;'),blog='blog' in re.sub(r'(src|href)="[^"]*"','',c).lower())
+        ext=[h for h in re.findall(r'href="(https?://[^"]+)"',c) if not any(o in h for o in OK_HOSTS) and not trusted(h)],nbsp=c.count('&nbsp;'),blog='blog' in re.sub(r'(src|href)="[^"]*"|<!--.*?-->','',c,flags=re.S).lower())
