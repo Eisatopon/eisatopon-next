@@ -28,10 +28,10 @@ for (x,y),l,c in [(P,'(a, b)',BLUE),(A,'(a − b, a)',RED),(B,'(a, b − a)',RED
 S['k10']=card(b,title='Επιτρεπτά τμήματα από το σημείο (a, b)')
 # 13 μηχανή συνάρτησης
 b=''
-items=[('x',None),('μουμπ',1),('μουμπ',1),('3|x| − 4',None)]
+items=[('x',None),('f',1),('f',1),('3|x| − 4',None)]
 xs=[70,260,480,715]
 for (l,box),x in zip(items,xs):
-    if box: b+=f'<rect x="{x-85}" y="180" width="170" height="100" rx="16" fill="{BLUE}"/>'+txt(x,240,l,30,'#fff',True)
+    if box: b+=f'<rect x="{x-85}" y="180" width="170" height="100" rx="16" fill="{BLUE}"/>'+txt(x,242,l,40,'#fff',True)
     else: b+=txt(x,242,l,32,ORANGE if 'x|' in l else INK,True)
 for x1,x2 in [(95,160),(350,380),(570,600)]:
     b+=f'<line x1="{x1}" y1="230" x2="{x2}" y2="230" stroke="{INK}" stroke-width="4"/><polygon points="{x2},220 {x2+14},230 {x2},240" fill="{INK}"/>'
