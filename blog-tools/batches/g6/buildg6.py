@@ -56,8 +56,10 @@ T=[
 ALT={14:{0:'Ορθογώνιο ABCD με τη διχοτόμο της γωνίας C να τέμνει τη διαγώνιο BD στο E και την ευθεία AB στο F'}}
 assert len(T)==len(ids)
 out={}
+FIX={'3360346649744150752':('&amp;=1.\n\\end{</div></details></div>','&amp;=1.\n\\end{aligned}\n\\]\n</div>\n\n<p>\nΕπειδή \\(0\\lt\\alpha+\\beta\\lt\\pi\\) και \\(\\tan(\\alpha+\\beta)=1\\), είναι \\(\\alpha+\\beta=\\frac{\\pi}{4}\\), δηλαδή \\(\\arctan\\frac12+\\arctan\\frac13=\\arctan1\\).\n</p>\n</details></div>')}
 for k,(pid,(title,desc)) in enumerate(zip(ids,T)):
     c=json.load(open(pid+'.json'))['content']
+    if pid in FIX: c=c.replace(*FIX[pid])
     out[pid]=dict(title=title,content=light.build(c,title,desc,ALT.get(k)))
     au=light.audit(out[pid]['content']);assert not au['ext'] and not au['blog'] and not au['nbsp'] and not au['weakalt'],(k,au)
 json.dump(out,open('new-content.json','w'),ensure_ascii=False,indent=1);print(len(out))
