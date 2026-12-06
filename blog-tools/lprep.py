@@ -10,7 +10,9 @@ ids=[];k=0
 for p in P:
     if lab not in p['lab'] or p['v2'] or p['id'] in done: continue
     try: d=bl.get(p['id'])
-    except Exception as e: continue
+    except Exception as e:
+        if '401' in str(e) or '403' in str(e): sys.exit('AUTH ERROR: '+str(e)[:80])
+        continue
     if d['status']!='LIVE' or 'eis-meta' in d['content'] or 'eis-v2' in d['content']: continue
     json.dump(d,open(f"{bd}/{p['id']}.json",'w'),ensure_ascii=False);ids.append(p['id'])
     c=d['content'];au=light.audit(c)
