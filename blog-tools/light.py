@@ -36,12 +36,17 @@ def _clean_html(h):
     h=re.sub(r'[ \t]{2,}',' ',h)
     return h
 def _katex(h):
-    if 'class="katex"' not in h: return h
+    if 'class="katex' not in h: return h
     from bs4 import BeautifulSoup
     soup=BeautifulSoup(h,'html.parser')
     for k in soup.select('span.katex'):
         a=k.find('annotation',attrs={'encoding':'application/x-tex'})
         if a: k.replace_with('\\('+a.get_text()+'\\)')
+    for k in soup.select('span.katex-mathml'):
+        a=k.find('annotation',attrs={'encoding':'application/x-tex'})
+        if not a: continue
+        m=k.find('math'); disp=m is not None and m.get('display')=='block'
+        k.replace_with(('\\[' if disp else '\\(')+a.get_text()+('\\]' if disp else '\\)'))
     return str(soup)
 def clean(c):
     c=_katex(c)
