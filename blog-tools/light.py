@@ -1,7 +1,7 @@
 """Ελαφριά μορφοποίηση: τίτλος, meta περιγραφή, alt, καθάρισμα κειμένου. Χωρίς λύση/υπόδειξη."""
 import re,html
 WRAP='<article style="color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;">'
-OK_HOSTS=('eisatopon','blogger.googleusercontent','bp.blogspot','chatgpt.com','claude.ai')
+OK_HOSTS=('eisatopon','portify.gr','blogger.googleusercontent','bp.blogspot','chatgpt.com','claude.ai')
 TRUSTED=('wikipedia.org','wikimedia.org','wolfram.com','ams.org','maa.org','cms.math.ca','arxiv.org','jstor.org','mathematica.gr','hms.gr',
  'imo-official.org','amnh.org','nasa.gov','sciencedirect.com','nih.gov','quantamagazine.org','cut-the-knot.org','artofproblemsolving.com',
  'oeis.org','st-andrews.ac.uk','nature.com','springer.com','britannica.com','geogebra.org','futilitycloset.com','visitmath.eu','ukmt.org.uk',
@@ -67,4 +67,4 @@ def build(content,title,desc,alts=None):
 def audit(c):
     imgs=re.findall(r'<img[^>]*>',c)
     return dict(weakalt=[i for i,t in enumerate(imgs) if not re.search(r'alt="[^"]{25,}"',t)],
-        ext=[h for h in re.findall(r'href="(https?://[^"]+)"',c) if not any(o in h for o in OK_HOSTS) and not trusted(h)],nbsp=c.count('&nbsp;'),blog='blog' in re.sub(r'(src|href)="[^"]*"|<!--.*?-->','',c,flags=re.S).lower())
+        ext=[h for h in re.findall(r'<a\b[^>]*href="(https?://[^"]+)"',c) if not any(o in h for o in OK_HOSTS) and not trusted(h)],nbsp=c.count('&nbsp;'),blog='blog' in re.sub(r'(src|href)="[^"]*"|<!--.*?-->','',c,flags=re.S).lower())
