@@ -30,6 +30,7 @@ def _clean_html(h):
     for _ in range(3):
         h=re.sub(r'<(div|span|p)(\s[^>]*)?>\s*(<br\s*/?>)?\s*</\1>','',h)
     h=re.sub(r'(<br\s*/?>\s*){3,}','<br/><br/>',h)
+    h=re.sub(r'\s*\[citation:\s*\d+(?:\s*,\s*\d+)*\]','',h)
     h=re.sub(r'[ \t]{2,}',' ',h)
     return h
 def clean(c):
