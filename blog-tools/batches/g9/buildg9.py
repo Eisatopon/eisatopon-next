@@ -61,6 +61,10 @@ assert len(T)==len(ids)
 out={}
 for k,(pid,(title,desc)) in enumerate(zip(ids,T)):
     c=json.load(open(pid+'.json'))['content']
+    if k==7:
+        import re
+        ps=re.split(r'(<script\b.*?</script>)',c,flags=re.S)
+        c=''.join(p if i%2 else re.sub(r'(?<=[\s>])\((x|y|r|r\^2|2xy)\)(?=[\s.,<])',r'\\(\1\\)',p) for i,p in enumerate(ps))
     out[pid]=dict(title=title,content=light.build(c,title,desc,ALT.get(k)))
     au=light.audit(out[pid]['content']);assert not au['ext'] and not au['blog'] and not au['nbsp'] and not au['weakalt'],(k,au)
 json.dump(out,open('new-content.json','w'),ensure_ascii=False,indent=1);print(len(out))
