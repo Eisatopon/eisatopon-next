@@ -8,7 +8,7 @@ TRUSTED=('wikipedia.org','wikimedia.org','wolfram.com','ams.org','maa.org','cms.
  'plus.maths.org','nrich.maths.org','maths.org','scientificamerican.com','newscientist.com','theguardian.com','nytimes.com','bbc.co.uk','bbc.com',
  'youtube.com','youtu.be','ted.com','numberphile.com','cambridge.org','oup.com','wiley.com','tandfonline.com','sciencemag.org','science.org',
  'cmi.ac.in','claymath.org','mathunion.org','simonsfoundation.org','ias.edu','ekt.gr','uoa.gr','auth.gr','ntua.gr','uoc.gr','upatras.gr','minedu.gov.gr','iep.edu.gr',
- 'archive.org','gutenberg.org','khanacademy.org','brilliant.org','desmos.com','mathsisfun.com','mathigon.org','smithsonianmag.com','phys.org','sciencedaily.com','eso.org','esa.int')
+ 'sch.gr','archive.org','gutenberg.org','khanacademy.org','brilliant.org','desmos.com','mathsisfun.com','mathigon.org','smithsonianmag.com','phys.org','sciencedaily.com','eso.org','esa.int')
 def trusted(u):
     h=u.split('/')[2].lower().split(':')[0]
     return any(h==t or h.endswith('.'+t) for t in TRUSTED) or h.endswith(('.edu','.gov','.ac.uk','.edu.gr'))
