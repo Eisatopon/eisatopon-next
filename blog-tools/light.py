@@ -33,7 +33,17 @@ def _clean_html(h):
     h=re.sub(r'\s*\[citation:\s*\d+(?:\s*,\s*\d+)*\]','',h)
     h=re.sub(r'[ \t]{2,}',' ',h)
     return h
+def _katex(h):
+    if 'class="katex"' not in h: return h
+    from bs4 import BeautifulSoup
+    soup=BeautifulSoup(h,'html.parser')
+    for k in soup.select('span.katex'):
+        a=k.find('annotation',attrs={'encoding':'application/x-tex'})
+        if a: k.replace_with('\\('+a.get_text()+'\\)')
+    return str(soup)
 def clean(c):
+    c=_katex(c)
+    c=re.sub(r'<img[^>]*abs\.twimg\.com/emoji[^>]*>',lambda m:(re.search(r'alt="([^"]*)"',m.group(0)) or [None,''])[1],c)
     c=re.sub(r'<div class="eis-meta"[^>]*></div>','',c)
     parts=re.split(r'(<script\b.*?</script>|<style\b.*?</style>|<iframe\b.*?</iframe>)',c,flags=re.S|re.I)
     return ''.join(p if i%2 else _clean_html(p) for i,p in enumerate(parts)).strip()
