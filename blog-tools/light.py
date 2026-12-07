@@ -2,7 +2,7 @@
 import re,html
 WRAP='<article style="color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;">'
 OK_HOSTS=('eisatopon','drive.google.com','docs.google.com','sites.google.com','portify.gr','blogger.googleusercontent','bp.blogspot','chatgpt.com','claude.ai')
-TRUSTED=('wikipedia.org','wikimedia.org','wolfram.com','ams.org','maa.org','cms.math.ca','arxiv.org','jstor.org','mathematica.gr','hms.gr',
+TRUSTED=('wikipedia.org','mysch.gr','ubc.ca','cimat.mx','wikimedia.org','wolfram.com','ams.org','maa.org','cms.math.ca','arxiv.org','jstor.org','mathematica.gr','hms.gr',
  'imo-official.org','amnh.org','nasa.gov','sciencedirect.com','nih.gov','quantamagazine.org','cut-the-knot.org','artofproblemsolving.com',
  'oeis.org','st-andrews.ac.uk','nature.com','springer.com','britannica.com','geogebra.org','futilitycloset.com','visitmath.eu','ukmt.org.uk',
  'plus.maths.org','nrich.maths.org','maths.org','scientificamerican.com','newscientist.com','theguardian.com','nytimes.com','bbc.co.uk','bbc.com',
@@ -20,6 +20,7 @@ def _clean_html(h):
             a=re.sub(r'\s(target|rel)="[^"]*"','',m.group(0).split('>',1)[0])
             return a+' target="_blank" rel="nofollow noopener">'+t+'</a>'
         host=re.sub(r'^www\.','',u.split('/')[2])
+        if '<img' in t: return t+'<br/><span style="font-size:14px;">Πηγή: '+host+'</span>'
         if re.sub(r'<[^>]+>|\s','',t).lower() in ('πηγή','πηγη','εδώ','εδω','link','here','σύνδεσμος',''): return 'Πηγή: '+host
         return t
     h=re.sub(r'<a\b[^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>',unlink,h,flags=re.S)
