@@ -20,6 +20,7 @@ def _clean_html(h):
             a=re.sub(r'\s(target|rel)="[^"]*"','',m.group(0).split('>',1)[0])
             return a+' target="_blank" rel="nofollow noopener">'+t+'</a>'
         host=re.sub(r'^www\.','',u.split('/')[2])
+        if '<img' in t and ('twimg' in host or re.search(r'\.(jpe?g|png|gif|webp)(\?|$)',u,re.I)): return t
         if '<img' in t: return t+'<br/><span style="font-size:14px;">Πηγή: '+host+'</span>'
         if re.sub(r'<[^>]+>|\s','',t).lower() in ('πηγή','πηγη','εδώ','εδω','link','here','σύνδεσμος',''): return 'Πηγή: '+host
         return t
