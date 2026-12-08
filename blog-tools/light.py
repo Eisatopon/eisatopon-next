@@ -2,7 +2,7 @@
 import re,html
 WRAP='<article style="color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;">'
 OK_HOSTS=('eisatopon','drive.google.com','docs.google.com','sites.google.com','portify.gr','blogger.googleusercontent','bp.blogspot','chatgpt.com','chat.openai.com','claude.ai')
-TRUSTED=('wikipedia.org','ssmrmh.ro','josmfs.net','mysch.gr','ubc.ca','cimat.mx','wikimedia.org','wolfram.com','ams.org','maa.org','cms.math.ca','arxiv.org','jstor.org','mathematica.gr','hms.gr',
+TRUSTED=('wikipedia.org','theoremoftheday.org','awesomemath.org','gensu.co.jp','ssmrmh.ro','josmfs.net','mysch.gr','ubc.ca','cimat.mx','wikimedia.org','wolfram.com','ams.org','maa.org','cms.math.ca','arxiv.org','jstor.org','mathematica.gr','hms.gr',
  'imo-official.org','amnh.org','nasa.gov','sciencedirect.com','nih.gov','quantamagazine.org','cut-the-knot.org','artofproblemsolving.com',
  'oeis.org','st-andrews.ac.uk','nature.com','springer.com','britannica.com','geogebra.org','futilitycloset.com','visitmath.eu','ukmt.org.uk',
  'plus.maths.org','nrich.maths.org','maths.org','scientificamerican.com','newscientist.com','theguardian.com','nytimes.com','bbc.co.uk','bbc.com',
