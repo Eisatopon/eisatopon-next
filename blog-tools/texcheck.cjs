@@ -9,6 +9,6 @@ let i=0;for(const u of urls){i++;
  const txt=await el.evaluate(e=>{const c=e.cloneNode(true);c.querySelectorAll('script,style,mjx-container,.MathJax,mjx-assistive-mml').forEach(x=>x.remove());return c.textContent});
  const raw=(txt.match(/\$[^$\n]{0,40}|\\(frac|cdot|lt|gt|le|ge|sqrt|times|dots)\b/g)||[]);
  const broken=await el.evaluate(e=>[...e.querySelectorAll('img')].filter(im=>!im.complete||im.naturalWidth===0).length);
- await el.screenshot({path:`${out}/${String(i).padStart(2,'0')}.png`});
+ try{await el.screenshot({path:`${out}/${String(i).padStart(2,'0')}.png`,timeout:10000});}catch(e){}
  console.log(i,raw.length?'RAW TEX: '+raw.slice(0,3).join(' | '):'ok','imgs-broken',broken,u);}
 await b.close()})();
