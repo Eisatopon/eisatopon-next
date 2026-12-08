@@ -20,7 +20,7 @@ for p in P:
     imgs=re.findall(r'<img[^>]*>',c)
     ext_img=[re.search(r'src="https?://([^/"]+)',i).group(1) for i in imgs if re.search(r'src="https?://',i) and not re.search(r'src="https?://[^"]*(blogger.googleusercontent|bp.blogspot)',i)]
     print(f"#{k} {p['id']} {p['y']} | {d['title']} | {d.get('labels')} | img{len(imgs)} weak{au['weakalt']} extimg{ext_img[:3]} badlinks{len(au['ext'])}{' SCRIPT' if '<script' in c else ''}{' IFR' if '<iframe' in c else ''}")
-    for i in au['weakalt'][:3]: print('   alt:',re.search(r'alt="([^"]*)"',imgs[i]).group(1)[:60] if 'alt="' in imgs[i] else '-')
+    for i in au['weakalt'][:3]: print('   alt:',(re.search(r'alt="([^"]*)"',imgs[i]) or [0,'-'])[1][:60])
     print('  ',t[:int(os.environ.get('TL','380'))]);k+=1
     if k>=N: break
 open(f'{bd}/ids.txt','w').write('\n'.join(ids)+'\n')
