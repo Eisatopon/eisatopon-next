@@ -1,0 +1,155 @@
+{
+ "8800137383220589616": {
+  "title": "📐 Άσκηση Γεωμετρίας 625: Οι PAB και PCD έχουν το ίδιο έγκεντρο (China Western MO 2001)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Θεωρούμε κύκλο κέντρου $O$ και $P$ σημείο εξωτερικά αυτού. Έστω $PA$ και $PB$ τα εφαπτόμενα τμήματα και $Q$ το σημείο τομής των $PO$ και $AB$. Αν $CD$ είναι μια τυχαία χορδή του κύκλου που διέρχεται από το σημείο $Q$, να αποδειχθεί ότι τα τρίγωνα $PAB$ και $PCD$ έχουν το ίδιο έγκεντρο.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPTJkjJx6gnsSR3mU67JLqR5a0MpmZbDFQLTs3G3NOFKwlmMyqos-ChVE5oB-4uyp_SNX7xjPjGvj7fuc_OmLqiSMoFf_125hupyqWIuUWWFST6B8HgWnsv1IiTIwmBxJtFTKwBEVFHas/s1600/Untitled.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:143px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>China Western Mathematical Olympiad 2001</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Από εξωτερικό σημείο P φέρνουμε εφαπτόμενα PA, PB και χορδή CD από το Q = PO ∩ AB. Να αποδειχθεί ότι τα PAB, PCD έχουν κοινό έγκεντρο.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία"
+  ]
+ },
+ "4893487442931746098": {
+  "title": "📐 Άσκηση Γεωμετρίας 618: Τετράγωνο πάνω σε σφαίρα, AA′ = 6, BB′ = 10, CC′ = 8 – Να βρεθεί το DD′",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Οι κορυφές ενός τετραγώνου $ABCD$ πλευράς $\\frac{25}{4}$ βρίσκονται πάνω σε μια σφαίρα. Οι παράλληλες ευθείες που διέρχονται από τις κορυφές $A$, $B$, $C$ και $D$ τέμνουν τη σφαίρα στα σημεία $A'$, $B'$, $C'$ και $D'$, αντίστοιχα. Αν $AA' = 6$, $BB' = 10$ και $CC' = 8$, να υπολογιστεί το μήκος του τμήματος $DD'$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPTJkjJx6gnsSR3mU67JLqR5a0MpmZbDFQLTs3G3NOFKwlmMyqos-ChVE5oB-4uyp_SNX7xjPjGvj7fuc_OmLqiSMoFf_125hupyqWIuUWWFST6B8HgWnsv1IiTIwmBxJtFTKwBEVFHas/s1600/Untitled.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:143px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>41st Yugoslav Federal Mathematical Competition 2001</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Οι κορυφές τετραγώνου πλευράς 25/4 είναι σε σφαίρα και παράλληλες από τις κορυφές την τέμνουν ξανά. Με AA′ = 6, BB′ = 10, CC′ = 8, να βρεθεί το DD′.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Μαθηματικές Ολυμπιάδες",
+   "Στερεομετρία",
+   "Τετράγωνα"
+  ]
+ },
+ "6419522399976569606": {
+  "title": "📐 Άσκηση Γεωμετρίας 587: Με PB/PC = AB/AC, να δειχθεί ότι ∠ACB + ∠APB + ∠APC = ∠ABC",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω τρίγωνο $ABC$ με $\\angle ABC > \\angle ACB$ και έστω $P$ εξωτερικό σημείο του τριγώνου $ABC$, τέτοιο ώστε $\\frac{PB}{PC} = \\frac{AB}{AC}$. Να αποδειχθεί ότι $\\angle ACB + \\angle APB + \\angle APC = \\angle ABC$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPTJkjJx6gnsSR3mU67JLqR5a0MpmZbDFQLTs3G3NOFKwlmMyqos-ChVE5oB-4uyp_SNX7xjPjGvj7fuc_OmLqiSMoFf_125hupyqWIuUWWFST6B8HgWnsv1IiTIwmBxJtFTKwBEVFHas/s1600/Untitled.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:143px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>Mircea Becheanu (Ρουμανία)</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Τρίγωνο ABC με ∠B &gt; ∠C και εξωτερικό σημείο P με PB/PC = AB/AC. Να αποδειχθεί ότι ∠ACB + ∠APB + ∠APC = ∠ABC. Πρόβλημα του M. Becheanu.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία"
+  ]
+ },
+ "8441602007472112764": {
+  "title": "📐 Άσκηση Γεωμετρίας 513: Σημείο Ο σε ισόπλευρο με ∠ΑΟΒ = 113°, ∠ΒΟΓ = 123° – Οι γωνίες του τριγώνου ΟΑ, ΟΒ, ΟΓ",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Στο εσωτερικό ισόπλευρου τριγώνου $ABΓ$ υπάρχει σημείο $O$, τέτοιο ώστε $\\angle AOB = 113^\\circ$ και $\\angle BOΓ = 123^\\circ$. Να υπολογιστούν οι γωνίες του τριγώνου με πλευρές $OA$, $OB$, $OΓ$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPTJkjJx6gnsSR3mU67JLqR5a0MpmZbDFQLTs3G3NOFKwlmMyqos-ChVE5oB-4uyp_SNX7xjPjGvj7fuc_OmLqiSMoFf_125hupyqWIuUWWFST6B8HgWnsv1IiTIwmBxJtFTKwBEVFHas/s1600/Untitled.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:143px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>Μαθηματικές Ολυμπιάδες – Γεωμετρία, Δ. Γ. Κοντογιάννη</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Σημείο Ο μέσα σε ισόπλευρο τρίγωνο ΑΒΓ με ∠ΑΟΒ = 113° και ∠ΒΟΓ = 123°. Να βρεθούν οι γωνίες του τριγώνου με πλευρές ΟΑ, ΟΒ, ΟΓ.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία"
+  ]
+ },
+ "2751723919179352019": {
+  "title": "📐 Άσκηση Γεωμετρίας 495: Με AC + BC = 3AB, τα A, B, K, L είναι ομοκυκλικά (Costa Rica 2006)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Δίνεται τρίγωνο $ABC$, τέτοιο ώστε $AC + BC = 3AB$. Έστω $I$ το κέντρο του εγγεγραμμένου του κύκλου και $D$, $E$ τα σημεία επαφής του με τις πλευρές $BC$, $CA$, αντίστοιχα. Αν $K$ και $L$ είναι τα συμμετρικά των σημείων $D$ και $E$ ως προς το $I$, αντίστοιχα, να αποδειχθεί ότι τα σημεία $A$, $B$, $K$, $L$ είναι ομοκυκλικά.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPTJkjJx6gnsSR3mU67JLqR5a0MpmZbDFQLTs3G3NOFKwlmMyqos-ChVE5oB-4uyp_SNX7xjPjGvj7fuc_OmLqiSMoFf_125hupyqWIuUWWFST6B8HgWnsv1IiTIwmBxJtFTKwBEVFHas/s1600/Untitled.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:143px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>Costa Rica Final Round 2006 (πρόταση του Δημήτρη Κοντογιάννη)</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Τρίγωνο ABC με AC + BC = 3AB. K, L τα συμμετρικά των σημείων επαφής D, E του εγγεγραμμένου ως προς το I. Να αποδειχθεί ότι A, B, K, L ομοκυκλικά.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία"
+  ]
+ },
+ "1683524935804232471": {
+  "title": "📐 Άσκηση Γεωμετρίας 486: ΑΔ = ΒΔ = ΓΖ και ΓΗ = ΖΗ – Το τρίγωνο ΒΓΘ είναι ισόπλευρο (ΚΥΜΕ 2012)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Δίνεται τρίγωνο $ABΓ$ και σημείο $Z$ στο εσωτερικό του, τέτοιο ώστε η $ΓZ$ να τέμνει την $AB$ στο $Δ$, η $BZ$ να τέμνει την $AΓ$ στο $H$ και να ισχύει $AΔ = BΔ = ΓZ$ και $ΓH = ZH$. Αν η διχοτόμος της γωνίας $BΔΓ$ και η μεσοκάθετος του $BΓ$ τέμνονται στο σημείο $Θ$, να αποδείξετε ότι το τρίγωνο $BΓΘ$ είναι ισόπλευρο.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPTJkjJx6gnsSR3mU67JLqR5a0MpmZbDFQLTs3G3NOFKwlmMyqos-ChVE5oB-4uyp_SNX7xjPjGvj7fuc_OmLqiSMoFf_125hupyqWIuUWWFST6B8HgWnsv1IiTIwmBxJtFTKwBEVFHas/s1600/Untitled.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:143px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>ΚΥΜΕ – Διαγωνισμός επιλογής 2012</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Σημείο Ζ μέσα στο ΑΒΓ με ΑΔ = ΒΔ = ΓΖ και ΓΗ = ΖΗ. Η διχοτόμος της ΒΔΓ τέμνει τη μεσοκάθετο της ΒΓ στο Θ. Να αποδειχθεί ότι το ΒΓΘ είναι ισόπλευρο.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Μαθηματικοί διαγωνισμοί",
+   "Τρίγωνα"
+  ]
+ },
+ "3419686543990429172": {
+  "title": "📐 Άσκηση Γεωμετρίας 384: AB = BC = CD = s και AD = s + r σε κύκλο ακτίνας r – Οι γωνίες του ABCD",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω τα σημεία $A$, $B$, $C$, $D$ (με αυτή τη σειρά) πάνω σε κύκλο ακτίνας $r$. Αν $AB = BC = CD = s < r$ και $AD = s + r$, να βρεθούν οι γωνίες του τετραπλεύρου $ABCD$.</p><p style=\"font-size:15px;color:#607d8b;\"><i>35th Swedish Mathematical Olympiad 1995</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Τα A, B, C, D είναι σε κύκλο ακτίνας r με AB = BC = CD = s &lt; r και AD = s + r. Να βρεθούν οι γωνίες του τετραπλεύρου ABCD. Σουηδία 1995.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Κύκλος",
+   "Μαθηματικές Ολυμπιάδες"
+  ]
+ },
+ "6520199948519068650": {
+  "title": "📐 Άσκηση Γεωμετρίας 358: Η διχοτόμος της C και τα ισεμβαδικά τρίγωνα RPK, RQL (IMO 2007)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Σε ένα τρίγωνο $ABC$ η διχοτόμος της γωνίας $BCA$ τέμνει τον περιγεγραμμένο κύκλο του στο σημείο $R$, τη μεσοκάθετο της πλευράς $BC$ στο σημείο $P$ και τη μεσοκάθετο της πλευράς $AC$ στο σημείο $Q$. Αν $K$ είναι το μέσο της πλευράς $BC$ και $L$ το μέσο της πλευράς $AC$, να αποδειχθεί ότι τα τρίγωνα $RPK$ και $RQL$ έχουν ίσα εμβαδά.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjH89OBkfijfLf_vCCgPVqr0caDRUD3WQSEjqgdRGh83PpxhyxgHZf5cMdEGvF5_Clt_2Q5b-YQc-PWIHlpqBRIhL_Zyv9DGIXP8YqoI0rPofGvsaay6O22CLAFH8x0E_MwrPDlJcYoY/s1600/Untitled435.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:270px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>IMO 2007, Πρόβλημα 4 (Shortlist G1)</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Η διχοτόμος της γωνίας C τέμνει τον περιγεγραμμένο κύκλο στο R και τις μεσοκαθέτους των BC, AC στα P, Q. Να αποδειχθεί ότι (RPK) = (RQL).\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία"
+  ]
+ },
+ "6316845781285660216": {
+  "title": "📐 Άσκηση Γεωμετρίας 331: Κύκλος από τα A, C και ∠OMB = 90° (IMO 1985)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω κύκλος με κέντρο $O$ που διέρχεται από τις κορυφές $A$ και $C$ τριγώνου $ABC$ και τέμνει τις πλευρές του $AB$ και $BC$ στα σημεία $K$ και $N$, αντίστοιχα. Αν οι περιγεγραμμένοι κύκλοι των τριγώνων $ABC$ και $KBN$ τέμνονται στα σημεία $B$ και $M$, να αποδείξετε ότι $\\angle OMB = 90^\\circ$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOWyhsC4Wx1HR8nVgOesz5_S2wN59ObPu92uUuW_9lLW48gYeRaAVydM64sVih5q0azzjo0mbA78YvM6BDJQuk1LJMxTEu3OJ2paL0Bel7LhR0QF6Ix9k79MJQbi8sRR0wnd2XuqV_yHR5PSNNv4LetFY0i8s4GgP-Dm0YAGSnXG3E2GQ-b3__UEjaoGkx/s1600/geo5.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:248px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>26th International Mathematical Olympiad 1985, Πρόβλημα 5</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Κύκλος κέντρου O από τα A, C τέμνει τις AB, BC στα K, N. Οι περιγεγραμμένοι κύκλοι των ABC, KBN τέμνονται στα B, M. Να αποδειχθεί ότι ∠OMB = 90°.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Κύκλος",
+   "Μαθηματικές Ολυμπιάδες"
+  ]
+ },
+ "4341330202038285871": {
+  "title": "📐 Άσκηση Γεωμετρίας 330: BA = BC, ισόπλευρο BCD και DE = ρ (Σουηδία 1985)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω κύκλος $(O, ρ)$ και τα σημεία $A$, $B$ και $C$ πάνω στον κύκλο, τέτοια ώστε $BA = BC$. Αν $D$ είναι σημείο στο εσωτερικό του κύκλου, τέτοιο ώστε το τρίγωνο $BCD$ να είναι ισόπλευρο, και η $AD$ τέμνει τον κύκλο στο σημείο $E$, να αποδείξετε ότι $DE = ρ$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif4aa7XI_6ZjaSH00QVGXPBCrS_-tg6biUDCYJw9aF5z9PkPDffx3G8siTyXOmOMseZfhIfcD4D7ST2cKhXkEVPzQmRol2eQh73L_g_HZaBBJTRhCx8oP5hYfrMHS9K_j0QlrXciCwm_KKrcLpWwyd1l75WVPlDmG3IRyhrzy2OHtgMs6s9d1rFQhQkoM/s1600/image-5.webp\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:340px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>25th Swedish Mathematical Olympiad 1985</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Σημεία A, B, C σε κύκλο (O, ρ) με BA = BC, D εσωτερικό με BCD ισόπλευρο και E η δεύτερη τομή της AD. Να αποδειχθεί ότι DE = ρ.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Κύκλος",
+   "Μαθηματικές Ολυμπιάδες"
+  ]
+ },
+ "2024864250318222851": {
+  "title": "📐 Άσκηση Γεωμετρίας 321: Δύο παρεγγεγραμμένοι κύκλοι και AP ⊥ BC (Κίνα 1996)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Στο παρακάτω σχήμα, οι κύκλοι με κέντρα $O_1$ και $O_2$ είναι παρεγγεγραμμένοι κύκλοι του τριγώνου $ABC$. Τα σημεία $E$, $G$, $H$, $F$ είναι τα σημεία επαφής των προεκτάσεων των πλευρών του τριγώνου με τους κύκλους. Αν $P$ είναι το σημείο τομής των ευθειών $EG$ και $HF$, να αποδειχθεί ότι $AP \\perp BC$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Τρίγωνο ABC με δύο παρεγγεγραμμένους κύκλους κέντρων O₁, O₂, τα σημεία επαφής E, G, H, F και το σημείο P\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwP-iFV-Jm6ALVc25s46PCyIj0RHjgkWdR5DH6TFm3QfoC8R4qN6ulfHuhPRVaokXQB-06f1StuJbiOlAjYk7V9JrHalu_nIcs12ElaqULOwkALHVoTv7LV4Y9lrncfngj-tA6_ewq55HK/s1600/Untitled.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:500px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>China Mathematical Olympiad 1996</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Οι κύκλοι κέντρων O₁, O₂ είναι παρεγγεγραμμένοι του ABC, με σημεία επαφής E, G, H, F. Αν P = EG ∩ HF, να αποδειχθεί ότι AP ⊥ BC. China MO 1996.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Κύκλος",
+   "Μαθηματικές Ολυμπιάδες",
+   "Τρίγωνα"
+  ]
+ },
+ "4806114042360487518": {
+  "title": "📐 Άσκηση Γεωμετρίας 316: Ανισότητα με κυβικές ρίζες εμβαδών σε τετράπλευρο (Τουρκία 2004)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω $ABCD$ κυρτό τετράπλευρο και $K$, $L$, $M$, $N$ τα μέσα των πλευρών $AB$, $BC$, $CD$ και $DA$, αντίστοιχα. Αν $E$, $E_1$, $E_2$, $E_3$ και $E_4$ είναι τα εμβαδά του τετραπλεύρου $ABCD$ και των τριγώνων $AKN$, $BKL$, $CLM$ και $DMN$, να αποδείξετε ότι $$\\sqrt[3]{E_1}+\\sqrt[3]{E_2}+\\sqrt[3]{E_3}+\\sqrt[3]{E_4}\\leq 2\\sqrt[3]{E}.$$</p><p style=\"font-size:15px;color:#607d8b;\"><i>Turkish Mathematical Olympiad 2004</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Σε κυρτό τετράπλευρο ABCD με μέσα πλευρών K, L, M, N, να αποδειχθεί ότι το άθροισμα των κυβικών ριζών των εμβαδών των γωνιακών τριγώνων είναι ≤ 2∛E.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Μαθηματικές Ολυμπιάδες",
+   "εμβαδόν"
+  ]
+ },
+ "7872185698588536815": {
+  "title": "📐 Άσκηση Γεωμετρίας 315: Ύψος, διάμετρος και (AQC)/(MTC) = (ημB/συνC)² (Μεσόγειος 2004)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Σε ένα τρίγωνο $ABC$ φέρνουμε το ύψος από την κορυφή $A$, το οποίο στην προέκτασή του τέμνει τον περιγεγραμμένο κύκλο του τριγώνου $ABC$ στο σημείο $T$. Η διάμετρος του κύκλου που διέρχεται από το σημείο $A$ και η ευθεία $OT$, όπου $O$ είναι το κέντρο του κύκλου, τέμνουν την πλευρά $BC$ στα σημεία $Q$ και $M$, αντίστοιχα. Να αποδείξετε ότι $$\\frac{(AQC)}{(MTC)}=\\left(\\frac{ημB}{συνC}\\right)^2.$$</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUnU80mEXD4A9gzGsgfh8n5_l-LA-7mv2CMK4tbZUWFo8f1R4MYsNwFNrTgWyKpR5JWuiXIl4lWx0jFyFF9vlQHWMg7dcrIM1FAU2hxJXVuAEibdiE96vElC0CFDhb9qJ11BSaiuxoPEWbPOsi7gnp4b-zS9vhTWhIfmiPB5UxZjUuBhv5ElLhC84eVuk/s1600/image%20(2).jpg\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:340px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>Mediterranean Mathematical Competition 2004</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Το ύψος από το A τέμνει τον περιγεγραμμένο κύκλο στο T. Η διάμετρος από το A και η OT τέμνουν τη BC στα Q, M. Να αποδειχθεί ότι (AQC)/(MTC) = (ημB/συνC)².\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Κύκλος",
+   "Μαθηματικές Ολυμπιάδες",
+   "Τρίγωνα"
+  ]
+ },
+ "1230176210460270927": {
+  "title": "📐 Άσκηση Γεωμετρίας 310: Τα σημεία I, J, K, L σε ευθεία παράλληλη στην κοινή εφαπτομένη (Κολομβία 2004)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω δύο κύκλοι $C_1$ και $C_2$ που τέμνονται στα σημεία $A$ και $B$. Φέρνουμε την κοινή εφαπτομένη των κύκλων $C_1$ και $C_2$ (προς το μέρος του $A$) και έστω $C$ και $D$ τα σημεία επαφής, αντίστοιχα. Η παράλληλη προς την ευθεία $CD$ που διέρχεται από το σημείο $A$ τέμνει τους κύκλους $C_1$ και $C_2$ στα σημεία $E$ και $F$, αντίστοιχα.</p><p>Η ευθεία $DA$ τέμνει τον κύκλο $C_1$ στο σημείο $G$ και την ευθεία $BC$ στο σημείο $I$, και η ευθεία $CA$ τέμνει τον κύκλο $C_2$ στο σημείο $H$ και την ευθεία $BD$ στο σημείο $J$. Αν $K$ και $L$ είναι τα σημεία τομής των ευθειών $CG$, $BE$ και $DH$, $BF$ αντίστοιχα, να αποδείξετε ότι τα σημεία $I$, $J$, $K$ και $L$ ανήκουν σε μία ευθεία παράλληλη προς την ευθεία $CD$.</p><p style=\"font-size:15px;color:#607d8b;\"><i>XXIII Olimpiada Colombiana de Matemáticas 2004</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Δύο τεμνόμενοι κύκλοι, η κοινή εφαπτομένη CD και η παράλληλη από το A. Να αποδειχθεί ότι τα I, J, K, L είναι συνευθειακά σε ευθεία παράλληλη στην CD.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Κύκλος",
+   "Μαθηματικές Ολυμπιάδες"
+  ]
+ },
+ "7584698514617365886": {
+  "title": "📐 Άσκηση Γεωμετρίας 309: (PAF) + (PBD) + (PCE) = ½(ABC) αν και μόνο αν P σε διάμεσο (USA TST 2003)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω τυχόν τρίγωνο $ABC$ και $P$ εσωτερικό του σημείο. Αν οι ευθείες $PA$, $PB$ και $PC$ τέμνουν τις πλευρές $BC$, $CA$ και $AB$ στα σημεία $D$, $E$ και $F$ αντίστοιχα, να αποδείξετε ότι $(PAF) + (PBD) + (PCE) = \\frac{1}{2}(ABC)$ αν και μόνο αν το σημείο $P$ ανήκει σε μία από τις διαμέσους του τριγώνου $ABC$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEissBH3NkoB-u0u02_mQXoYS6_pgQ1MfcK7EwzOhj55J-X2LoY-1SR3bxDp4rHo8EpwuerM5axlvZEhgbK1TbSfE2u4xs98bvwtFUQN_NVRhRCBkwucZgYMfNRjW452sGuilnRALLKFaVStPC7eepS2MlrRa30yFylIGyJ7RtWZPBbKwUlR_eB2btvay8E/s1600/geo.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:340px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>USA Team Selection Test 2003</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Οι PA, PB, PC τέμνουν τις πλευρές στα D, E, F. Να αποδειχθεί ότι (PAF) + (PBD) + (PCE) = ½(ABC) αν και μόνο αν το P ανήκει σε διάμεσο. USA TST 2003.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Μαθηματικές Ολυμπιάδες",
+   "Τρίγωνα",
+   "εμβαδόν"
+  ]
+ },
+ "8237709594230652811": {
+  "title": "📐 Άσκηση Γεωμετρίας 287: Τετράεδρο SABC με κάθετες έδρες και γωνίες 60° – Ο όγκος του (Βιετνάμ 1963)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Ένα τετράεδρο $SABC$ έχει τις έδρες του $SBC$ και $ABC$ κάθετες. Οι τρεις γωνίες στην κορυφή $S$ είναι $60^\\circ$ και $SB = SC = 1$. Να βρεθεί ο όγκος του τετραέδρου.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZocEFgnYH7nvMa2Og9oEA7KyOGgzaMBm2e6ZJykNV74UGXGY2Z9qZmkwJTYKnQ3Qg6_KP6kZF2Yn2gz1nDMAfEFna_y2vY7dS5wEG0s3-uvjIqUoDTG4UjqD2H3EGbN-S2oySDi1CeR1v/s1600/Untitled435.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:270px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>Vietnamese Mathematical Olympiad 1963</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Τετράεδρο SABC με κάθετες έδρες SBC, ABC, τρεις γωνίες 60° στην κορυφή S και SB = SC = 1. Να βρεθεί ο όγκος του. Vietnamese MO 1963.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Στερεομετρία"
+  ]
+ },
+ "5557736267573443342": {
+  "title": "📐 Άσκηση Γεωμετρίας 252: Ύψη, παράλληλη στην EF και BN > CN (Ταϊβάν 1999)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω τρίγωνο $ABC$ με $AB > AC$ και $AD$, $BE$, $CF$ τα ύψη του. Η ευθεία $EF$ τέμνει την πλευρά $BC$ στο σημείο $P$, και η ευθεία που διέρχεται από το σημείο $D$ και είναι παράλληλη στην $EF$ τέμνει τις $AC$ και $AB$ στα σημεία $Q$ και $R$, αντίστοιχα. Αν $N$ είναι σημείο της $BC$, τέτοιο ώστε $\\angle NQP + \\angle NRP < 180^\\circ$, να αποδειχθεί ότι $BN > CN$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgy7gTuvBY2lBclUIvmiGvqIy_84AFesKcVyDkRU8sbQGJtpC3beFJv-Y3eBBuYf6ZXHNBIjiiLmx2c2nCTu9W5IdpqaO1pYZ40VXJ6b8U072jJYjaW77mEP_A-azD15eHNjcEmTk-TmDxg/s200/Untitled435.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:160px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>Taiwan Mathematical Olympiad 1999</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"Τρίγωνο ABC με AB &gt; AC και ύψη AD, BE, CF. Αν N σημείο της BC με ∠NQP + ∠NRP &lt; 180°, να αποδειχθεί ότι BN &gt; CN. Taiwan Mathematical Olympiad 1999.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία",
+   "Μαθηματικές Ολυμπιάδες",
+   "Τρίγωνα"
+  ]
+ },
+ "2195612875457571015": {
+  "title": "📐 Άσκηση Γεωμετρίας 201: Παρεγγεγραμμένος κύκλος, ∠A = 2∠C και AB = BP (Ταϊβάν 2001)",
+  "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<p>Έστω $O$ το κέντρο του παρεγγεγραμμένου κύκλου ενός τριγώνου $ABC$ που εφάπτεται της πλευράς $BC$ εξωτερικά. Αν $M$ είναι το μέσο της $AC$, $P$ το σημείο τομής των $MO$ και $BC$ και $\\angle BAC = 2\\angle ACB$, να αποδειχθεί ότι $AB = BP$.</p><div style=\"text-align:center;margin:16px 0;\"><img alt=\"Διακοσμητική εικόνα Γεωμετρίας που συνοδεύει την άσκηση\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5ednJ2Ahu6AgVhH0kxOLBIqbygSupaTm8EN0vlOhykBkBjbESrK6q0v8ZsyZHf71KXg5Pj3b9H3asC09sqBCam15WjMofBgwpOJR6EtCrsysgIl5T4bAP7zJjzIcoIVlziqN_ndaQKTsz/s1600/Untitled.png\" style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:270px;max-width:100%;\" border=\"0\"/></div><p style=\"font-size:15px;color:#607d8b;\"><i>Taiwan Winter Camp 2001</i></p>\n</article>\n<div class=\"eis-meta\" data-desc=\"O το κέντρο του παρεγγεγραμμένου κύκλου στη BC, M το μέσο της AC και P = MO ∩ BC. Αν ∠BAC = 2∠ACB, να αποδειχθεί ότι AB = BP. Taiwan 2001.\" style=\"display:none\"></div>",
+  "labels": [
+   "Γεωμετρία"
+  ]
+ }
+}
