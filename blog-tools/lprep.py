@@ -4,7 +4,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import bl,light
 lab,bd,N=sys.argv[1],sys.argv[2],int(sys.argv[3])
 P=json.load(open(os.environ.get('POSTS','/tmp/claude-0/s/774706723005/scratchpad/posts.json')))
 done=set()
-for f in glob.glob(os.path.join(os.path.dirname(bd) or '.','g*/ids.txt')): done|=set(open(f).read().split())
+for f in glob.glob(os.path.join(os.path.dirname(bd) or '.','*/ids.txt')): done|=set(open(f).read().split())
 os.makedirs(bd,exist_ok=True)
 ids=[];k=0
 for p in P:
