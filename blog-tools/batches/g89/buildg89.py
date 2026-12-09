@@ -93,6 +93,19 @@ ADD[38]='Ένας χαρακτηρισμός του παραλληλογράμμ
 PRE[44]=g2l
 T[44]=('Η άλλη πλευρά: Διχοτόμος και τεταρτοκύκλιο','Ορθογώνιο τρίγωνο AOB με OA = 3 και OB = a. Η διχοτόμος της B τέμνει το τεταρτοκύκλιο (O, 3) στο S. Αν (SOB)/(AOB) = 2/3, να βρεθεί το a.')
 ALT[44]={0:'Ορθογώνιο τρίγωνο AOB με τεταρτοκύκλιο και διχοτόμο'}
+def symf(L):
+    def f(c):
+        imgs=re.findall(r'<img[^>]*>',c); assert len(imgs)==len(L),(len(imgs),len(L))
+        for im,v in zip(imgs,L):
+            if v: c=c.replace(im,v,1)
+        return c
+    return f
+A='∠'
+PRE[34]=symf([A,None]+[A]*10+[None]); PRE[43]=symf([A,None])
+TY[34]=[('two circle intersecting','two circles intersecting')]
+TY[43]=[('segmentsPO','segments PO'),('byAO','by AO'),('pperpendicular','perpendicular')]
+ALT[34]={0:'Η γωνία QPR και η εικόνα της Q′P′R′ μετά την αντιστροφή',1:'Δύο καμπύλες που εφάπτονται στο O γίνονται παράλληλες ευθείες'}
+ALT[43]={0:'Σχήμα της λύσης με αντιστροφή ως προς το O'}
 assert len(T)==len(ids)
 out={}
 for k,(pid,td) in enumerate(zip(ids,T)):
