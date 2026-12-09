@@ -88,6 +88,7 @@ for k,(pid,td) in enumerate(zip(ids,T)):
                 p=''
                 if v[-1] in ',.': v,p=v[:-1],v[-1]
                 assert c.count(im)==1; c=c.replace(im,'$'+v+'$'+p)
+    c=re.sub(r'<a [^>]*>\s*(\$[^<$]+\$[.,]?)\s*</a>',r'\1',c)
     if k in ADD:
         assert c.count('\n</article>')==1,k;c=c.replace('\n</article>','\n<div style="text-align: justify;">'+ADD[k]+'</div>\n</article>')
     if '$' in c: c=dol(c)
