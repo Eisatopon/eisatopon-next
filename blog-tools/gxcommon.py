@@ -6,7 +6,9 @@ def WM(c): return re.sub(r'(&nbsp;|\s)*Διασκεδαστικά Μαθηματ
 def boxfix(c): return re.sub(r'https?://(?:www\.)?box\.(?:com|net)/s(?:hared)?/([A-Za-z0-9]+)/?',r'https://app.box.com/s/\1',c)
 def mu(c): return c.replace('µ','μ').replace('∆','Δ')
 def deg(c): return re.sub(r'\^\{?[0oO]\}?(?![\w\d])',r'^\\circ',c)
-def https(c): return re.sub(r'(src|href)="http://(www\.mathcurve\.com|mathafou\.free\.fr|\d+\.media\.tumblr\.com|www\.youtube\.com|www\.slideshare\.net|upload\.wikimedia\.org|www\.foundalis\.com|mrhonner\.files\.wordpress\.com)',r'\1="https://\2',c)
+def https(c):
+    c=re.sub(r'(https?://[\w-]+)\.blogspot\.gr',r'\1.blogspot.com',c)
+    return re.sub(r'(src|href)="http://(www\.mathcurve\.com|mathafou\.free\.fr|\d+\.media\.tumblr\.com|www\.youtube\.com|www\.slideshare\.net|upload\.wikimedia\.org|www\.foundalis\.com|mrhonner\.files\.wordpress\.com)',r'\1="https://\2',c)
 def btn(u,t='📥 Άνοιγμα του PDF'):
     return f'<div style="text-align:center;margin:20px 0;"><a href="{u}" target="_blank" rel="nofollow noopener" style="display:inline-block;background:#1565c0;color:#ffffff;padding:12px 28px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:17px;">{t}</a></div>'
 def run(ids,SKIP,T,ALT={},TOP={},TY={},SPECIAL={}):
