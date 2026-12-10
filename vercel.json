@@ -1,15 +1,15 @@
 {
   "redirects": [
     {
-      "source": "/",
-      "has": [{ "type": "host", "value": "platforma.eisatopon.gr" }],
-      "destination": "/platforma/",
-      "permanent": true
-    },
-    {
       "source": "/sitemap.xml",
       "has": [{ "type": "host", "value": "platforma.eisatopon.gr" }],
       "destination": "/platforma/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!platforma(?:/|$)|robots\\.txt$).*)",
+      "has": [{ "type": "host", "value": "platforma.eisatopon.gr" }],
+      "destination": "/platforma/",
       "permanent": true
     }
   ]
