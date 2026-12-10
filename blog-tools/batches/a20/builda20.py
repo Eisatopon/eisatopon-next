@@ -28,6 +28,8 @@ for k,p in enumerate(ids):
         fx={i:((re.search(r'alt="([^"]*)"',imgs[i]) or [0,''])[1].strip(' ▪-') or 'Εικόνα')+' – '+re.sub(r'^\W+','',j['title'])[:80] for i in au['weakalt']}
         c=light.set_alts(c,fx)
     c=c.rstrip()+'\n'+f'<div class="eis-meta" data-desc="{html.escape(desc,quote=True)}" style="display:none"></div>'
+    wk=light.audit(c)['weakalt']
+    if wk: c=light.set_alts(c,{i:desc[:150] for i in wk})
     assert not light.audit(c)['weakalt'],k
     out[p]={'content':c}
 json.dump(out,open('new-content.json','w'),ensure_ascii=False,indent=1)
