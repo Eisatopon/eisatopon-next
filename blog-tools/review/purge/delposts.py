@@ -15,5 +15,10 @@ for pid,reason in items:
     except Exception: pass
     try: bl.get(pid);st='STILL'
     except Exception as e: st='DELETED' if '404' in str(e) else 'ERR'
+    if st=='STILL':  # η πρώτη DELETE μετά από αδράνεια μερικές φορές δεν εφαρμόζεται· ξαναδοκιμάζουμε
+        try: bl._req(bl.B+pid+'?useTrash=true','DELETE')
+        except Exception: pass
+        try: bl.get(pid);st='STILL'
+        except Exception as e: st='DELETED' if '404' in str(e) else 'ERR'
     L.append([reason,pid,p.get('title'),st]);print(pid,st,p.get('title')[:60])
 json.dump(L,open(log,'w'),ensure_ascii=False,indent=0)
