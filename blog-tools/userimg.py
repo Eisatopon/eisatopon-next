@@ -17,12 +17,13 @@ ALT={'01':'Πράσινος πίνακας γεμάτος μαθηματικού
  '24':'Τύποι άλγεβρας και ολοκληρωτικού λογισμού σε σκοτεινό φόντο','25':'Μαθηματικοί τύποι και σχήματα γύρω από τη λέξη Math σε μαυροπίνακα',
  '26':'Πράσινος πίνακας με σύμβολα, τύπους και γεωμετρικά σχήματα','27':'Ολοκληρώματα και όριο γραμμένα με κιμωλία σε πράσινο πίνακα',
  '28':'Χέρι γράφει τη λέξη Calculus με κιμωλία σε μαυροπίνακα'}
-NAMES=sorted(ALT)
+# Μόνο εικόνες με πλάτος ≥ 600 px (οι μικρές μετακινήθηκαν στο userimgs/small — βγαίνουν θολές, παράπονο χρήστη 11 Δεκ)
+NAMES=sorted(k for k in ALT if os.path.exists(os.path.join(D,k+'.jpg')))
 def blk(i):
     n=NAMES[i%len(NAMES)];p=os.path.join(D,n+'.jpg');w,h=Image.open(p).size
     d=base64.b64encode(open(p,'rb').read()).decode()
     return (f'<div style="text-align:center;margin:0 0 10px;"><img src="data:image/jpeg;base64,{d}" alt="{ALT[n]}" '
-            f'style="display:block;margin:0 auto;width:{min(600,w)}px;max-width:100%;height:auto;" width="{w}" height="{h}"/></div>\n'),n
+            f'style="display:block;margin:0 auto;width:600px;max-width:100%;height:auto;" width="{w}" height="{h}"/></div>\n'),n
 
 U=os.path.join(D,'usage.json')
 def pick():
