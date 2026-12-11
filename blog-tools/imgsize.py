@@ -42,3 +42,21 @@ def fix(c):
     c=re.sub(r'<img\b[^>]*>',one,c)
     c=NB.sub(r'\1',c)
     return c,cp,log
+
+EMPTY=re.compile(r'<(div|p|span|b)\b[^>]*>(?:\s|&nbsp;|<br\s*/?>)*</\1>')
+def leadclean(c):
+    """Αφαιρεί κενά στοιχεία (<div><br/></div>, <p>&nbsp;</p> κ.λπ.) πριν από το πρώτο πραγματικό περιεχόμενο."""
+    m=re.search(r'<img\b|<iframe\b|[^\s<>&;]{2,}(?![^<]*>)',re.sub(r'<article[^>]*>','',c,1))
+    # όριο: θέση πρώτου περιεχομένου στο αρχικό
+    lim=None
+    for mm in re.finditer(r'<img\b|<iframe\b|>([^<]*[^\s<&;][^<]*)<',c):
+        if mm.group(0).startswith('<'): lim=mm.start();break
+        t=re.sub(r'&nbsp;|\s','',mm.group(1) or '')
+        if t: lim=mm.start();break
+    if lim is None: return c
+    head,tail=c[:lim],c[lim:]
+    prev=None
+    while prev!=head:
+        prev=head;head=EMPTY.sub('',head)
+    head=re.sub(r'(<article[^>]*>)\s*(?:<br\s*/?>\s*)+',r'\1',head)
+    return head+tail
