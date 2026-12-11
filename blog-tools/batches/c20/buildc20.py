@@ -161,6 +161,7 @@ for k,p in enumerate(ids):
         bl=BLK.findall(c)
         for i,n in sorted(FIMG[k].items(),reverse=True): c=c.replace(bl[i],n,1)
     c=re.sub(r'(src="https://blogger\.googleusercontent\.com/img/a/[^"=]+)=w\d+-h\d+"',r'\1=s1600"',c)
+    c=re.sub(r'(src="https://blogger\.googleusercontent\.com/img/a/[^"=]+)=s\d+"',r'\1=s1600"',c)
     c=c.translate(UMI)
     if k in FULL:
         art=re.match(r'<article[^>]*>',c).group(0)
