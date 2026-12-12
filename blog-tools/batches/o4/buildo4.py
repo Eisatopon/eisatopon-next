@@ -117,7 +117,8 @@ TY={2:[(re.compile(r'<a href="https://x\.com/CalculusCanvas"[^>]*>(.*?)</a>',re.
      ('\\Omega = \\int_{0}^{1} \\frac{\\arccos(x)','J = \\int_{0}^{1} \\frac{\\arccos(x)'),('\\, dx \\cong','\\, dx ='),
      ('= \\frac{7}{8} \\zeta(3). \\]','= \\frac{7}{8} \\zeta(3). \\] Επομένως \\(\\Omega=\\pi J=\\dfrac{7\\pi}{8}\\zeta(3)\\approx 3{,}304\\).')],
  26:[('http://ebooks.edu.gr/','https://ebooks.edu.gr/')],
- 39:[('υπολογιατεί','υπολογιστεί')]}
+ 39:[('υπολογιατεί','υπολογιστεί')],
+ 23:[(re.compile(r'<div class="separator"[^>]*>\s*<a [^>]*moz4Ecq30BjPA9oM[^>]*>\s*<img[^>]*>\s*</a>\s*</div>',re.S),'')]}
 GL=[('Nα ','Να '),('Kάντε','Κάντε'),('Toυ ','Του '),('Tου ','Του '),('Aν ','Αν '),('Aπό','Από'),('Mε ','Με '),('΄Εστω','Έστω'),('∆','Δ'),('µ','μ'),
     ('https://eisatopon.blogspot.com/','https://www.eisatopon.gr/'),('http://eisatopon.blogspot.gr/','https://www.eisatopon.gr/')]
 def _comp(f):
