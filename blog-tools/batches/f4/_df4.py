@@ -122,7 +122,8 @@ PRE={2:FIX([('<strong>Διάρκεια: 1 διδακτική ώρα ⏳</strong>
  28:FIX([('<a href="https://x.com/LukeSelfwalker"></a><a href="https://x.com/LukeSelfwalker">@LukeSelfwalker</a>','Πηγή: @LukeSelfwalker')]),
  30:RX(r'<div class="separator" style="clear: both; text-align: left;">Click <a href="(https://www\.google\.com/search\?[^"]*)">here</a>\.</div>',r'<p style="text-align: justify;">Η «συνάρτηση-λουλούδι»: \\(z=100-\\dfrac{3}{\\sqrt{x^2+y^2}}+\\sin\\sqrt{x^2+y^2}+\\dfrac{\\sqrt{200-(x^2+y^2)+10\\sin x+10\\sin y}}{1000}\\), για \\(-15\\le x,y\\le 15\\) και \\(90\\le z\\le 101\\). Γράφημα μέσω <a href="\1">αναζήτησης Google</a>.</p>'),
  35:FIX([('<ul><li>Identify characteristic of odd and even root functions.</li><li>Determine the properties of transformed root function.</li></ul>','<ul><li>Χαρακτηριστικά των ριζικών συναρτήσεων άρτιας και περιττής τάξης.</li><li>Ιδιότητες των μετασχηματισμένων ριζικών συναρτήσεων.</li></ul>'),('Click on the image.','Κάντε κλικ στην εικόνα για το πλήρες κείμενο (Lumen Learning).')]),
- 45:F45}
+ 45:F45,
+ 14:CH(RX(r'<div class="separator"[^>]*><a [^>]*><img[^>]*ssstwitter\.com_1733485970167\.gif[^>]*/></a></div>',''),FIX([('Κάντε κλικ <a href="https://www.geogebra.org/m/k6udz2vy">εδώ</a>, για να δείτε το αρχείο Geogebra.','Δραστηριότητα GeoGebra για το πεδίο ορισμού και το σύνολο τιμών μιας συνάρτησης από τη γραφική της παράσταση. Κάντε κλικ <a href="https://www.geogebra.org/m/k6udz2vy">εδώ</a>, για να δείτε το αρχείο GeoGebra.')]))}
 FIMG={}
 TY={}
 GL=[('https://eisatopon.blogspot.com/','https://www.eisatopon.gr/')]
