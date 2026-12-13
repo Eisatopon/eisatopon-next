@@ -118,7 +118,7 @@ def FIX(L):
         return c
     return f
 FIMG={}
-TY={17:[(re.compile(r'</div>\s*</article>\s*\Z'),'</div></div>\n</article>\n')],25:[('$$f(χ)=','$$f(x)=')],48:[('ϕ','φ'),('ϑ','θ')],1:[('να λυθεί η εξίσωση:','να λυθεί η ανίσωση:')],
+TY={17:[(re.compile(r'</div>\s*</article>\s*\Z'),'</div></div>\n</article>\n')],25:[('$$f(χ)=','$$f(x)=')],48:[('ϕ','φ'),('ϑ','θ'),('ϱ','ρ'),('ϐ','β'),('δισσεκατομύρια','δισεκατομμύρια'),('τετριμένες','τετριμμένες'),('$<span style="text-align: center;">\\dfrac{1}{2}$</span>','\\(\\dfrac{1}{2}\\)')],1:[('να λυθεί η εξίσωση:','να λυθεί η ανίσωση:')],
  18:[('}) + \\dfrac{f(3)}{f(2)}) + ..... + \\dfrac{f(2021)}{f(2020)})$','} + \\dfrac{f(3)}{f(2)} + \\cdots + \\dfrac{f(2021)}{f(2020)}$')]}
 GL=[('https://eisatopon.blogspot.com/','https://www.eisatopon.gr/')]
 def _comp(f):
