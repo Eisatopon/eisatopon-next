@@ -145,7 +145,16 @@ def F7(c):
 <p style="text-align: justify;">📄 <a href="https://www.isinj.com/mt-usamo/The%20quest%20for%20functions.%20Functional%20equations%20for%20the%20beginners%20-%20Vaderlind%20P.%20(2005).pdf">Άνοιγμα των σημειώσεων (PDF, στα αγγλικά)</a></p>
 </article>
 '''
-PRE={11:F11,40:F40,7:F7,
+
+import urllib.parse as _up
+def F17(c):
+    def r(m):
+        src=m.group(1);q=re.search(r'latex=([^&]+)',src)
+        tex=_up.unquote_plus(q.group(1).replace('&amp;','&')).strip()
+        return ('\\('+tex+'\\)') if '&amp;s=0' in src or '&s=0' in src else ('\\['+tex+'\\]')
+    c,n=re.subn(r'<img[^>]*src="(https://s0\.wp\.com/latex\.php\?latex=[^"]+)"[^>]*/?>',r,c);assert n==3,n
+    return c
+PRE={17:F17,11:F11,40:F40,7:F7,
  13:FIX([('<a href="https://mathworld.wolfram.com/TauFunction.html">Ramanujan\'s tau function</a>','Η συνάρτηση \\(\\tau(n)\\) μετράει το πλήθος των θετικών διαιρετών του \\(n\\) (συμβολίζεται και \\(d(n)\\)· π.χ. \\(\\tau(12)=6\\)). Δείτε τη <a href="https://mathworld.wolfram.com/DivisorFunction.html">συνάρτηση διαιρετών</a> στο MathWorld. Δεν πρέπει να συγχέεται με τη συνάρτηση τ του Ramanujan.')]),
  16:FIX([('<a href="https://www.youtube.com/watch?v=XDnksOa3GMk">Euler’s Totient Function (Phi Function)</a>','<p style="text-align: justify;">Η συνάρτηση \\(\\varphi(n)\\) του Euler μετράει τους θετικούς ακεραίους που δεν ξεπερνούν το \\(n\\) και είναι πρώτοι προς αυτό (π.χ. \\(\\varphi(10)=4\\)). Βίντεο: <a href="https://www.youtube.com/watch?v=XDnksOa3GMk">Euler’s Totient Function (Phi Function)</a>.</p>')]),
  36:FIX([('<a href="https://t5k.org/glossary/page.php?sort=SigmaFunction">Sigma Function</a>','Η συνάρτηση \\(\\sigma(n)\\) είναι το άθροισμα των θετικών διαιρετών του \\(n\\) (π.χ. \\(\\sigma(12)=1+2+3+4+6+12=28\\)). Δείτε τη <a href="https://t5k.org/glossary/page.php?sort=SigmaFunction">συνάρτηση σ</a> στο λεξικό των Prime Pages.')]),
