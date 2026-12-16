@@ -1,0 +1,1468 @@
+{
+"0": [
+[
+"$1204 μοίρες",
+"$120$ μοίρες"
+],
+[
+"alt=\"Από την Ολλανδική Μαθηματική Ολυμπιάδα Εφήβων $2008$\"",
+"alt=\"Από την Ολλανδική Μαθηματική Ολυμπιάδα Εφήβων 2008\""
+]
+],
+"2": [
+[
+"ο περιττός θετικός ακέραιος είναι",
+"ο περιττός θετικός ακέραιος \\(n\\) είναι"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7d1efbc382d3662dc2ae4be47ec4f92c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ\"/>",
+"\\(a_1,a_2,...,a_{2008}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b5585f72c2dca7f5ca73796340da155c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\(1,2,...,2008\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/6958723e05e0d5dc29691b5daa048fac.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\(i\\in\\{a_1,a_2,...,a_i\\}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/15d5ddc8ee8072fafebbb0c103f75e86.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 4\"/>",
+"\\(2\\le i \\le2008\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0fdb8c0de31b75f1fe3926f61cd85767.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(a_1,a_2,...,a_{10}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/15152c5a74b8907fc70749d595a8e6df.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(1,2,...,10\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/991a475817391e10e2104635660a7a42.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(a_i\\gt a_{2i}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e73ad2e4526e4896148f3b8639d847b0.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(1 \\le i \\le 5\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8ffc6a8882eba00f9b5ffec619929c1c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(a_i\\gt a_{2i+1}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/74c60aa3d1affe76600acce0b6c0f367.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(1 \\le i \\le 4\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9dd4e461268c8034f5c8564e155c67a6.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(x\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/415290769594460e2e485922904f345d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(y\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/20ccca28b6c2c49348566617b46c19a3.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(x^n-2x=y^n-2y\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d0e826f3feca4b278320c46481c22306.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(x = y\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/96bee3237a70bf8577da50732cca3b6b.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(n \\geq 2\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8ca6cb0cb754d8326a30b55107b5b378.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(0\\lt x_1\\leq x_2\\leq ...\\leq x_n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ef566f2c2eedaa0f7004706358a0b463.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(x_1 + x_2 + ... + x_n = 1\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1fc277c6b6981c6321a6036b34f7519b.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(x_n \\leq \\dfrac{2}{3}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c7212c5a3bdbf45b7b0e00dddbd941a3.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 20\"/>",
+"\\(1 \\leq k \\leq n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e000b18f70e140e90231f44170e86997.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 21\"/>",
+"\\(\\dfrac{1}{3} \\leq x_1+x_2+...+x_k \\lt \\dfrac{2}{3}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b8b965ad4bca0e41ab51de7b31363a1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 22\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/20a63113f1b0aef361ef0be9aa12cd3e.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 23\"/>",
+"\\(15n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a85803f14639bef7f4539bad631d088c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 24\"/>",
+"\\(5\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2e0a8f7435e9e48c3f86c8d72266a034.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 25\"/>",
+"\\(6n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9d2f552bacd4762b250afd8e3df08e5d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 26\"/>",
+"\\(3n\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cf326524548b2cf10050459e96fc97ad.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 44ο ΤΕΣΤ - Εικόνα 27\"/>",
+"\\(10n\\)"
+]
+],
+"5": [
+[
+"<b>ΘΕΜΑ 1o</b>",
+"<b>ΘΕΜΑ 1ο</b>"
+],
+[
+"<b>ΘΕΜΑ 2o</b>",
+"<b>ΘΕΜΑ 2ο</b>"
+],
+[
+"<b>ΘΕΜΑ 3o</b>",
+"<b>ΘΕΜΑ 3ο</b>"
+],
+[
+"<b>ΘΕΜΑ 4o</b>",
+"<b>ΘΕΜΑ 4ο</b>"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/802c85e2fc61bf5e479543f5bde7c591.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ\"/>",
+"\\(\\alpha, \\beta\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3cf4a79a4535cfc8292e341b0f76aada.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\(\\left ( \\alpha + 2 \\right ) \\left ( \\beta + 2 \\right ) = 8\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e7d310d7c2ab393866f1568e8a803eb6.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\[\\Pi=\\alpha\\beta+2\\sqrt{\\alpha^2+\\beta^2+8-\\sqrt{2(\\alpha^2+4)(\\beta^2+4)}}\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/aa88c580f7bb1d49c9e28fe153d9839d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(1, 2, . . . , 10\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/fe95ae6060618172311e1c8b16995d1c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(1, 3, 5, 4, 6, 7, 8, 9, 10,2\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c4ca4238a0b923820dcc509a6f75849b.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(1\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a87ff679a2f3e71d9181a67b7542122c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(4\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b8b965ad4bca0e41ab51de7b31363a1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f10bc3c94b77e1d6b9f98106daf335c1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(x,y\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ba48273974406b9cd44b14f463f1edf0.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(\\sqrt{n}+\\sqrt{n+1}\\lt \\sqrt{x}+\\sqrt{y}\\lt \\sqrt{4n+2}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cb08ca4a7bb5f9683c19133a84872ca7.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(ABCD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/17a420b06b8283c59f9d2fa6dc5826cc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(\\angle DAB + \\angle ABC = 120^{\\circ}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ecd4d2b213709dcc0b290fc7bdac6796.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(ACE, \\ BDF, \\ CDG\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9e4f26770c6790bf9928de7638130d79.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(E,F,G\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ca11a02be68e153e44cac52ad74284b2.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(AC,BD,CD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0c6ed112a9eb109891082295b6e83622.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(AB\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9e4f26770c6790bf9928de7638130d79.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 41ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(E,F,G\\)"
+]
+],
+"6": [
+[
+"της εβδομάδας και ψέμματα τις υπόλοιπες",
+"της εβδομάδας και ψέματα τις υπόλοιπες"
+],
+[
+"\"αύριο θα πω ψέμματα\"",
+"\"αύριο θα πω ψέματα\""
+],
+[
+"\"αύριο δεν θα πω ψέμματα\"",
+"\"αύριο δεν θα πω ψέματα\""
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2237cb8311a5112741c0d35ae8e56656.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ\"/>",
+"\\(ABC ( AB=AC)\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9efe378b6b25f199db311a009051234b.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\(D,E\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1c82f1f08f1e0404dda6a37e41292e65.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\(AB,AC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0c349a59b6070c0834d964b4bda35c7a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 4\"/>",
+"\\(AD=CE\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/69691c7bdcc3ce6d5d8a1361f22d04ac.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(M\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4170acd6af571e8d0d59fdad999cc605.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(CD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8d9c307cb7f3c4a32822a51922d1ceaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(N\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ea8a1a99f6c94c275a58dcd78f418c1f.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(AE\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/615527b14b2fbd51151e9cab86d1b1ad.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(MN\\perp BC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8ce4b16b22b58894aa86c421e8759df3.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(k\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b8b965ad4bca0e41ab51de7b31363a1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b6901e43ddfbf3a929c938a5d7bd635.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(n2^k-7\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/6b5249037f93c505fa25e29513829294.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(x,y,z\\gt 0\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/dd642e48cb7ab5408035078ebde72a82.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(x+y+z=xy+yz+zx\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4427257256beb581d91d104de2b6efe9.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\[\\mathcal{F}=\\frac{xy}{x+y}+\\frac{yz}{z+y}+\\frac{zx}{z+x}\\gt 1\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/34a1daa525357407b6d649a9abf72941.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 40ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(\\mathcal{F}\\)."
+]
+],
+"9": [
+[
+"Canadian Mathematical Ollympiad 2015\"/></a><span>",
+"Canadian Mathematical Olympiad 2015\"/></a><span>"
+],
+[
+"Canadian Mathematical Ollympiad 2015 - Εικόνα 2\"",
+"Canadian Mathematical Olympiad 2015 - Εικόνα 2\""
+]
+],
+"10": [
+[
+"alt=\"Mathematical Olympiads 1996-1997: Olympiad Problems from Around the World\"",
+"alt=\"Mathematical Olympiads 1997-1998: Problems and Solutions from Around the World\""
+]
+],
+"12": [
+[
+"href=\"https://matholympiad.org.bd/questions/3-bdmo-2004\"",
+"href=\"https://drive.google.com/drive/folders/1RwAD25J0gqT2lDVo5eUIscUJGfRfEtPt\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/4-bdmo-2005\"",
+"href=\"https://drive.google.com/drive/folders/19ggOXOwUQqYfxX3LH3qdwoxuCx1VyQ0a\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/5-bdmo-2006\"",
+"href=\"https://drive.google.com/drive/folders/1QhaGxP7my315jPRM8qhEI5ti1JR5nqt5\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/6-bdmo-2007\"",
+"href=\"https://drive.google.com/drive/folders/1OdaUvhtMlumhNJr-lLuoKmVeJ9jxE_rD\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/7-bdmo-2008\"",
+"href=\"https://drive.google.com/drive/folders/1RUENisoKZF4E_TjEHa1BKbx8wqVqkfDx\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/8-bdmo-2009\"",
+"href=\"https://drive.google.com/drive/folders/1Gp5XpRAfH0aDmO7xm_MFfI4iF9IpqJfW\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/9-bdmo-2010\"",
+"href=\"https://drive.google.com/drive/folders/1d6m1Z3nvUv3PYxW_xEoDBUV_CEM8km2n\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/10-bdmo-2011\"",
+"href=\"https://drive.google.com/drive/folders/1teEg4q2dw0a65wsiALcv2OlHp2B4Izdi\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/11-bdmo-2012\"",
+"href=\"https://drive.google.com/drive/folders/1RZxAlSBAKTmC4JKmVif5Vku-Lrf5e0ce\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/12-bdmo-2013\"",
+"href=\"https://drive.google.com/drive/folders/1y6_4sfEXIG0eNQbga11OjGqi-t6YwRmJ\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/13-bdmo-2014\"",
+"href=\"https://drive.google.com/drive/folders/15vP-iVhv0rHvjuxQf8GbeJkGKS0d6P4v\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/14-bdmo-2015\"",
+"href=\"https://drive.google.com/drive/folders/1i0ovKVzXvTdQL06Lv7LhXx-o-ojcCwKc\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/15-bdmo-2016\"",
+"href=\"https://drive.google.com/drive/folders/1aoQKIO4W3xVt67HKKK7McMeE9phJNwP7\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/16-bdmo-2017\"",
+"href=\"https://drive.google.com/drive/folders/1DgebyRbm4C79GrCxakL7_1GWg9jDu3RM\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/18-bdmo-2018\"",
+"href=\"https://drive.google.com/drive/folders/1tBbVliC1Bk7bFK7fdZAdAu7AOPf7GE4Q\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/19-bdmo-2019\"",
+"href=\"https://drive.google.com/drive/folders/15QFxsriXMQEqAR07MHjyZINW_3w5R_EB\""
+],
+[
+"<a href=\"https://matholympiad.org.bd/questions/21-bdmo-2020\"></a><a href=\"https://matholympiad.org.bd/questions/21-bdmo-2020\">BdMO 2020</a>",
+"<a href=\"https://drive.google.com/drive/folders/1UCj-MytGTehuFvUfg8SlxwnVfiYqoXDd\">BdMO 2020</a>"
+],
+[
+"href=\"https://matholympiad.org.bd/questions/22-bdmo-2021\"",
+"href=\"https://drive.google.com/drive/folders/1_a6k506wtTAc17b5ZSeXswLcvXal6MUL\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/23-bdmo-2022\"",
+"href=\"https://drive.google.com/drive/folders/1uPirxC2m0SRhyktOBhkQPq3xfnUXwgqx\""
+],
+[
+"href=\"https://matholympiad.org.bd/questions/24-bdmo-2023\"",
+"href=\"https://drive.google.com/drive/folders/1zwjQHZAKTyxhKu_21_IF0ngHyePirQNm\""
+]
+],
+"16": [
+[
+"<div style=\"text-align: justify;\">Πηγή:&nbsp;</div>",
+"<div style=\"text-align: justify;\">Πηγή: <a href=\"https://financefeeds.com/xtx-markets-announces-10-million-fund-to-go-beyond-chatgpt-in-math/\">FinanceFeeds</a></div>"
+]
+],
+"22": [
+[
+"so that they were be able to give",
+"so that they were able to give"
+]
+],
+"23": [
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2017/FinalRound/Exam/englishFinalRound2017.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2017/FinalRound/Exam/germanFinalRound2017.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2017/Selection/Exam/englishSelection2017.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2017/Selection/Exam/germanSelection2017.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2016/FinalRound/Exam/englishFinalRound2016.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2016/FinalRound/Exam/germanFinalRound2016.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2016/Selection/Exam/englishSelection2016.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2016/Selection/Exam/germanSelection2016.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2015/FirstRound/Exam/englishFirstRound2015.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2015/FirstRound/Exam/germanFirstRound2015.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2015/FinalRound/Exam/englishFinalRound2015.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2015/FinalRound/Exam/germanFinalRound2015.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2015/Selection/Exam/englishSelection2015.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2015/Selection/Exam/germanSelection2015.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2014/FirstRound/Exam/englishFirstRound2014.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2014/FirstRound/Exam/germanFirstRound2014.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2014/FinalRound/Exam/englishFinalRound2014.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2014/FinalRound/Exam/germanFinalRound2014.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2014/Selection/Exam/englishSelection2014.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2014/Selection/Exam/germanSelection2014.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2013/FirstRound/Exam/englishFirstRound2013.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2013/FirstRound/Exam/germanFirstRound2013.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2013/FinalRound/Exam/englishFinalRound2013.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2013/FinalRound/Exam/germanFinalRound2013.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2013/Selection/Exam/englishSelection2013.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2013/Selection/Exam/germanSelection2013.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2012/FirstRound/Exam/englishFirstRound2012.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2012/FirstRound/Exam/germanFirstRound2012.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2012/FinalRound/Exam/englishFinalRound2012.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2012/FinalRound/Exam/germanFinalRound2012.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2012/Selection/Exam/englishSelection2012.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2012/Selection/Exam/germanSelection2012.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2011/FirstRound/Exam/englishFirstRound2011.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2011/FirstRound/Exam/germanFirstRound2011.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2011/FinalRound/Exam/englishFinalRound2011.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2011/FinalRound/Exam/germanFinalRound2011.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2011/Selection/Exam/englishSelection2011.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2011/Selection/Exam/germanSelection2011.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2010/FirstRound/Exam/englishFirstRound2010.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2010/FirstRound/Exam/germanFirstRound2010.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2010/FinalRound/Exam/englishFinalRound2010.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2010/FinalRound/Exam/germanFinalRound2010.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2010/Selection/Exam/englishSelection2010.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2010/Selection/Exam/germanSelection2010.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2009/FirstRound/Exam/englishFirstRound2009.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2009/FirstRound/Exam/germanFirstRound2009.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2009/FinalRound/Exam/englishFinalRound2009.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2009/FinalRound/Exam/germanFinalRound2009.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2009/Selection/Exam/englishSelection2009.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2009/Selection/Exam/germanSelection2009.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2008/FirstRound/Exam/englishFirstRound2008.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2008/FirstRound/Exam/germanFirstRound2008.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2008/FinalRound/Exam/englishFinalRound2008.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2008/FinalRound/Exam/germanFinalRound2008.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2008/Selection/Exam/englishSelection2008.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2008/Selection/Exam/germanSelection2008.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2007/FirstRound/Exam/englishFirstRound2007.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2007/FirstRound/Exam/germanFirstRound2007.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2007/FinalRound/Exam/englishFinalRound2007.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2007/FinalRound/Exam/germanFinalRound2007.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2007/Selection/Exam/englishSelection2007.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2007/Selection/Exam/germanSelection2007.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2006/Selection/Exam/englishSelection2006.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2006/Selection/Exam/germanSelection2006.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2005/FirstRound/Exam/englishFirstRound2005.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2005/FirstRound/Exam/germanFirstRound2005.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2005/FinalRound/Exam/englishFinalRound2005.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2005/FinalRound/Exam/germanFinalRound2005.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2005/Selection/Exam/englishSelection2005.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2005/Selection/Exam/germanSelection2005.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2004/FirstRound/Exam/englishFirstRound2004.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2004/FirstRound/Exam/germanFirstRound2004.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2004/FinalRound/Exam/englishFinalRound2004.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2004/FinalRound/Exam/germanFinalRound2004.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2004/Selection/Exam/englishSelection2004.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2004/Selection/Exam/germanSelection2004.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2003/PreSelection/Exam/englishPreSelection2003.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2003/PreSelection/Exam/germanPreSelection2003.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2003/Selection/Exam/englishSelection2003.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2003/Selection/Exam/germanSelection2003.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2002/Selection/Exam/englishSelection2002.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2002/Selection/Exam/germanSelection2002.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2000/Selection/Exam/englishSelection2000.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/2000/Selection/Exam/germanSelection2000.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/1999/Selection/Exam/englishSelection1999.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/1999/Selection/Exam/germanSelection1999.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/1998/Selection/Exam/englishSelection1998.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/1998/Selection/Exam/germanSelection1998.pdf\""
+],
+[
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/1997/Selection/Exam/englishSelection1997.pdf\"",
+"href=\"https://mathematical.olympiad.ch/fileadmin/user_upload/Archiv/Intranet/Olympiads/Mathematics/deploy/exams/1997/Selection/Exam/germanSelection1997.pdf\""
+]
+],
+"1": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8ab90ba11b1128242527bb15a5165f35.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ\"/>",
+"\\[\\left\\{\\begin{array}{l} x^4-y^4=240 \\\\ x^3-2y^3=3(x^2-4y^2)-4(x-8y) \\end{array}\\right.\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0de8e3ab30173ad84faa06f2c6782f46.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\(29\\times 29\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ac627ab1ccbdb62ec96e702f07f6425b.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 4\"/>",
+"\\(99\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/6388105c494f1610d57ec1a1c2b51bdf.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(2\\times 2\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cb08ca4a7bb5f9683c19133a84872ca7.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(ABCD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/dae65bad4b5e46f87c46b58a336aef8b.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(AB\\lt CD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44c29edb103a2872f519ad0c9a0fdaaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e182ebbc166d73366e7986813a7fc5f1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(AD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f85b7b377112c272bc87f3e73f10508d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(BC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/64bd82be2f900e31c0c58b47fb919c28.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(PCD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b86fc6b051f63d73de262d4c34e3a0a9.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(AB\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f09564c9ca56850d4cd6b3319e541aee.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(Q\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e1e1d3d40573127e9ee0480caf1283d6.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(R\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5dbc98dcc983a70728bd082d1a47546e.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(S\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b9ece18c950afbfa6b0fdbfa4ff731d3.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(T\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44c29edb103a2872f519ad0c9a0fdaaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cb08ca4a7bb5f9683c19133a84872ca7.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(ABCD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e02b0a86075b2b1828478f8471e53b26.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 46ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(QRST\\)"
+]
+],
+"3": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/70623d96ac2e03af814c12d092c446fc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ\"/>",
+"\\(2\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c59471f3ce70ca3107957a84ae0d3d9d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\(4\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c4ba836de333cd4139f111ca69ea03c8.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\(6\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/08f90c1a417155361a5c4b8d297e0d78.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 4\"/>",
+"\\(2000\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c233fa4ba7235c390adff9b53b6bbb07.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(A=\\left\\{\\frac{1}{2},\\frac{1}{3},\\frac{1}{4},...,\\frac{1}{2000},\\frac{1}{2001}\\right\\}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cb08ca4a7bb5f9683c19133a84872ca7.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(ABCD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/69691c7bdcc3ce6d5d8a1361f22d04ac.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(M\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b86fc6b051f63d73de262d4c34e3a0a9.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(AB\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44c29edb103a2872f519ad0c9a0fdaaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9d5ed678fe57bcca610140957afab571.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/64354f9f808374d56e3e634260fd115a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(CM\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8d9c307cb7f3c4a32822a51922d1ceaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(N\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/70aca988968a6365b77cd49b992ccbae.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(CP\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e17375cb9d9eb821799f9b966e74320d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(\\angle DAN\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e2fca8135c2fadca093abd79a6b1c0d2.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(DP\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/12f31853fb6eae539a2a6883f2fca0ea.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(Q\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/fa8558aef80dc8761178e214d4dd31fc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(BMQN\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b8b965ad4bca0e41ab51de7b31363a1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2e0a8f7435e9e48c3f86c8d72266a034.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 20\"/>",
+"\\(6n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/fa7674a88b1ff1139a00caf969933a8c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 21\"/>",
+"\\(3n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/fa7674a88b1ff1139a00caf969933a8c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 22\"/>",
+"\\(3n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b8b965ad4bca0e41ab51de7b31363a1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 23\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/32b7955f9b36651f0303b1fd2a5d02c2.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 24\"/>",
+"\\(1\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2ad50262a729bb40781f00b78fabf7cc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 25\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/70623d96ac2e03af814c12d092c446fc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 26\"/>",
+"\\(2\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b8b965ad4bca0e41ab51de7b31363a1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 27\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d9cb741476305f454667e117d9e4f7ba.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 28\"/>",
+"\\(3\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/944d5432e92670da42f79d2ce60b758d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 43ο ΤΕΣΤ - Εικόνα 29\"/>",
+"\\[x^yy^x=(x+y)^z\\]"
+]
+],
+"4": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/48d2e15ac57bfe8e0490312bd6a5d0ee.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\(\\angle B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4144e097d2fa7a491cec2a7a4322f2bc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\(AC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b69137a4d7f1bc5b9fa27e655151af34.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 4\"/>",
+"\\(P\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/dd7536794b63bf90eccfd37f9b147d7f.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(I\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/89d0093de97625e12a19cbc3a2519bb7.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\[AP+AB = CB\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/db974238714ca8de634a7ce1d083a14f.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(API\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d98c56dbf48c159c64798af0071933f3.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(K=\\{1,2,3,...,2012\\}\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/6c30b42101939c7bdf95f4c1052d615c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(A,B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a5f3c6a11b03839d46af9fb43c97c188.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(K\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b147e45ab8021f09746971725c5b5705.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(|A |\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f183a41a692b99381adfe436e7238d04.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(|B |\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7fc56270e7a70fa81a5935b72eacbe29.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9d5ed678fe57bcca610140957afab571.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/fbe4bcb31c4fe910572a6b77f19a2904.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(|A|\\cdot|B|\\geq 4023\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5a672b3584c6f591ce83fa68d11947b9.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(A-A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e571762497fbf76ab8dfa2065c05e935.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(B-B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f0d5c6d3ac060d900bc2ac18b5d014e5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 20\"/>",
+"\\(X-X\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b0d595e76763af3373ae48ffc2ed953.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 21\"/>",
+"\\(\\{k-r:k,r\\in X,k\\neq r\\}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a44c56c8177e32d3613988f4dba7962e.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 22\"/>",
+"\\(a,b,c\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9fa09ff69ef9c8716945a7e3f3bc0502.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 23\"/>",
+"\\(a+b+c=3\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/874cc4348921de52484187fda152c61c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 42ο ΤΕΣΤ - Εικόνα 24\"/>",
+"\\(\\frac{1}{2+a^2+b^2}+\\frac{1}{2+b^2+c^2}+\\frac{1}{2+c^2+a^2}\\leqslant\\frac{3}{4}\\)"
+]
+],
+"8": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3eb75e1f19f25102856eb4fd0c90e195.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ\"/>",
+"\\[a^3+b^5+c^7+d^{11}=e^{13}\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/bab07a8d585ac51c785590b1f383de3a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\((A, B)\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3e455472f31a889a6b9ab7084cbd1798.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 4\"/>",
+"\\(A, B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/fc43eb65c1975d3091a1f5c07589dc24.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(\\{1, 2, ... , 5\\}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1d692925920a6f5ff7d9b834b166debc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(A\\subseteq B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/07293031e4ec09f6cb4c67388e29f5ab.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(B\\subseteq A\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/6f477c185aa844eb54d7fb16d1210f5a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(A B C D E F\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44c29edb103a2872f519ad0c9a0fdaaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/16aff38a3bb5aaa9b2fbcc286e79ffbd.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(PABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b0740abd3646fdb8ccfd82e3baa2b840.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(P D E F\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/41158a3feb3dd76247a9fb35a93e8217.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(PA = BC = PD = EF\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e7c9f7031a9d64ec3e93fe44d2c159a9.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(AB = PC = DE = PF\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2db95e8e1a9267b7a1188556b2013b33.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(l\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/06fa567b72d78b7e3ea746973fbbd1d5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(AF\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5fe8be8142928742303689dc92c83c5a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(PCD\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2db95e8e1a9267b7a1188556b2013b33.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(l\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b69137a4d7f1bc5b9fa27e655151af34.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(P\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e119038ee4ea86c884d21a6ac4d2ac66.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(a,b,c\\in\\mathbb{R}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1f0a63a52c3c83b38f07ba4eabbf534c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 20\"/>",
+"\\(a+b+c=0\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f0eaf7ea82e15ae788fced3a77440b14.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 38ο ΤΕΣΤ - Εικόνα 21\"/>",
+"\\[a^2b^2+b^2c^2+c^2a^2+3\\geq 6abc.\\]"
+]
+],
+"11": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f45369d4a6858eb22149b47924e14eda.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ\"/>",
+"\\(a^3+b^3+c^3=4abc\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/54791e3bbf31efa2d5f911e611f1ff96.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\[a^2+b^2+c^2=ab+ac+bc+1\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ee6bae0eb4d3873772ede3c5b8c4351a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\[\\left(\\frac{a+b}{c}+\\frac{a+c}{b}+\\frac{b+c}{a}\\right)-(ab+ac+bc).\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0050aa3bcb229e22a16b2d17d6ef0eee.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(AB \\lt AC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3a3ea00cfc35332cedf6e5e9a32e94da.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(E\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4144e097d2fa7a491cec2a7a4322f2bc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(AC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1747c709fb4d1d1a52c9f424b3ccdf44.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(AB = AE\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e182ebbc166d73366e7986813a7fc5f1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(AD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5dbc98dcc983a70728bd082d1a47546e.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(S\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f85b7b377112c272bc87f3e73f10508d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(BC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e1354cc842cc323c307b3424ed3dfa81.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(A\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/800618943025315f869e4e1f09471012.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(F\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f623e75af30e62bbd73d6df5b50bb7b5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(D\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5dbc98dcc983a70728bd082d1a47546e.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(S\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/30f2a19aa72b7844b258670b0666f5f5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(F E\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4144e097d2fa7a491cec2a7a4322f2bc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(AC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f28870bead41dfc864160bba3e66aa60.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 20\"/>",
+"\\((m, n, p)\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/83878c91171338902e0fe0fb97a8c47a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 21\"/>",
+"\\(p\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/af1f77c349275a5da6f2c89fe9196c4b.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 22\"/>",
+"\\((m^3+n)(n^3+m)=p^3\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2449942a550471d92ccd4bec88f74327.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 23\"/>",
+"\\(A\\triangle B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7fc56270e7a70fa81a5935b72eacbe29.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 24\"/>",
+"\\(A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9d5ed678fe57bcca610140957afab571.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 25\"/>",
+"\\(B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f420f82a3b4e4b29decc5a1a5b62764a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 26\"/>",
+"\\(A\\triangle B=(A\\cup B)\\setminus (A\\cap B)\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/693a3b974c23e87e8c941211cd45cfb8.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 27\"/>",
+"\\(A_i\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/865c0c0b4ab0e063e5caa3387c1a8741.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 28\"/>",
+"\\(i\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5f1d66ac4ebcd3c91b5d87d98bf765b0.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 29\"/>",
+"\\(\\{1, 2, ... , 1000\\}\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/52832033dc54763ebac404dd2e8bf9a3.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 36ο ΤΕΣΤ - Εικόνα 30\"/>",
+"\\[A_1\\triangle (A_2\\triangle (A_3\\triangle ...\\triangle (A_{999}\\triangle A_{1000})...)).\\]"
+]
+],
+"26": [
+[
+"so that they were be able to give",
+"so that they would be able to give"
+]
+],
+"36": [
+[
+"οποιονδήποτε τριών",
+"οποιωνδήποτε τριών"
+],
+[
+"To σημείο",
+"Το σημείο"
+],
+[
+"<img style=\"text-align: justify;display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ba9bf43ad118aadf5af90daf8adbe32e.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ\"/>",
+"\\(a, b, c, d\\)"
+],
+[
+"<img style=\"text-align: center;display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/53c114d0470efae975eb5432161c8e17.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\(ab+cd\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b8b965ad4bca0e41ab51de7b31363a1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 4\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/36cb6ed5283e452800c275dd6934aecc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(n\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/844f571006f4cfc1d4f8432afba26bdc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(\\angle ABC=60^{\\circ}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8cd9b806a78b590a8b04bb665efd3921.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(\\angle ACB=40^{\\circ}\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f623e75af30e62bbd73d6df5b50bb7b5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(D\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1386a33c8084d2507f95822d41bc77e1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(BC\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b89e5a133abfb103cd888ed2cad06dc5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(C\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e2e947302065492186ace94a7e948673.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\[CD=AB+BC+AC.\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5362a389f85f50ddeb892c2725df999a.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(\\angle ADB\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/240e4e1c806a28aee1a5722bcdab4743.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\[a^2b^2(a^2+b^2-2)\\geq (a+b)(ab-1),\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0cc175b9c0f1b6a831c399e269772661.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(a\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2dd7ce2d41fb3bc94a98a058ea9f3832.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 23ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(b\\)."
+]
+],
+"37": [
+[
+"Kάντε κλικ",
+"Κάντε κλικ"
+]
+],
+"41": [
+[
+"σχήμα..",
+"σχήμα."
+],
+[
+"(a) $60◦$&nbsp; &nbsp; &nbsp;(b) $72◦$&nbsp; &nbsp; &nbsp;(c) $75◦$&nbsp; &nbsp; &nbsp;(d) $80◦$&nbsp; &nbsp; &nbsp;(ε) Άλλη απάντηση",
+"(α) $60^\\circ$&nbsp; &nbsp; &nbsp;(β) $72^\\circ$&nbsp; &nbsp; &nbsp;(γ) $75^\\circ$&nbsp; &nbsp; &nbsp;(δ) $80^\\circ$&nbsp; &nbsp; &nbsp;(ε) Άλλη απάντηση"
+]
+],
+"44": [
+[
+"Η ΙΜΟ είναι ο μεγαλύτερος και ο πιο διάσημος από όλες τις διεθνείς ολυμπιάδες",
+"Η ΙΜΟ είναι η μεγαλύτερη και η πιο διάσημη από όλες τις διεθνείς ολυμπιάδες"
+],
+[
+"Η φετινή Ολυμπιάδα έπρεπε",
+"Η Ολυμπιάδα του 2024 έπρεπε"
+]
+],
+"46": [
+[
+"<i>O Γιώργος",
+"<i>Ο Γιώργος"
+],
+[
+"1 Εύφημο Μνεία",
+"1 Εύφημη Μνεία"
+]
+],
+"49": [
+[
+">an ± 1</a>",
+"><em>a<sup>n</sup></em> ± 1</a>"
+],
+[
+"of the form an ± 1 and",
+"of the form <em>a<sup>n</sup></em> ± 1 and"
+],
+[
+"commonly occuring configurations",
+"commonly occurring configurations"
+]
+],
+"40": [
+[
+" (<a href=\"https://egmo2020.nl/\">home page</a>)",
+""
+],
+[
+" (<a href=\"http://www.egmo2018.org/\">home page</a>)",
+""
+],
+[
+" (<a href=\"https://www.egmo2017.ch/\">home page</a>)",
+""
+]
+],
+"34": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/de0ec0360350a2f3e4345a1c20bb7208.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 4\"/>",
+"\\[\\begin{cases} a^2=b^3+c^3,\\\\ a^3=b^2+c^2 \\end{cases}\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9f61d20e1fd10a3dafbe79d8695a9db8.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(\\{1,2,\\ldots,2015\\}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e182ebbc166d73366e7986813a7fc5f1.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(AD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f5d469c12fc75b25deda28687c5dc241.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(\\vartriangle ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9582c5b28916a1b0b24404097d4d664d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\((O)\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3a3ea00cfc35332cedf6e5e9a32e94da.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(E\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f0412e3c4f9232cfc64f498344ee0749.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(A\\)-"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f5d469c12fc75b25deda28687c5dc241.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(\\vartriangle ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9582c5b28916a1b0b24404097d4d664d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\((O)\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d3ac810121de7f4b9988b28c1761ae0b.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(E\\ne A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/062ab5655ac235c0cce99023ac00b4c4.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(\\vartriangle EDB,\\vartriangle EDC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1c82f1f08f1e0404dda6a37e41292e65.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(AB, AC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c22089599905924377b2bfb51176c237.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(K, L\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/669ae11d69ca2780089607519565a01d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(K\\ne B\\) και \\(L\\ne C\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f623e75af30e62bbd73d6df5b50bb7b5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(D\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7e9293e90055a83d4943872232ff638f.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 33ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(KL\\)."
+]
+],
+"35": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a886218e38f1e1b8be1caa0ba288de26.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ\"/>",
+"\\(80\\%\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0bca02d3ae9f1660cd4ae674390e0eac.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\(80\\%\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a886218e38f1e1b8be1caa0ba288de26.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\(80\\%\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8f1f56c08f93a3a0589a20b64ef42462.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\((a, b)\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/84c8be233e636883340aeedab8dfca65.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\[a+b+(a,b)^2=[a,b]=2\\cdot[a-1,b].\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c060cd5b5212e57203d7f84cd85e3a4d.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(\\mathbb{R}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3addd305a3a15d8c325379d79b8141f3.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\[\\begin{cases} 1+x^4\\le 2(y-z)^2\\\\ 1+y^4\\le 2(z-x)^2\\\\ 1+z^4\\le 2(x-y)^2 \\end{cases}\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f186217753c37b9b9f958d906208506e.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(O\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/559c983930535af2d9e30c498faadbb0.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(A, B, C, D, E, F\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7cd17479056db5fe0b80f33f3d08e8da.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(BD\\perp CF\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e741a287fa9a5b9d3982dc47c8d04449.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(CF, BE, AD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/69691c7bdcc3ce6d5d8a1361f22d04ac.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(M\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9d5ed678fe57bcca610140957afab571.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4144e097d2fa7a491cec2a7a4322f2bc.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(AC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8d9c307cb7f3c4a32822a51922d1ceaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(N\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f623e75af30e62bbd73d6df5b50bb7b5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(D\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7a86131338bf955e0a56311f264aa6aa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(CE\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a6c9902f519bac60f98f779e79b5d118.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 28ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(AE\\parallel MN\\)"
+]
+],
+"39": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b8bdcc2fe32f52e7d765d3cfb3eb4e32.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ\"/>",
+"\\(x_1, x_2, \\ldots, x_9\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3bebf1dad4d879d7ecc3e8cf67c52f09.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 2\"/>",
+"\\[x_1^2+x_2^2+\\cdots+x_9^2\\geq 25.\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a85803f14639bef7f4539bad631d088c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 3\"/>",
+"\\(5\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0cc175b9c0f1b6a831c399e269772661.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 5\"/>",
+"\\(a\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/92eb5ffee6ae2fec3ad71c777531578f.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 6\"/>",
+"\\(b\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f8d51bdbf91b39ae6401e0408c58ee2f.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 7\"/>",
+"\\(2a-b\\), \\(a-2b\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4cc0d03c7d577c8204d58d152375ddc9.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 8\"/>",
+"\\(a+b\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2dd7ce2d41fb3bc94a98a058ea9f3832.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 9\"/>",
+"\\(b\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a90d73338b85d85b864d2b3471cd0415.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 10\"/>",
+"\\(4\\times 4\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 11\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44c29edb103a2872f519ad0c9a0fdaaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 12\"/>",
+"\\(P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f0415ca02045739d081cc5b5c7871afb.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 13\"/>",
+"\\(M_B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/6f499f8236475df8cbc8f22adb5754ce.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 14\"/>",
+"\\(M_A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a65e5fea37e3c3b57087a180ec6f345c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 15\"/>",
+"\\(k_B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/19d7691f6d9fc1dd503107094b60ab00.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 16\"/>",
+"\\(k_A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/036578329f4509e4a7be59eb39666009.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 17\"/>",
+"\\(ACP\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0024e209ac2b8d474985178d04afac1f.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 18\"/>",
+"\\(BCP\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4b5b9eab089a2e0ff9b286f012e61feb.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 19\"/>",
+"\\(ABC\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2625c1aafff46c2758d6559a95227c48.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 20\"/>",
+"\\(A, P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/6f499f8236475df8cbc8f22adb5754ce.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 21\"/>",
+"\\(M_A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d462c7e3cd28911427ef47ecc3236df7.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 22\"/>",
+"\\(B, P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c9ceb0cf0c03bdf9c315f96bda82dcae.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 23\"/>",
+"\\(M_B\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44c29edb103a2872f519ad0c9a0fdaaa.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 24\"/>",
+"\\(P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b86fc6b051f63d73de262d4c34e3a0a9.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 25\"/>",
+"\\(AB\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/19d7691f6d9fc1dd503107094b60ab00.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 26\"/>",
+"\\(k_A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a65e5fea37e3c3b57087a180ec6f345c.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 27\"/>",
+"\\(k_B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f623e75af30e62bbd73d6df5b50bb7b5.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 28\"/>",
+"\\(D\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/81abe48fe82cf2c47dd5fb144f189659.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 29\"/>",
+"\\(E\\),"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4fde301ef1b1f2b34bf0d6fd4c35e81e.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 30\"/>",
+"\\(D, E\\ne P\\)."
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/10012516ca4a8c80edb8727277a15439.png\" alt=\"Τεστ εξάσκησης για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών) - 6ο ΤΕΣΤ - Εικόνα 31\"/>",
+"\\(DE=AC+BC\\)."
+]
+],
+"7": [
+[
+"<div style=\"text-align: justify;\">2021 Winter Camp</div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1A0jeKlRxKjFkKzaXTFe4gDl_zxSWIrnS/view?usp=sharing\">Warmup Problems</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/13t0mPAIIOaDywYm-gLcPah5_bkEwOpTA/view?usp=sharing\">Functional Equations</a>- Mariya Sardarli</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1vrFJXwZAsEWNVX2tp7LiURkv1ziuT4A9/view?usp=sharing\">Number Theory</a> - Dani Spivak</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1-chMwSj-Y9yKQR-13l_gJlT402XhBhjf/view?usp=sharing\">Geometry</a> - Alex Song</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1H8h9mZIB6zDsmflhD0kVAoeJcbMEHGXg/view?usp=sharing\">Ratio Chasing</a> - Victor Rong</div><div style=\"text-align: center;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 2\"/></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1RR-THqldfnAnZDJSjnAdhZPamL1dQ0rG/view?usp=sharing\">Inequalities</a> - Elnaz Hessami Pilehrood</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/19xueTWqPby2GJfTJrRomSg8Vh59pcWS4/view?usp=sharing\">Algorithms</a> - Howard Halim</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1dnQAN-xl1xmgQ-0UG-BHdQ0rQgbR3UpB/view?usp=sharing\">Cycles in Graphs</a> - Edgar Wang</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1ggPXdWzZPVWbDFG8bRr5-DaMfQDFkv7r/view?usp=sharing\">Incomplete Information</a> - David Tang</div><div style=\"text-align: justify;\">Mocks</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1HT2bB_SVOYQZR9skuk3ALyyMZ1j2YuVs/view?usp=sharing\">Buffet Contest</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/137GXD8U8hGxOdwLmO4KnrcbW2ksq0uJg/view?usp=sharing\">Mock Olympiad</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/14MHJ0ZuPY3yhWGCwx5ULyWH_K_PEihF-/view?usp=sharing\">Mock Olympiad solutions</a></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">2020 Winter Camp</div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1n6ABlBZripXT7KNvdHU6oW0p-WSuk1n4/view?usp=sharing\">Warmup Problems</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1mv4hnbg44uApLpmPPV9Njq8NM4lPISjY/view?usp=sharing\">Generating Functions</a> - Dorette Pronk</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1Dpmpb0AL79w0rz0fDL40v345G_Si1Kzq/view?usp=sharing\">Sequences</a> - Alex Song</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1duW4JJa5WYo36Cnw--w6SIZkT2a1TV2k/view?usp=sharing\">Geometry Configurations</a> - Victor Rong</div><div style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s300/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" style=\"margin-left: 1em; margin-right: 1em;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" data-original-height=\"186\" data-original-width=\"300\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 3\"/></a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1ITZhI5TAwfPRg52AIYaj8sKcYyDQnzNb/view?usp=sharing\">Graph Theory and Extremal Combo</a>, and <a href=\"https://drive.google.com/file/d/17QJY1iLVfELP3NI1A7qA5NSbUzbFtvqn/view?usp=sharing\">Grids and Chessboards</a> - Mike Pawliuk</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1Ul815-07hI39cM1e8PtmINKG-T3da_1-/view?usp=sharing\">Game Theory</a> - Jacob Tsimerman</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1d-9bGEE1_pnOxVlplLHMNRlDoA1JFY3n/view?usp=sharing\">Spiral Similarity</a> - Howard Halim</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1vrFJXwZAsEWNVX2tp7LiURkv1ziuT4A9/view?usp=sharing\">Number Theory</a> - Dani Spivak</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1xkwIgH8jflv3IYdCdc9LA-vxiZjbfyT1/view?usp=sharing\">Invariance</a> - Byung Chun</div><div style=\"text-align: justify;\">Mocks</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/13Qaw00du_aDVf4jqU_aP8waTnl0mkV39/view?usp=sharing\">Buffet Contest</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1akQViCy3GSo7AZJ1SnDludBDbkhxmRvl/view?usp=sharing\">Mock Olympiad</a></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">2019 Winter Camp</div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1IjwYNmCsFqItcUcCdkiX4FaUrCy0KYPT/view?usp=sharing\">Warmup Problems</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1fyxTooESLQKrDkEdRoqnAXNIuu98kART/view?usp=sharing\">Functional Equations</a> - James Rickards</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1LKE1mfXuJ4U_5Ykbu5yErWba66G-7-BB/view?usp=sharing\">Grids</a> - Matthew Brennan</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1_XePZ8N8lAt9c6XBjwnEM60EKZ0574Rh/view?usp=sharing\">Game Theory</a> - Alex Song</div><div style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s300/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" style=\"margin-left: 1em; margin-right: 1em;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" data-original-height=\"186\" data-original-width=\"300\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 4\"/></a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1889fklyzcSzujqgSeIiYPlJQj3pcQnME/view?usp=sharing\">Number Theory</a> - Calvin Deng</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1NDVFIny7gbR2f02j8j0Ovn5INEGQrz-6/view?usp=sharing\">Geometry</a> - Byung Chun</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1M57Lg1rC4PMokM_fGILPgBfDhX_LRxvV/view?usp=sharing\">Generating Functions</a> - Eddy Liu</div><div style=\"text-align: justify;\">Mocks</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1qTa28Sz6Y6C4bhozwJQ7jIDgXgdJGtqK/view?usp=sharing\">Buffet Contest</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/11_EEO-N9FNN-zq-bqi_e1ascOTIXSIfo/view?usp=sharing\">Mock Olympiad</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1OZnomqA413cEYpRpghFwq1nqf-5MpVrH/view?usp=sharing\">Mock Olympiad Solutions</a></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">2018 Winter Camp</div><div style=\"text-align: justify;\">Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1IjwYNmCsFqItcUcCdkiX4FaUrCy0KYPT/view?usp=sharing\">Warmup Problems</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1fyxTooESLQKrDkEdRoqnAXNIuu98kART/view?usp=sharing\">Functional Equations</a> - James Rickards</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1LKE1mfXuJ4U_5Ykbu5yErWba66G-7-BB/view?usp=sharing\">Grids</a> - Matthew Brennan</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1_XePZ8N8lAt9c6XBjwnEM60EKZ0574Rh/view?usp=sharing\">Game Theory</a> - Alex Song</div><div style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s300/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" style=\"margin-left: 1em; margin-right: 1em;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" data-original-height=\"186\" data-original-width=\"300\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 5\"/></a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1889fklyzcSzujqgSeIiYPlJQj3pcQnME/view?usp=sharing\">Number Theory</a> - Calvin Deng</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1NDVFIny7gbR2f02j8j0Ovn5INEGQrz-6/view?usp=sharing\">Geometry</a> - Byung Chun</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1M57Lg1rC4PMokM_fGILPgBfDhX_LRxvV/view?usp=sharing\">Generating Functions</a> - Eddy Liu</div><div style=\"text-align: justify;\">Mocks</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1qTa28Sz6Y6C4bhozwJQ7jIDgXgdJGtqK/view?usp=sharing\">Buffet Contest</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/11_EEO-N9FNN-zq-bqi_e1ascOTIXSIfo/view?usp=sharing\">Mock Olympiad</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1OZnomqA413cEYpRpghFwq1nqf-5MpVrH/view?usp=sharing\">Mock Olympiad Solutions</a></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">2017 Winter Camp</div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/14p_WFcYV0znjLFZ9lVOkorrA4RUN8zn7/view?usp=sharing\">Warmup Problems</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/19n9alLZePsDTsV6JnclCQpGANixdJqCz/view?usp=sharing\">Miscellaneous Geometry Facts</a> - Matthew Brennan</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1S527aTBit1q5ANY6ju5PmPutpOqdmTw9/view?usp=sharing\">Geometry</a> - Matthew Brennan</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1JKh2ApUvOx-1yPDZxHADsqHReQjouWdx/view?usp=sharing\">Sequences</a> - Alex Song</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1ZcBgE94uJ2zSF9qJQ8iYoRGLdsV-LOhP/view?usp=sharing\">Proof by Contradiction</a> - Sarah Sun</div><div style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s300/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" style=\"margin-left: 1em; margin-right: 1em;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" data-original-height=\"186\" data-original-width=\"300\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 6\"/></a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1Hv9amZ7jUCqc9LAOTK_D3BEs2t5iXtkr/view?usp=sharing\">Polynomial Division in Number Theory</a> - James Rickards (<a href=\"https://drive.google.com/file/d/15hncKOj0vyVt3MizgOzth3PZszJOMUgm/view?usp=sharing\">Hints</a>)</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1-sUeyMQ9Bao62oAha8yG0ZVPoqTSEBfV/view?usp=sharing\">Combinatorics</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1dciwKSflrHNhuq7hu1dcVLB6L3E9pCjf/view?usp=sharing\">Invariants</a> - David Arthur</div><div style=\"text-align: justify;\">Mocks</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1BMoLWwbby3N1W16bCIQYQ2mXgZidEze3/view?usp=sharing\">Buffet </a><a href=\"https://drive.google.com/file/d/1BMoLWwbby3N1W16bCIQYQ2mXgZidEze3/view?usp=sharing\">C</a><a href=\"https://drive.google.com/file/d/1BMoLWwbby3N1W16bCIQYQ2mXgZidEze3/view?usp=sharing\">ontest</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1FvVoPRU6E4dMCBZzkzWndEw7Ego7lEpl/view?usp=sharing\">Buffet Contest Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1xY1tF8LEW61vuPLNFGZ4Lbz0dKlpMqm9/view?usp=sharing\">Mock Olympiad</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1si1y-PpmrKDbyjMhjbX9fXHQY31H1T2U/view?usp=sharing\">Mock Olympiad Solutions</a></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">2015 Winter Camp</div><div style=\"text-align: justify;\">Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1r9VrYQX7fTboK3efmFOd5EddsUuFRPjM/view?usp=sharing\">Warm up problems</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1MiNpJWuRIioiaOkdf4PGkfSFQw_PobE0/view?usp=sharing\">Functional Equations</a> - Jacob Tsimerman</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1K-M-4s_fuHLO9vBZA07LceSTLoZdcwp6/view?usp=sharing\">Polynomials</a> - James Rickards</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/10Ko08q_JUdMpdgzDCZz5SJaCCDxbPRkW/view?usp=sharing\">Probabilistic Method</a> - Daniel Spivak</div><div style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s300/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" style=\"margin-left: 1em; margin-right: 1em;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" data-original-height=\"186\" data-original-width=\"300\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 7\"/></a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/10JB0bXh-xZHe-x9LAp1F9A0zl5Y3I0SK/view?usp=sharing\">Generating Functions</a> - Michael Pawliuk</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1rKeUkW1VdWBX5xn7inU5E4wPl5JNwF5S/view?usp=sharing\">Number Theory</a> - Jon Schneider</div><div style=\"text-align: justify;\">Mocks</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1jpZDjl0aayFXRiF4c-BuHjHhVja5mLRa/view?usp=sharing\">Buffet Contest</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1M5e4iDGHdgOxb_VVW2Rt2d7VxtIrtPGD/view?usp=sharing\">Buffet Contest Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/13D5KXQwNZDK3GmVVBoOjiCqzvQgmxLsc/view?usp=sharing\">Mock Olympiad</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1wMsiyYDVcf1cyrxYu2qpiKZCWZc1A-5Y/view?usp=sharing\">Mock Olympiad solutions</a></div><div style=\"text-align: justify;\">2014 Winter Camp</div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">Schedule and Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1R1NmULTKfjgDL_wMqANey-ZTsn71suD9/view?usp=sharing\">Warm</a><a href=\"https://drive.google.com/file/d/1R1NmULTKfjgDL_wMqANey-ZTsn71suD9/view?usp=sharing\">u</a><a href=\"https://drive.google.com/file/d/1R1NmULTKfjgDL_wMqANey-ZTsn71suD9/view?usp=sharing\">p Problems </a><a href=\"https://drive.google.com/file/d/1R1NmULTKfjgDL_wMqANey-ZTsn71suD9/view?usp=sharing\">and</a><a href=\"https://drive.google.com/file/d/1R1NmULTKfjgDL_wMqANey-ZTsn71suD9/view?usp=sharing\"> Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/17CEBiok3sOiVrXvQDMZ-HVN0WcOdXVBc/view?usp=sharing\">Graph Theory</a> - Matthew Brennan</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1PzM6_ZyUWhnoGi0lhMP6UoUDwSf3cmWy/view?usp=sharing\">Functional Equations</a> - David Arthur (<a href=\"https://drive.google.com/file/d/1bwc4ysIxK87gaUmfgV6PqrYL-PyhFYsI/view?usp=sharing\">Hints</a>)</div><div style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s300/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" style=\"margin-left: 1em; margin-right: 1em;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" data-original-height=\"186\" data-original-width=\"300\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 8\"/></a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1yjxQTwGkMthuls2ONXhBJ4JM0pl2VrnF/view?usp=sharing\">Synthetic Geometry</a> - Matthew Brennan</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/12rbQ027rmbk5P9Nbv1Cc_XhzxQY0KyT5/view?usp=sharing\">Number Theory</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1rFq6-xZz1vs_-ZOVsdhg0979YvhdxEOp/view?usp=sharing\">Mock Olympiad </a><a href=\"https://drive.google.com/file/d/1rFq6-xZz1vs_-ZOVsdhg0979YvhdxEOp/view?usp=sharing\">with </a><a href=\"https://drive.google.com/file/d/1rFq6-xZz1vs_-ZOVsdhg0979YvhdxEOp/view?usp=sharing\">Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1xyyb-V9wjKGjLCxrzHW6hNCjGE-oJCZc/view?usp=sharing\">Inequalities</a> - Daniel Spivak</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1IVSwKmx_vLLfpxGEw7J0roO1lMSro2vb/view?usp=sharing\">Buffet Contest </a><a href=\"https://drive.google.com/file/d/1IVSwKmx_vLLfpxGEw7J0roO1lMSro2vb/view?usp=sharing\"> with s</a><a href=\"https://drive.google.com/file/d/1IVSwKmx_vLLfpxGEw7J0roO1lMSro2vb/view?usp=sharing\">olutions</a></div><div style=\"text-align: justify;\">2011 Winter Camp</div><div style=\"text-align: justify;\">Schedule and Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1LqVM5OXVZwT9cHNZTCo8q0WTa6mJgV-0/view?usp=sharing\">Warm-Up Problems with Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1FtcoRhDNrbNxcQs1dekxehSL0tD8SM_Q/view?usp=sharing\">Geometry Fundamentals</a>, David Arthur</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/13d3GODYdN--of-AwHqWDBQ1hg5uzMQzx/view?usp=sharing\">Polynomials</a>, Alex Remorov</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1izmVu6RlDai2xXmGYWGz9ZNYDWG3a7qI/view?usp=sharing\">Buffet Contest and Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1AiO-Y1Rx8d1vp4GV0OX_e_tCCzGX_Ma8/view?usp=sharing\">Generating Functions</a>, Dorette Pronk</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1tVw93igfK-7JVD8w_YbkkW7iw5CCHJ7r/view?usp=sharing\">Classical Inequalities</a>, David Arthur</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1D2MB7-sCaGzu7MZkqDB-Tp_Oow7F4qzM/view?usp=sharing\">Mock Olympiad and Solutions</a></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">2010 Winter Camp</div><div style=\"text-align: justify;\">Schedule and Handouts</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/180fXh55IMMYd-nAUP8mPU1hgq424oeUO/view?usp=sharing\">Warm-Up Problems with Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/15Oq4Yt_qG0M-pbKcUh-q2ZdQthAXNyS1/view?usp=sharing\">Exponents and Primes</a> - Alexander Remorov (<a href=\"https://drive.google.com/file/d/1M4BYCucS_zbsS1AsTOxZjtuoXKOXB2g8/view?usp=sharing\">Hints</a>)</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/18kCD8I9w4xBfumdmMkde63pKDyEbYGrW/view?usp=sharing\">Real Induction</a> - Jacob Tsimerman<a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s300/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" style=\"margin-left: 1em; margin-right: 1em; text-align: center;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" data-original-height=\"186\" data-original-width=\"300\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 9\"/></a></div><div style=\"text-align: center;\"><br /></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1FQ_iXXFrCGlohn5_a_378iziOy2CWu6R/view?usp=sharing\">Three Lemmas in Euclidean Geometry</a> - Yufei Zhao (<a href=\"https://drive.google.com/file/d/1_4v_Cs61AelyQDR0vmbvWHbL73bJHsG_/view?usp=sharing\">Solutions</a>)</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/12TSwGEflgL7T38huWWecKCeZmil-zRSk/view?usp=sharing\">Buffet Contest</a> (<a href=\"https://drive.google.com/file/d/1c3HTUAXGw17zFUR4RlKhlptqNMvfKBcU/view?usp=sharing\">Solutions</a>)</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1YWmT3b1eq_RhaJjc3S1XRHF-0tvc2her/view?usp=sharing\">Rotations and Harmonic Points</a> - Victoria Krakovna</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/14Ai0u76fMINb1WQz1qPbsBGcm-ZG20QB/view?usp=sharing\">Arranging Things... Optimally</a> - David Arthur (<a href=\"https://drive.google.com/file/d/1xLic26TxknQ5VxQBrZ4-C8y_msKIG_Zr/view?usp=sharing\">Hints</a>)</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1Jx_O4KgKdFIpJHbZVL681RWdgAU0COYi/view?usp=sharing\">Mock Olympiad</a> (<a href=\"https://drive.google.com/file/d/1wBtAE5adZpSG9HK--wfT59EY8pgN1weB/view?usp=sharing\">Solutions</a>)</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1OEHFE0FLjYLBJJ5QgXomhtuG6N34psrc/view?usp=sharing\">Mixing Variables</a> - Adrian Tang</div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\">2009 Winter Camp</div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/12hZv76-Uo1208DbutjESGLkk2OnqKMf5/view?usp=sharing\">Warm-Up Problems with Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/18l41QOLZ3M93z3lD7FKyE_CsXGsNbIvP/view?usp=sharing\">Number theory Tips and Tricks</a>, David Arthur</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1yQPsztIfX4m29U6IW28XvJMto4_zlzBu/view?usp=sharing\">Inequalities</a>, Jacob Tsimerman</div><div style=\"text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s300/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" style=\"margin-left: 1em; margin-right: 1em;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:300px;max-width:100%;\" border=\"0\" data-original-height=\"186\" data-original-width=\"300\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqNYjf8dC8vynm2qaS9MRE5kwV0R6RygewxRh1az0ma6Z-A8jOi4yjoQnL3asxjA7aBxw_XeGEMfMKTFtIGAe2PyRLWGlhGedlsw2QqcYZ_4tf3_uU9xG2IDBQt0q5u4y9TDXhsq0bpWlagH9s8WUqY63T3Tc5Zqdxud2_zXULwpJob8W-W07hmgWSbgYi/s1600/%CE%A7%CF%89%CF%81%CE%AF%CF%82%20%CF%84%CE%AF%CF%84%CE%BB%CE%BF.png\" alt=\"Canada IMO Training: 2022 Winter Camp - Εικόνα 10\"/></a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1FhSWHff1rMAsjiLo22ijK4J6pzIrJ1M5/view?usp=sharing\">Cyclic Quadrilaterals</a> - The Big Picture, Yufei Zhao</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1dl_r5b2dFNweNwoD0tIT3TEeyPalexRT/view?usp=sharing\">Buffet Contest with Solutions</a></div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1pkgUjWs4ArL9Huq712NO1RtuAvXjr3d9/view?usp=sharing\">Combinatorics and Combinatorial Geometry</a>, Adrian Tang</div><div style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1E6E76Z96VkfZKgEgG9bJK1VT8VFW8zBL/view?usp=sharing\">Mock Olympiad with Solutions</a></div><div style=\"text-align: justify;\"><br /></div><div style=\"text-align: justify;\"><br /></div>",
+""
+]
+]
+}
