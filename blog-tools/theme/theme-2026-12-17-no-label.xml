@@ -6054,6 +6054,7 @@ html.eis-dark .eis-flow-pf .eis-flow-desc{color:#c9d0f5}
 <!-- Eisatopon &#183; Περισσότερος αέρας ανάμεσα στον τίτλο του άρθρου και την εικόνα -->
 <style>
 .post .post-title{margin-bottom:30px!important}
+.post h1.post-title{margin-top:24px!important}
 </style>
 <!-- Eisatopon &#183; &#171;Σχετικά άρθρα&#187; με περιθώρια + κεντραρισμένοι μαθηματικοί τύποι στο κινητό -->
 <style>
