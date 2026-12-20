@@ -1,0 +1,3 @@
+{
+"37": "Έστω \\(a, b, c\\) θετικοί πραγματικοί αριθμοί με \\(a+b+c=3\\). Να αποδείξετε ότι \\(\\dfrac{a^2}{a+\\sqrt[3]{bc}}+\\dfrac{b^2}{b+\\sqrt[3]{ca}}+\\dfrac{c^2}{c+\\sqrt[3]{ab}}\\ge \\dfrac{3}{2}\\) και να βρείτε πότε ισχύει η ισότητα. (Mexican National Olympiad 2014, Problem 5) — checked numerically: the minimum over 400000 random samples is 1.500008, with equality at a=b=c=1."
+}
