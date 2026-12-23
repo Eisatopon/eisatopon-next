@@ -1,0 +1,772 @@
+{
+"0": [
+[
+"ως ακριβές πολλαπλάσιο του $π$.",
+"ως ακριβές πολλαπλάσιο του $\\pi$."
+]
+],
+"3": [
+[
+"Τα στάδια $1$ και $2$ το καθένα περιέχει $1$ πλακίδιο. Στο στάδιο $6$ έχουμε $8$ πλακάκια.",
+"Τα στάδια $1$ και $2$ περιέχουν από $1$ πλακίδιο. Στο στάδιο $6$ έχουμε $8$ πλακίδια."
+]
+],
+"4": [
+[
+"αντιστρόφως ανάλογη ανάλογη με το τετράγωνο",
+"αντιστρόφως ανάλογη του τετραγώνου"
+]
+],
+"5": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2317793a8de61ab32c0f17adff9ea8d4.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 2\"/>",
+"\\(x, y\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/565d5654604f4ac3aa39758778cefa3f.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 3\"/>",
+"\\(x^2+xy-3y^2=2020.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/64f47382e7ddc46583bf6d2abedf4140.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 4\"/>",
+"\\(a, b, c\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/816e0c7d88d7328321a8ff1250a4bb14.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 5\"/>",
+"\\[\\frac{b^2}{a+b}+\\frac{c^2}{b+c}+\\frac{a^2}{c+a}\\geq \\frac{c^2}{a+b}+\\frac{a^2}{b+c}+\\frac{b^2}{c+a}\\geq \\frac{a^2}{a+b}+\\frac{b^2}{b+c}+\\frac{c^2}{c+a}\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c0bed72ce8a903c9e4a03aacbe911722.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 6\"/>",
+"\\[a = b = c.\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ba0dffbf721ff09756465187f3aca372.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 7\"/>",
+"\\(3\\times 3\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/30194df72eacb963ab624e72c1bade5d.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 8\"/>",
+"\\(1,2,3,...,9\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8608c2f6f82c35cf210f370f7885f1d0.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 9\"/>",
+"\\(2\\times 2\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ba0dffbf721ff09756465187f3aca372.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 10\"/>",
+"\\(3\\times 3\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/36cb6ed5283e452800c275dd6934aecc.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 11\"/>",
+"\\(n.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/36cb6ed5283e452800c275dd6934aecc.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 12\"/>",
+"\\(n.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cbb11f85182f81ceb8063f6c3e876fe3.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 13\"/>",
+"\\(K_1\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0f35e0a32fc3940c857d8ec6615c5a94.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 14\"/>",
+"\\(K_2\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7fc56270e7a70fa81a5935b72eacbe29.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 15\"/>",
+"\\(A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0ae1285ce5610001567ddb53236e50fe.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 16\"/>",
+"\\(M.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cbb11f85182f81ceb8063f6c3e876fe3.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 17\"/>",
+"\\(K_1\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7fc56270e7a70fa81a5935b72eacbe29.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 18\"/>",
+"\\(A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0f35e0a32fc3940c857d8ec6615c5a94.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 19\"/>",
+"\\(K_2\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9d5ed678fe57bcca610140957afab571.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 20\"/>",
+"\\(B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0f35e0a32fc3940c857d8ec6615c5a94.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 21\"/>",
+"\\(K_2\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7fc56270e7a70fa81a5935b72eacbe29.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 22\"/>",
+"\\(A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cbb11f85182f81ceb8063f6c3e876fe3.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 23\"/>",
+"\\(K_1\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d0904fd99a2cfb13f897223b9213c6f1.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 24\"/>",
+"\\(D.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0d61f8370cad1d412f80b84d143e1257.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 25\"/>",
+"\\(C\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/69691c7bdcc3ce6d5d8a1361f22d04ac.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 26\"/>",
+"\\(M\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/55c9ee3beff9b131586901889ba3714f.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 27\"/>",
+"\\(AC.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cb08ca4a7bb5f9683c19133a84872ca7.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 4ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 28\"/>",
+"\\(ABCD\\)"
+]
+],
+"6": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/64f47382e7ddc46583bf6d2abedf4140.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 2\"/>",
+"\\(a, b, c\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5efbc5e198d47e402e61d97c0969c704.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 3\"/>",
+"\\[\\left(\\frac{a}{b}+\\frac{b}{c}+\\frac{c}{a}+1\\right)^2\\geq (2a+b+c)\\left(\\frac{2}{a}+\\frac{1}{b}+\\frac{1}{c}\\right).\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/83878c91171338902e0fe0fb97a8c47a.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 4\"/>",
+"\\(p\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/666ca02ca0824462e967f9be7437c45f.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 5\"/>",
+"\\(p^3+4p^2+4p\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 6\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c1d9f50f86825a1a2302ec2449c17196.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 7\"/>",
+"\\(H\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/fcf6e73b1a7f7f422998c09c4a243d32.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 8\"/>",
+"\\(D, E, F\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3e455472f31a889a6b9ab7084cbd1798.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 9\"/>",
+"\\(A, B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b89e5a133abfb103cd888ed2cad06dc5.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 10\"/>",
+"\\(C,\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b98f83032f6e8ca0c8f5a38bca1e3d75.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 11\"/>",
+"\\(DF\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9d5ed678fe57bcca610140957afab571.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 12\"/>",
+"\\(B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b69137a4d7f1bc5b9fa27e655151af34.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 13\"/>",
+"\\(P.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44c29edb103a2872f519ad0c9a0fdaaa.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 14\"/>",
+"\\(P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f85b7b377112c272bc87f3e73f10508d.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 15\"/>",
+"\\(BC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b86fc6b051f63d73de262d4c34e3a0a9.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 16\"/>",
+"\\(AB\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/12f31853fb6eae539a2a6883f2fca0ea.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 17\"/>",
+"\\(Q.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2dcbad7477fd40561e8b8198f173bd47.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 18\"/>",
+"\\(EQ\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7fc56270e7a70fa81a5935b72eacbe29.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 19\"/>",
+"\\(A\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2c45f80c650c95d1b2dc2b9115fe543b.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 20\"/>",
+"\\(N.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8d9c307cb7f3c4a32822a51922d1ceaa.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 21\"/>",
+"\\(N\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/28377a9ff96a61078915d0232bc96c3f.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 22\"/>",
+"\\(AH.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/61017563a03f3b60cef76b4b1deac186.png\" alt=\"Προετοιμασία για τους μαθηματικούς διαγωνισμούς της Ε.Μ.Ε: 3ο ΤΕΣΤ Εξάσκησης (μικροί) - Εικόνα 23\"/>",
+"\\(1,2,...,33.\\)"
+]
+],
+"7": [
+[
+"$Ρ_1Ρ_2Ρ_3...Ρ_{10}$ σχεδιάζεται",
+"$P_1P_2P_3...P_{10}$ σχεδιάζεται"
+],
+[
+"με $Ρ_1 (2,0)$",
+"με $P_1 (2,0)$"
+],
+[
+"και $Ρ_6 (8,0)$",
+"και $P_6 (8,0)$"
+],
+[
+"Αν $Ρ_n (x_n, y_n)$",
+"Αν $P_n (x_n, y_n)$"
+]
+],
+"8": [
+[
+"ΜΑΘΗΜΑΤΙΚΗ ΣΚΥΤΑΛΟΔΟΡΜΙΑ 2010",
+"ΜΑΘΗΜΑΤΙΚΗ ΣΚΥΤΑΛΟΔΡΟΜΙΑ 2010"
+]
+],
+"10": [
+[
+"$AP+RB$;",
+"$AP+PB$;"
+]
+],
+"11": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/51718398f14c2c7248fa166b1c749400.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 2\"/>",
+"\\(a, b\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4a8a08f09d37b73795649038408b5f33.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 3\"/>",
+"\\(c\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2782390168581ac222ac266de4421bfc.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 4\"/>",
+"\\(a + b + c = 0.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4b0fc7e1bb447bb424648117a4709705.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 5\"/>",
+"\\[P=\\frac{a^2}{2a^2+bc}+\\frac{b^2}{2b^2+ca}+\\frac{c^2}{2c^2+ab}.\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1a58f249932a2915e61842f01ae0feca.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 6\"/>",
+"\\(n,\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7cd572a174869afacb8551ba54950489.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 7\"/>",
+"\\(n^2-15n-27.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e182ebbc166d73366e7986813a7fc5f1.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 8\"/>",
+"\\(AD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d3dcf429c679f9af82eb9a3b31c4df44.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 9\"/>",
+"\\(BE\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 10\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/42a2f2ea04ee5535700a2ed92b2b1d15.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 11\"/>",
+"\\(H.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5b76ad286a40bf7d3298ffb87a18629f.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 12\"/>",
+"\\(P\\ne E\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/c1d9f50f86825a1a2302ec2449c17196.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 13\"/>",
+"\\(H\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/bc781c76baf5589eef4fb7b9247b89a0.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 14\"/>",
+"\\(HE\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b89e5a133abfb103cd888ed2cad06dc5.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 15\"/>",
+"\\(C,\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d106f3e94914e8b8d5f2bfd1fd5b4e77.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 16\"/>",
+"\\(Q\\neq E\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9d5ed678fe57bcca610140957afab571.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 17\"/>",
+"\\(B\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d3dcf429c679f9af82eb9a3b31c4df44.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 18\"/>",
+"\\(BE\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/9bce147872014965a531500da2666847.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 19\"/>",
+"\\(C.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f3f47f7cea181aec33bccb440d272b65.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 20\"/>",
+"\\(D, P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f09564c9ca56850d4cd6b3319e541aee.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 21\"/>",
+"\\(Q\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b601cd8d5bde034bb6365728a6a19548.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 22\"/>",
+"\\((\\epsilon_1,\\epsilon_2,...,\\epsilon_8)\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e18b81745b457c21dfad51b3a26ab5d7.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 23\"/>",
+"\\(\\epsilon_1,\\epsilon_2,...,\\epsilon_8\\in\\{1,-1\\}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7a9f0a3aeab2e91a7ca6e3ca79eb4a33.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 24\"/>",
+"\\[\\epsilon_1+2\\epsilon_2+3\\epsilon_3+...+8\\epsilon_8\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,400px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/d9cb741476305f454667e117d9e4f7ba.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 2ο ΤΕΣΤ Εξάσκησης - Εικόνα 25\"/>",
+"\\(3.\\)"
+]
+],
+"12": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/338b677dbcd742dcdb764591385ad7f4.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 2\"/>",
+"\\(ABCD.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/902fbdd2b1df0c4f70b4a5d23525e932.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 3\"/>",
+"\\(ABC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/4170acd6af571e8d0d59fdad999cc605.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 4\"/>",
+"\\(CD\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/03895f91b58717b678dd94bd941d7a72.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 5\"/>",
+"\\(DA\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44c29edb103a2872f519ad0c9a0fdaaa.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 6\"/>",
+"\\(P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f09564c9ca56850d4cd6b3319e541aee.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 7\"/>",
+"\\(Q\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cb3c7ff753f997be6bdf08f34007295d.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 8\"/>",
+"\\(CDA\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/b86fc6b051f63d73de262d4c34e3a0a9.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 9\"/>",
+"\\(AB\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f85b7b377112c272bc87f3e73f10508d.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 10\"/>",
+"\\(BC\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e1e1d3d40573127e9ee0480caf1283d6.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 11\"/>",
+"\\(R\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/5fd263a50d1b1ee405d7acfefeb7bb3c.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 12\"/>",
+"\\(S,\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/96d4cdff8ed57e93e3b3d843cffe3af7.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 13\"/>",
+"\\(BP\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/ab98bb8e9dd1e9ce9979c553a2a92923.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 14\"/>",
+"\\(BQ\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8cee5050eeb7c783e8bfaa73003ced3a.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 15\"/>",
+"\\(RS\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/69691c7bdcc3ce6d5d8a1361f22d04ac.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 16\"/>",
+"\\(M\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8d9c307cb7f3c4a32822a51922d1ceaa.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 17\"/>",
+"\\(N\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/81502901b6015395a4828b213e119c81.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 18\"/>",
+"\\(M, N, P\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/f09564c9ca56850d4cd6b3319e541aee.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 19\"/>",
+"\\(Q\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/7b8b965ad4bca0e41ab51de7b31363a1.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 20\"/>",
+"\\(n\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/8277e0910d750195b448797616e091ad.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 21\"/>",
+"\\(d\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/27a2b59072d78c4aafb491c9ca8d3712.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 22\"/>",
+"\\(dn+1\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/228aa5d528562b13db20ed9766044760.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 23\"/>",
+"\\(d^2 + n^2.\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0d61f8370cad1d412f80b84d143e1257.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 24\"/>",
+"\\(C\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/e58daad1662b0c6df73e7843f615120e.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 25\"/>",
+"\\(x, y \\in \\mathbb{R}\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/49f9daafbbb6159b69354a851a5d57bb.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 26\"/>",
+"\\(x \\ne y\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/78b42dd08aa99f904f5f98a46ca1f667.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 27\"/>",
+"\\(xy = 2\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/3596f4e72f76b62f0241a8dddb52e955.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 28\"/>",
+"\\[\\frac{((x+y)^2-6)((x-y)^2+8)}{(x-y)^2}\\geq C.\\]"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/0d61f8370cad1d412f80b84d143e1257.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 29\"/>",
+"\\(C\\)"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/49b311da0ed4baee4da4dd66e37ef59c.png\" alt=\"Προετοιμασία για την Ελληνική Μαθηματική Ολυμπιάδα «ΑΡΧΙΜΗΔΗΣ» των μικρών (κάτω των 15,5 ετών): 1ο ΤΕΣΤ Εξάσκησης - Εικόνα 30\"/>",
+"\\((x, y)\\)"
+]
+],
+"15": [
+[
+"Έστω πολυώνυμο 6ου βαθμού, για το οποίο ισχύουν",
+"Έστω πολυώνυμο $f$ 6ου βαθμού, για το οποίο ισχύουν"
+],
+[
+"&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; $f(11) − f(5) = 625$.",
+"$f(11) − f(5) = 625$."
+]
+],
+"17": [
+[
+"ΜΙΤ - Harvard Contest 1999",
+"HMMT (Harvard-MIT) 1999"
+]
+],
+"19": [
+[
+"Nα βρεθεί",
+"Να βρεθεί"
+],
+[
+"στα σημεία $Α$ και $Β$ αντίστοιχα",
+"στα σημεία $A$ και $B$ αντίστοιχα"
+],
+[
+"της πλευράς $ΑΒ$ και",
+"της πλευράς $AB$ και"
+]
+],
+"20": [
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1994\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=1994\">1994</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1994\">IMC 1994</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1995\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=1995\">1995</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1995\">IMC 1995</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1996\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=1996\">1996</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1996\">IMC 1996</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1997\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=1997\">1997</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1997\">IMC 1997</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1998\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=1998\">1998</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1998\">IMC 1998</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1999\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=1999\">1999</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=1999\">IMC 1999</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2000\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2000\">2000</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2000\">IMC 2000</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2001\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2001\">2001</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2001\">IMC 2001</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2002\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2002\">2002</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2002\">IMC 2002</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2003\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2003\">2003</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2003\">IMC 2003</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2004\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2004\">2004</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2004\">IMC 2004</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2005\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2005\">2005</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2005\">IMC 2005</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2006\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2006\">2006</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2006\">IMC 2006</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2007\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2007\">2007</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2007\">IMC 2007</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2008\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2008\">2008</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2008\">IMC 2008</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2009\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2009\">2009</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2009\">IMC 2009</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2010\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2010\">2010</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2010\">IMC 2010</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2011\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2011\">2011</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2011\">IMC 2011</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2012\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2012\">2012</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2012\">IMC 2012</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2013\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2013\">2013</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2013\">IMC 2013</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2014\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2014\">2014</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2014\">IMC 2014</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2015\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2015\">2015</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2015\">IMC 2015</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2016\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2016\">2016</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2016\">IMC 2016</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2017\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2017\">2017</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2017\">IMC 2017</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2018\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2018\">2018</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2018\">IMC 2018</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2019\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2019\">2019</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2019\">IMC 2019</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2020\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2020\">2020</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2020\">IMC 2020</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2021\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2021\">2021</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2021\">IMC 2021</a>"
+],
+[
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2022\">IMC</a><a href=\"https://www.imc-math.org.uk/index.php?year=2022\">2022</a>",
+"<a href=\"https://www.imc-math.org.uk/index.php?year=2022\">IMC 2022</a>"
+]
+],
+"22": [
+[
+"αν και τα δύο έντομα ακολουθήσουν το συντομότερο δυνατό μονοπάτι.",
+"αν και τα δύο έντομα ακολουθήσουν το συντομότερο δυνατό μονοπάτι;"
+]
+],
+"23": [
+[
+"Ποιο είναι το μέγιστο τιμή του $x$ τέτοια ώστε",
+"Ποια είναι η μέγιστη τιμή του $x$ ώστε"
+],
+[
+"χωρίς να τελειώσει η τροφή του στο δέντρο.",
+"χωρίς να τελειώσει η τροφή στο δέντρο;"
+]
+],
+"24": [
+[
+"συνειδητοποιεί ότι έχει εξαντληθεί τα υλικά.",
+"συνειδητοποιεί ότι του τελειώνουν τα υλικά."
+],
+[
+"Κάθε πίτσα πρέπει να έχει $1$ κιλά ζύμης,",
+"Κάθε πίτσα πρέπει να έχει $1$ κιλό ζύμης,"
+],
+[
+"ποιος είναι ο μέγιστος αριθμός από πίτσες που ο Γιάννης μπορούν να κάνουν?",
+"ποιος είναι ο μέγιστος αριθμός πιτσών που μπορεί να φτιάξει ο Γιάννης;"
+]
+],
+"28": [
+[
+"Μια επιχείρηση $p$ ίδια κινητά",
+"Μια επιχείρηση αγόρασε $p$ ίδια κινητά"
+],
+[
+"κέρδος $200$ ευρώ ανά συσκευή</div>",
+"κέρδος $200$ ευρώ ανά συσκευή.</div>"
+]
+],
+"30": [
+[
+"2019 Australian Mathematics Competition AMC Intermediate Years 9 and 10&nbsp;",
+"AMC Practice Questions and Solutions (Set 1): Intermediate (Years 9–10)"
+],
+[
+"2019 Australian Mathematics Competition AMC Juniors Years 7 and 8&nbsp;",
+"AMC Practice Questions and Solutions (Set 1): Junior (Years 7–8)"
+],
+[
+"2019 Australian Mathematics Competition AMC Middle Primary Years 3 and 4&nbsp;",
+"AMC Practice Questions and Solutions (Set 1): Middle Primary (Years 3–4)"
+],
+[
+"2019 Australian Mathematics Competition AMC Senior Years 11 and 12&nbsp;",
+"AMC Practice Questions and Solutions (Set 1): Senior (Years 11–12)"
+],
+[
+"<li>2<a ",
+"<li><a "
+],
+[
+"019 Australian Mathematics Competition AMC Upper Primary Years 5 - 6 and 7&nbsp;",
+"AMC Practice Questions and Solutions (Set 1): Upper Primary (Years 5–6)"
+]
+],
+"34": [
+[
+"Τα μαθήματά μας διεξάγονται",
+"Τα μαθήματα διεξάγονται"
+]
+],
+"35": [
+[
+"$$f(χ^2+χ+1)=f(χ)g(χ)$$",
+"$$f(x^2+x+1)=f(x)g(x)$$"
+]
+],
+"36": [
+[
+"μεταξύ μεταξύ",
+"μεταξύ"
+]
+],
+"37": [
+[
+"$120^ο$",
+"$120^\\circ$"
+]
+],
+"39": [
+[
+"Algebrαnburg",
+"Algebraburg"
+]
+],
+"40": [
+[
+"$Α, Β$ και $C$",
+"$A, B$ και $C$"
+],
+[
+"Το κομμάτι $ΑΒ$ αντιστοιχεί",
+"Το κομμάτι $AB$ αντιστοιχεί"
+],
+[
+"Αν τυλίξει το κομμάτι $ΑΒ$",
+"Αν τυλίξει το κομμάτι $AB$"
+]
+],
+"43": [
+[
+"ρίγες σε ίση απόσταση μεταξύ τους",
+"ρίγες ίσου πλάτους"
+],
+[
+"Ποιο μέρος της σημαίας είναι οι λευκές ρίγες;",
+"Ποιο μέρος της σημαίας είναι οι λευκές ρίγες; (Το μπλε ορθογώνιο καλύπτει τις επτά πάνω ρίγες και το $40\\%$ του μήκους της σημαίας.)"
+]
+],
+"44": [
+[
+"$𝑝(𝑥) = 𝑥^4 + 𝑎𝑥^3 + 𝑏𝑥^2 + 𝑐𝑥 + 𝑑$",
+"$p(x) = x^4 + ax^3 + bx^2 + cx + d$"
+],
+[
+"$𝑝(1) = 841$, $𝑝(2) = 1682$",
+"$p(1) = 841$, $p(2) = 1682$"
+],
+[
+"$𝑝(3) = 523$",
+"$p(3) = 523$"
+],
+[
+"$\\dfrac{p(9)+p(-5) - 2}{-8}$",
+"$\\dfrac{p(9)+p(-5) - 4}{-16}$"
+]
+],
+"47": [
+[
+">Aν</div>",
+">Αν</div>"
+],
+[
+"$$(72 + 24^2 )^4 × (52 + 10^2 )^5",
+"$$(7^2 + 24^2 )^4 × (5^2 + 10^2 )^5"
+]
+],
+"48": [
+[
+"διοργανώει",
+"διοργανώνει"
+],
+[
+"Δωδεκανήσου  της",
+"Δωδεκανήσου της"
+]
+]
+}
