@@ -31,6 +31,7 @@ for k,p in enumerate(o):
         m=re.search(r'<a [^>]*>\s*(<img[^>]*src="data:[^>]*>)\s*</a>',c)
         if m: c=c[:m.start()]+m.group(1)+c[m.end():]
     c=re.sub(r'<!--(?!\s*more\s*-->).*?-->\n?','',c,flags=re.S)
+    c=re.sub(r'<script\b[^>]*>(?:(?!</script>).)*?(?:MathJax|mathjax)(?:(?!</script>).)*?</script>\s*|<script\b[^>]*src="[^"]*(?:mathjax|polyfill)[^"]*"[^>]*>\s*</script>\s*','',c,flags=re.S|re.I)  # MathJax script blocks: the theme loads it
     if '<article' not in c: c='<article style="color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;">\n'+c.strip()+'\n</article>'
     desc=D[k];assert 60<=len(desc)<=180,(k,len(desc))
     assert len(t)<=100 and not re.match(r'^\W*[a-zA-Z]\b',t),(k,t)
@@ -42,7 +43,7 @@ for k,p in enumerate(o):
     c=c.rstrip()+f'\n<div class="eis-meta" data-desc="{html.escape(desc,quote=True)}" style="display:none"></div>'
     N[p]={'content':c,'title':t}
     q=re.findall(r'\\\((.*?)\\\)|\\\[(.*?)\\\]',c,re.S);lt=[x for x in (''.join(a) for a in q) if '<' in x]
-    fl=[w for w in ('<!--','oaicite','contentReference','chatgpt','SEO','<h1','Riemann') if w in c.replace('<!--more-->','')]
+    fl=[w for w in ('<!--','oaicite','contentReference','chatgpt','SEO','<h1','Riemann','<script') if w in c.replace('<!--more-->','')]
     x=(c.count('<div')-c.count('</div>'),c.count('<article')-c.count('</article>'))
     if lt or fl or any(x): print(k,'lt',lt[:2],fl,x)
 json.dump(N,open('new-content.json','w'),ensure_ascii=False,indent=1);print('built',len(N))
