@@ -1,7 +1,7 @@
 #!/bin/bash
-# usage: prep.sh <batch>: fetch 50 posts, then images, duplicates and dead links side by side, commit backups
+# usage: prep.sh <batch> "<label>": fetch 50 posts, then images, duplicates and dead links side by side, commit backups
 b=$1; S=/tmp/claude-0/s/436192197584/scratchpad; cd /home/user/eisatopon-next/blog-tools
-POSTS=$S/posts.json TL=300 timeout 200 python3 lprep.py "Μαθηματικοί διαγωνισμοί" batches/$b 50 > $S/lp$b.txt 2>&1; tail -2 $S/lp$b.txt | cut -c1-200
+POSTS=$S/posts2.json TL=300 timeout 200 python3 lprep.py "${2:-Αριθμοί}" batches/$b 50 > $S/lp$b.txt 2>&1; tail -2 $S/lp$b.txt | cut -c1-200
 [ -s batches/$b/ids.txt ] || exit 1
 (cd $S; python3 dumpnm.py $b >/dev/null 2>&1) & (cd batches; python3 $S/dupa.py $b > $S/dup$b.txt 2>&1) & python3 $S/deadcount.py $b > $S/dead$b.txt 2>&1 &
 wait; cd batches/$b; python3 $S/txt.py $(seq 0 24) > $S/${b}_txt_AB.txt; python3 $S/txt.py $(seq 25 49) > $S/${b}_txt_CD.txt
