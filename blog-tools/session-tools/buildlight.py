@@ -1,5 +1,6 @@
 """Light build for the label «Αριθμοί»: buildlight.py <batch> <groups>; settings in _cfg_<batch>.py (SKIP, DRAFT, IMGFIX, OVR, NEWT)."""
 import json,re,html,sys,base64
+sys.path.insert(0,'/tmp/claude-0/s/436192197584/scratchpad')
 sys.path.insert(0,'../..');import light
 S='/tmp/claude-0/s/436192197584/scratchpad/'
 BB,GG=sys.argv[1:3]
@@ -30,11 +31,14 @@ for k,p in enumerate(o):
         c,n=re.subn(r'(<img[^>]*src=")https?://[^"]+"',lambda m:m.group(1)+u+'"',c,count=1);assert n==1
         m=re.search(r'<a [^>]*>\s*(<img[^>]*src="data:[^>]*>)\s*</a>',c)
         if m: c=c[:m.start()]+m.group(1)+c[m.end():]
+    if 'katex' in c:
+        from katex2tex import convert as KX
+        c=KX(c);print(k,'katex left',c.count('katex'))
     c=re.sub(r'<!--(?!\s*more\s*-->).*?-->\n?','',c,flags=re.S)
     c=re.sub(r'<script\b[^>]*>(?:(?!</script>).)*?(?:MathJax|mathjax)(?:(?!</script>).)*?</script>\s*|<script\b[^>]*src="[^"]*(?:mathjax|polyfill)[^"]*"[^>]*>\s*</script>\s*','',c,flags=re.S|re.I)  # MathJax script blocks: the theme loads it
     if '<article' not in c: c='<article style="color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;">\n'+c.strip()+'\n</article>'
     desc=D[k];assert 60<=len(desc)<=180,(k,len(desc))
-    assert len(t)<=100 and not re.match(r'^\W*[a-zA-Z]\b',t),(k,t)
+    assert len(t)<=100 and not (re.match(r'^\W*[a-zA-Z]\b',t) and re.search('[α-ω]',t)),(k,t)
     au=light.audit(c)
     if au['weakalt']: c=light.set_alts(c,{i:desc[:150] for i in au['weakalt']})
     m=re.search(r'<img\b[^>]*>',c)
