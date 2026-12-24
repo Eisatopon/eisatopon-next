@@ -1,0 +1,334 @@
+{
+"0": [
+[
+"Ά Λυκείου",
+"Α΄ Λυκείου"
+]
+],
+"4": [
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/af31ec1ecfb8bc9ce87cb5699f1d430e.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 2\"/>",
+"$I\\subset \\mathbb{R}$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cfcd208495d565ef66e7dff9f98764da.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 3\"/>",
+"$0$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/363f1e8559289fb45c0a25246f67a76e.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 4\"/>",
+"$f:I\\rightarrow\\mathbb{R}$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/2e6581a0ba8a21c1136cfac85362f8c4.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 5\"/>",
+"$\\mathcal{C}^{2016} (I)$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a85a212d4d0341dd89156286e024e609.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 6\"/>",
+"$f(0)=0, f'(0)=1, f''(0)=\\dots =f^{(2015)} (0)=0, f^{(2016)} (0)\\lt 0$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/1cb24dafc8035d2c720256620066ae73.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 7\"/>",
+"$\\delta >0$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/a86c448c063c55718df94757647e55d8.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 8\"/>",
+"$0\\lt f(x)\\lt x$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/285d5475224bead5c926d154b08ff174.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 9\"/>",
+"$x\\in (0,\\delta)$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/77a3b715842b45e440a5bee15357ad29.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 10\"/>",
+"$\\delta$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/cfc6352d37288cb2274c7d5a3acac37a.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 11\"/>",
+"$(a_n )$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/44dc228cb7f417549256f4aac6861132.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 12\"/>",
+"$a_1=\\dfrac{\\delta}{2}$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/062669d0ea7f20c64ca3c28d92ad6361.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 13\"/>",
+"$a_{n+1} =f(a_n )$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/fe37f48a6bb040c06c5e7ccaac63bc66.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 14\"/>",
+"$n\\geq 1$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/edbc1ac0f5294365c67e975e4913813e.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 15\"/>",
+"$\\displaystyle{\\sum_{n=1}^{\\infty}a_{n}^{r}}$"
+],
+[
+"<img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,480px);\" src=\"https://www.mathematica.gr/forum/ext/geomar/texintegr/latexrender/pictures/05d9358ba0b10c872381929788493499.png\" alt=\"Τα θέματα του διαγωνισμού SEEMOUS 2015 - Εικόνα 16\"/>",
+"$r\\in\\mathbb{R}$"
+],
+[
+"ένα ανοικτό σύνολο που περιέχει το",
+"ένα ανοικτό διάστημα που περιέχει το"
+],
+[
+"$det(AC)\\geq 0$",
+"$\\det(AC)\\geq 0$"
+],
+[
+"$(-1)^n det(BD)\\geq 0$",
+"$(-1)^n \\det(BD)\\geq 0$"
+],
+[
+"ακέραιο n, θεωρούμε",
+"ακέραιο $n$, θεωρούμε"
+],
+[
+"τα θέματα και λύσεις παρελθόντων ετών",
+"τα θέματα και τις λύσεις των διαγωνισμών SEEMOUS 2007-2025"
+]
+],
+"6": [
+[
+"+Β \\times Γ$?",
+"+Β \\times Γ$;"
+]
+],
+"7": [
+[
+"B΄ ΓΥΜΝΑΣΙΟΥ",
+"Β΄ ΓΥΜΝΑΣΙΟΥ"
+]
+],
+"13": [
+[
+"όλες τις ξακουστές&nbsp;γέφυρες του ποταμού Adige",
+"καθεμία από τις πέντε ξακουστές παλιές γέφυρες του ποταμού Adige"
+],
+[
+"όλες τις γέφυρες και τίποτε άλλο",
+"όλες αυτές τις γέφυρες και καμία άλλη"
+],
+[
+"έχει διασταυρώσει ένα ποτάμι $n$ φορές. Ποια είναι μια πιθανή τιμή του $n$?",
+"διέσχισε το ποτάμι $n$ φορές. Ποια από τις παρακάτω είναι μια πιθανή τιμή του $n$;<br />Α) $3$ &nbsp; Β) $4$ &nbsp; Γ) $5$ &nbsp; Δ) $6$ &nbsp; Ε) $7$"
+]
+],
+"14": [
+[
+"τρία νησιά το Α, Β και Γ",
+"τρία νησιά, τα Α, Β και Γ"
+],
+[
+"με γέφυρα , όπως",
+"με γέφυρα, όπως"
+],
+[
+"κατ΄ανάγκη",
+"κατ’ ανάγκη"
+],
+[
+"ανάμεσα στα νησιά Α, Β, Γ.",
+"ανάμεσα στα νησιά Α, Β, Γ;"
+]
+],
+"16": [
+[
+"H Μαρία",
+"Η Μαρία"
+]
+],
+"19": [
+[
+"θα βρισκόταν σε απόσταση 10 χιλιομέτρων",
+"θα βρίσκονταν σε απόσταση 10 χιλιομέτρων ο ένας από τον άλλον"
+]
+],
+"20": [
+[
+"Δείξετε ότι",
+"Δείξτε ότι"
+],
+[
+"από τον μικρό , Σημαντήρη Γιάννη",
+"από τον μικρό Σημαντήρη Γιάννη"
+]
+],
+"21": [
+[
+"Σε ένα Sportex παπούτσι περνάμε από τις 8 τρυπούλες της πάνω ορθογώνιας επιφάνειας του διαστάσεων 50 mm x 80 mm, ένα κορδόνι του οποίου οι άκρες απέχουν το λιγότερο 200 mm.",
+"Οι 8 τρύπες για το κορδόνι ενός αθλητικού παπουτσιού βρίσκονται πάνω σε ένα ορθογώνιο πλάτους 50 mm και μήκους 80 mm, ανά τέσσερις σε ίσες αποστάσεις σε καθεμία από τις μεγαλύτερες πλευρές, με μία τρύπα σε κάθε κορυφή. Το κορδόνι περνά ανάμεσα στις δύο τρύπες της μιας μικρής πλευράς και έπειτα διασταυρώνεται ανάμεσα στις διαδοχικές τρύπες, μέχρι να φτάσει στις δύο τρύπες της άλλης μικρής πλευράς, όπως στο σχήμα. Μετά από αυτές, κάθε άκρη του κορδονιού πρέπει να προεξέχει τουλάχιστον 200 mm, ώστε να δένεται κόμπος."
+],
+[
+"USA AIME 2014",
+"USA AIME I 2014, Πρόβλημα 1"
+]
+],
+"22": [
+[
+"$1000$  ακέραιος",
+"$1000$ ακέραιος"
+],
+[
+"διαιρείται ακριβώς με $17$",
+"διαιρείται ακριβώς με το $17$"
+]
+],
+"24": [
+[
+"αριστεία”.",
+"αριστεία»."
+]
+],
+"25": [
+[
+"Από αυτούς του αριθμούς",
+"Από αυτούς τους αριθμούς"
+],
+[
+"γ)$Μ=",
+"γ) $Μ="
+]
+],
+"26": [
+[
+"(για κάποιο $θ&gt;0$ και είναι όλες μικρότερες από $180^0$;",
+"(για κάποιο $θ&gt;0$) και είναι όλες μικρότερες από $180^\\circ$;"
+],
+[
+"alt=\"$θ,2θ,3θ,...,Νθ$\"",
+"alt=\"Μαθηματικός διαγωνισμός Καγκουρό Ελλάς\""
+]
+],
+"27": [
+[
+"β)$ 27(",
+"β) $ 27("
+]
+],
+"28": [
+[
+"ΜΕΛΑΣ  ΧΡΥΣΟΒΑΛΑΝΤΗΣ ΔΗΜΗΤ",
+"ΜΕΛΑΣ ΔΗΜΗΤΡΗΣ ΧΡΥΣΟΒΑΛΑΝΤΗΣ"
+],
+[
+"ώρα 11 π.μ. στη Μεγάλη Αίθουσα Τελετών του Πανεπιστημίου Αθηνών.<br />",
+"ώρα 11 π.μ. στη Μεγάλη Αίθουσα Τελετών του Πανεπιστημίου Αθηνών. Πηγή: <a href=\"https://hms.gr/wp-content/uploads/2023/02/ENHM_IAN_FEB_2014.pdf\">Ενημέρωση ΕΜΕ, Ιανουάριος - Φεβρουάριος 2014</a>.<br />"
+]
+],
+"29": [
+[
+"σκακιέρας $2007x2007$",
+"σκακιέρας $2007\\times2007$"
+],
+[
+"alt=\"$2007x2007$\"",
+"alt=\"Ελληνική Μαθηματική Ολυμπιάδα Ο Αρχιμήδης 2007\""
+],
+[
+"24η Ελληνική Μαθηματική Ολυμπιάδα \" Ο Αρχιμήδης\" 2007",
+"24η Ελληνική Μαθηματική Ολυμπιάδα \"Ο Αρχιμήδης\" 2007"
+]
+],
+"31": [
+[
+"24η Ελληνική Μαθηματική Ολυμπιάδα \" Ο Αρχιμήδης\" 2007",
+"24η Ελληνική Μαθηματική Ολυμπιάδα \"Ο Αρχιμήδης\" 2007"
+]
+],
+"33": [
+[
+"alt=\"Ο αρχιμάγειρας κα οι δύο βοηθοί\"",
+"alt=\"Ο αρχιμάγειρας και οι δύο βοηθοί\""
+]
+],
+"34": [
+[
+"συμμετάσχoυν στο",
+"συμμετάσχουν στο"
+],
+[
+"Κοντογεώργης (EKPA)",
+"Κοντογεώργης (ΕΚΠΑ)"
+],
+[
+"Μπαρμπάτης (EKPA)",
+"Μπαρμπάτης (ΕΚΠΑ)"
+],
+[
+"Μπογιόκας (EKPA)",
+"Μπογιόκας (ΕΚΠΑ)"
+],
+[
+"Γιαννόπουλος (EKPA)",
+"Γιαννόπουλος (ΕΚΠΑ)"
+],
+[
+"Εσκενάζης (EKPA)",
+"Εσκενάζης (ΕΚΠΑ)"
+],
+[
+"Οικονόμου (EKPA)",
+"Οικονόμου (ΕΚΠΑ)"
+]
+],
+"36": [
+[
+"$h + m = s$?",
+"$h + m = s$;"
+]
+],
+"38": [
+[
+"23. 46, 69",
+"23, 46, 69"
+]
+],
+"39": [
+[
+"όσο λίγοι πως πρέπει να γίνει μιά σωστή",
+"όσο λίγοι πώς πρέπει να γίνει μια σωστή"
+]
+],
+"40": [
+[
+"Kάντε κλικ στην πάνω εικόνα.",
+"Κάντε κλικ στην πάνω εικόνα."
+]
+],
+"41": [
+[
+"ο 74oς",
+"ο 74ος"
+],
+[
+"alt=\"To eisatopon",
+"alt=\"Το eisatopon"
+]
+],
+"44": [
+[
+"στο Διαγωνισμό \"Μαθηματικά και Παιχνίδι\" του 2012 που",
+"στον Διαγωνισμό \"Παιχνίδι και Μαθηματικά\" του 2013 που"
+]
+],
+"47": [
+[
+"IBM Research Challenge 2000",
+"IBM Research, Ponder This, September 2000"
+],
+[
+"alt=\"$Ρ=?$\"",
+"alt=\"Τετραγωνική ρίζα\""
+]
+],
+"49": [
+[
+"Τέσσερα κρουαζιερόπλοια, Α, Β, Γ, ∆, ξεκινούν την ίδια µέρα από το λιµάνι της Λεµεσού. Οι κρουαζιέρες του πλοίου Α είναι τριήµερες, του Β πενθήµερες, του Γ εξαήµερες και του ∆ δεκαήµερες.",
+"Τέσσερα κρουαζιερόπλοια, Α, Β, Γ, Δ, ξεκινούν την ίδια μέρα από το λιμάνι της Λεμεσού. Οι κρουαζιέρες του πλοίου Α είναι τριήμερες, του Β πενθήμερες, του Γ εξαήμερες και του Δ δεκαήμερες."
+],
+[
+"Να βρείτε σε πόσες µέρες τα τέσσερα πλοία θα ξανασυναντηθούν για πρώτη φορά στο λιµάνι της Λεµεσού και πόσες κρουαζιέρες θα έχει κάνει στο διάστηµα αυτό το καθένα τους.",
+"Να βρείτε σε πόσες μέρες τα τέσσερα πλοία θα ξανασυναντηθούν για πρώτη φορά στο λιμάνι της Λεμεσού και πόσες κρουαζιέρες θα έχει κάνει στο διάστημα αυτό το καθένα τους."
+]
+]
+}
