@@ -31,6 +31,7 @@ for k,p in enumerate(o):
         c,n=re.subn(r'(<img[^>]*src=")https?://[^"]+"',lambda m:m.group(1)+u+'"',c,count=1);assert n==1
         m=re.search(r'<a [^>]*>\s*(<img[^>]*src="data:[^>]*>)\s*</a>',c)
         if m: c=c[:m.start()]+m.group(1)+c[m.end():]
+    c=re.sub(r'<a\b[^>]*href="https?://www\.google\.[a-z.]+/search\?[^"]*"[^>]*>(.*?)</a>',r'\1',c,flags=re.S)  # auto-inserted search links
     if 'katex' in c:
         from katex2tex import convert as KX
         c=KX(c);print(k,'katex left',c.count('katex'))
