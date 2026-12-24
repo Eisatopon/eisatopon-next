@@ -8,7 +8,13 @@ for k,p in enumerate(ids):
     c=json.load(open(B+p+'.json'))['content']
     L[k]=sorted({html.unescape(u).strip() for u in re.findall(r'<(?:a|iframe)\b[^>]*?(?:href|src)="(https?://[^"]+)"',c) if not re.search(r'blogger\.googleusercontent|bp\.blogspot|eisatopon\.(gr|blogspot)|mathematica\.gr|facebook\.com|artofproblemsolving|mathjax',u)})
 def code(u,t=20):
-    r=subprocess.run(['curl','-sL','-o','/dev/null','-A','eisatopon-image-research/1.0','-w','%{http_code}','--max-time',str(t),u],capture_output=True,text=True);return r.stdout
+    r=subprocess.run(['curl','-sL','-o','/dev/null','-A','eisatopon-image-research/1.0','-w','%{http_code} %{url_effective} %{content_type}','--max-time',str(t),u],capture_output=True,text=True).stdout.split(' ')
+    c=r[0]
+    if c[:1]=='2' and len(r)>1:
+        a,b=urlsplit(u),urlsplit(r[1])
+        if (a.path.strip('/') or a.query) and not b.path.strip('/') and not b.query: return 'HOM'      # ανακατεύθυνση στην αρχική
+        if re.search(r'\.(pdf|docx?|zip|ps)$',a.path,re.I) and 'html' in ' '.join(r[2:]): return 'HTM' # σελίδα αντί για αρχείο
+    return c
 hosts=defaultdict(list)
 for u in {u for v in L.values() for u in v}: hosts[urlsplit(u).netloc].append(u)
 R={}
