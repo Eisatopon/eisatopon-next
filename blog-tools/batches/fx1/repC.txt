@@ -1,0 +1,509 @@
+## 1516
+EDIT
+<<<<
+8^5 + 45$$
+====
+8^5 + 4^5$$
+>>>>
+WHY python: 9^5+3^5+0+8^5+4^5=93084· ελέγχθηκαν και οι 54748, 92727, 548834
+DESC Οι αριθμοί 54748, 92727 και 93084 ισούνται με το άθροισμα των πέμπτων δυνάμεων των ψηφίων τους, και ο 548834 με το άθροισμα των έκτων.
+## 1544
+EDIT
+<<<<
+Το τετράγωνο δύο οποιονδήποτε από αυτούς τους αριθμούς, μείον το τετράγωνο του τρίτου αριθμούς είναι
+====
+Το τετράγωνο του αθροίσματος δύο οποιωνδήποτε από τους αριθμούς 13, 40, 45, μείον το τετράγωνο του τρίτου αριθμού, είναι
+>>>>
+WHY python: 53²-45²=28², 58²-40²=42², 85²-13²=84²
+DESC Για τους αριθμούς 13, 40 και 45, το τετράγωνο του αθροίσματος δύο οποιωνδήποτε μείον το τετράγωνο του τρίτου είναι τέλειο τετράγωνο.
+## 1562
+EDIT
+<<<<
+Γής και Σελήνης σε χιλιόμετρα
+====
+Γης και Σελήνης σε μίλια
+>>>>
+EDIT
+<<<<
+μιας εβδομάδας; ($7x24x60$)
+====
+μιας εβδομάδας ($7\times 24\times 60$)
+>>>>
+WHY (6371+1737,4) km = 8108 km = 5038 μίλια· 2·5040=7·24·60=10080· ο 5040 έχει 60 διαιρέτες
+DESC Ο Πλάτωνας όρισε 5040 πολίτες για την ιδανική πολιτεία, γιατί ο 5040 έχει 60 διαιρέτες, ανάμεσά τους όλους τους ακεραίους από το 1 έως το 10.
+## 1563
+EDIT
+<<<<
+είναι άρτιοι, τελειώνουν εναλλάξ σε 6 ή 8, όμως δεν ξέρουμε αν ισχύει αυτό για όλους.
+====
+είναι άρτιοι και τελειώνουν εναλλάξ σε 6 και 8. Η εναλλαγή όμως δεν συνεχίζεται: ο πέμπτος και ο έκτος τέλειος, $33550336$ και $8589869056$, τελειώνουν και οι δύο σε 6. Όλοι οι άρτιοι τέλειοι τελειώνουν πάντως σε 6 ή 8.
+>>>>
+EDIT
+<<<<
+όπου ν=πρώτος.
+====
+όπου ο $2^ν-1$ είναι πρώτος (τότε και ο ν είναι πρώτος).
+>>>>
+EDIT
+<<<<
+Ο ισχυρισμός του Euler είναι αν υπάρχει, θα είναι της μορφής $p^{4k+ 1}x^2$ , όπου $p=4λ+1$ και $χ$ = περιττός διαιρούμενος δια του $ρ$. Μέχρι σήμερα όμως, δεν έχει αποδειχθεί.
+====
+Ο Euler απέδειξε ότι, αν υπάρχει, θα είναι της μορφής $p^{4k+ 1}x^2$, όπου $p=4λ+1$ πρώτος και $x$ περιττός που δεν διαιρείται με τον $p$. Μέχρι σήμερα όμως δεν έχει αποδειχθεί ότι δεν υπάρχει.
+>>>>
+WHY python: 2^(p-1)(2^p-1) για p=13,17 λήγουν σε 6· για άρτιο ν-1 ο τύπος δίνει 6 ή 8 mod 10· μορφή Euler: https://mathworld.wolfram.com/OddPerfectNumber.html και gcd(p,m)=1 στο arxiv.org/abs/1801.06182· 2^11-1=23·89 άρα δεν αρκεί ν πρώτος
+DESC Τι είναι οι τέλειοι αριθμοί, ο κανόνας του Ευκλείδη που δίνει τους 6, 28, 496, 8128 και το ανοιχτό ερώτημα αν υπάρχει περιττός τέλειος αριθμός.
+## 1615
+EDIT
+<<<<
+\mathbb{R} \subseteq \mathbb{Z}$
+====
+\mathbb{R} \subseteq \mathbb{C}$
+>>>>
+WHY Η εικόνα της ανάρτησης δείχνει το ℝ μέσα στο ℂ· το ℝ ⊆ ℤ είναι ψευδές (1/2 ∉ ℤ)
+DESC Διάγραμμα με τα σύνολα των φυσικών, ακεραίων, ρητών, πραγματικών και μιγαδικών αριθμών και το πώς το ένα περιέχεται στο άλλο.
+TITLE Η σχέση εγκλεισμού των συνόλων αριθμών: Φυσικοί, ακέραιοι, ρητοί, πραγματικοί, μιγαδικοί
+## 1618
+EDIT
+<<<<
+alt="Άλυτο πρόβλημα από το Excursions in Number Theory:
+====
+alt="Πρόβλημα από το Excursions in Number Theory:
+>>>>
+EDIT
+<<<<
+Dover. New York: 1988. Page 81.</span></div>
+====
+Dover. New York: 1988. Page 81.</span></div>
+<div style="text-align: justify;">
+Σημείωση: το ερώτημα δεν είναι πια ανοιχτό· το απάντησε ο J. W. S. Cassels το 1960 (On a Diophantine equation, Acta Arithmetica 6).</div>
+>>>>
+WHY Διαιρώντας με x+y+z ανάγεται στο xyz=x+y+z=1 στους ρητούς, που έλυσε ο Cassels (Grundman & Hall-Seelig, https://www.impan.pl/shop/en/publication/transaction/download/product/81962)· έλεγχος PARI: καμπύλη [1,0,1,0,0], rank 0, torsion 3, μόνο σημεία στο άπειρο
+DESC Υπάρχουν μη μηδενικοί ακέραιοι x, y, z με (x + y + z)³ = xyz; Ένα πρόβλημα από το Excursions in Number Theory, που απαντήθηκε το 1960.
+## 1639
+EDIT
+<<<<
+να υπολογίσετε τα παρακάτω αθροίσματα:
+====
+να υπολογίσετε τα παρακάτω πηλίκα:
+>>>>
+EDIT
+<<<<
+βρείτε το άθροισμα των αθροισμάτων.
+====
+βρείτε το άθροισμα των πηλίκων.
+>>>>
+WHY python: και οι 4 διαιρέσεις είναι τέλειες· το alt της εικόνας λέει ήδη «Άθροισμα πηλίκων»
+DESC Υπολογίστε χωρίς αριθμομηχανή τα πηλίκα 1248 ÷ 13, 138 ÷ 3, 4752 ÷ 44 και 45210 ÷ 822 και μετά, από μνήμης, το άθροισμά τους.
+## 1648
+EDIT
+<<<<
+<div style="clear: both; text-align: left;">
+Να βρεθούν όλοι οι ακέραιοι αριθμοί $n$, για τους οποίους και ο αριθμός&nbsp;</div>
+
+====
+
+>>>>
+EDIT
+<<<<
+
+<div style="clear: both; text-align: left;">
+είναι και αυτός ακέραιος.</div>
+====
+
+>>>>
+WHY Η πλήρης εκφώνηση με τον τύπο μένει μία φορά κάτω από την εικόνα· ο τύπος συγκρίθηκε με την εικόνα και συμφωνεί
+DESC Για ποιους ακεραίους n είναι ακέραιος ο p = √(25/2 + √(625/4 − n)) + √(25/2 − √(625/4 − n)); Άσκηση με εμφωλευμένες ρίζες.
+## 1697
+EDIT
+<<<<
+alt="intothecontinuum:
+Mathematica code:
+G[X_, Y_, Z_, S_, p_, q_, r_, a_, b_, c_, N_, e_, t_, PR_, IS_] :=Graphics[ Table[    Disk[     {X*Cos[a (e*t + n)*2 Pi/N + p], Y*Cos[b (e*t + n)*2 Pi/N + q]},      Z*Cos[c (e*t + n)*2 Pi/N + r*t*2 Pi] + S], {n, 1, N}],PlotRange -&amp;gt; PR, ImageSize -&amp;gt; IS]Manipulate[ G[.75, 1, .02, .03, 0, Pi/2, .04, 3, 1, 4, 100, .08, t,   {{-.857, .857}, {-1.2, 1.2}}, 500],{t, 1, 25, 1}]
+"
+====
+alt="Μαύροι δίσκοι διαφορετικού μεγέθους πάνω σε κατακόρυφη καμπύλη Lissajous με τρεις θηλιές"
+>>>>
+EDIT
+<<<<
+tumblr_ma017r9ne31qfjvexo1_500.gif" /></div>
+====
+tumblr_ma017r9ne31qfjvexo1_500.gif" /></div>
+<p style="text-align: justify;">Εκατό μαύροι δίσκοι κινούνται πάνω σε μια καμπύλη Lissajous: όσο η τεταγμένη κάνει μία ταλάντωση, η τετμημένη κάνει τρεις. Η ακτίνα κάθε δίσκου αλλάζει κι αυτή περιοδικά, και έτσι η καμπύλη μοιάζει να στρέφεται στον χώρο.</p>
+<p>Ο κώδικας σε Mathematica (intothecontinuum):</p>
+<pre style="white-space:pre-wrap;font-size:14px;line-height:1.5;text-align:left;">G[X_, Y_, Z_, S_, p_, q_, r_, a_, b_, c_, N_, e_, t_, PR_, IS_] :=
+ Graphics[
+  Table[
+   Disk[{X*Cos[a (e*t + n)*2 Pi/N + p], Y*Cos[b (e*t + n)*2 Pi/N + q]},
+    Z*Cos[c (e*t + n)*2 Pi/N + r*t*2 Pi] + S], {n, 1, N}],
+  PlotRange -&gt; PR, ImageSize -&gt; IS]
+
+Manipulate[
+ G[.75, 1, .02, .03, 0, Pi/2, .04, 3, 1, 4, 100, .08, t,
+  {{-.857, .857}, {-1.2, 1.2}}, 500], {t, 1, 25, 1}]</pre>
+>>>>
+WHY Από τον κώδικα του alt: x=0,75·cos(3u), y=cos(u+π/2), ακτίνα 0,02·cos(4u+…)+0,03, N=100· το GIF κατέβηκε (HTTP 200, 25 καρέ)
+DESC Κινούμενη εικόνα με 100 μαύρους δίσκους πάνω σε καμπύλη Lissajous με λόγο συχνοτήτων 3:1, μαζί με τον κώδικα Mathematica που τη φτιάχνει.
+TITLE Καμπύλη Lissajous 3:1 από 100 μαύρους δίσκους σε κίνηση, με κώδικα Mathematica
+## 1754
+EDIT
+<<<<
+0,4, 0,7, 1,0,1,6, 2,8, 5,2, ..
+====
+0,4 · 0,7 · 1,0 · 1,6 · 2,8 · 5,2 · …
+>>>>
+EDIT
+<<<<
+εκτός του πρώτου είναι διπλάσιος
+====
+εκτός των δύο πρώτων είναι διπλάσιος
+>>>>
+EDIT
+<<<<
+και προσθέσουμε σ΄ αυτούς
+====
+και, αν προσθέσουμε σ΄ αυτούς
+>>>>
+WHY (0+4)/10,…,(48+4)/10 = 0,4 0,7 1,0 1,6 2,8 5,2· το 3 δεν είναι διπλάσιο του 0· άλλαξε ο διαχωριστής γιατί το κόμμα είναι και υποδιαστολή
+DESC Στους αριθμούς 0, 3, 6, 12, 24, 48 προσθέτουμε 4 και διαιρούμε με 10: προκύπτουν κατά προσέγγιση οι αποστάσεις των πλανητών από τον Ήλιο.
+## 1761
+EDIT
+<<<<
+<b>16834³</b>
+====
+<b>16830³</b>
+>>>>
+EDIT
+<<<<
+243³+265³+269³
+====
+243³+256³+269³
+>>>>
+EDIT
+<<<<
+1338³+1475³
+====
+1338³+1495³
+>>>>
+EDIT
+<<<<
+311³+248³
+====
+311³+348³
+>>>>
+EDIT
+<<<<
+<span style="text-align: -webkit-auto;"><b>64085³ </b>= 935³+5868³+10801³+15734³+20667³+25600³+30533³+35466³+40399³+45332³&nbsp;</span><br style="text-align: -webkit-auto;" />
+====
+
+>>>>
+WHY python: ελέγχθηκαν και οι 14 ισότητες· 440³ με 256 (βήμα 13), 495³ με 348 (βήμα 37), 2128³ με 1495 (βήμα 157), 16830³ ακριβείς. Στο 64085³ το άθροισμα δίνει 64080,066³ και εξαντλητική αναζήτηση αριθμητικών προόδων (2–59 όροι, βήμα <8000) δεν βρήκε διόρθωση, άρα αφαιρείται
+DESC Κύβοι που γράφονται ως άθροισμα κύβων σε αριθμητική πρόοδο, όπως 180³ = 6³ + 7³ + … + 69³ και 408³ = 149³ + 256³ + 363³.
+## 1768
+EDIT
+<<<<
+692 = 22 x 173
+====
+692 = 2<sup>2</sup> x 173
+>>>>
+EDIT
+<<<<
+&nbsp;+ 16</span>
+====
+&nbsp;+ 26</span>
+>>>>
+EDIT
+<<<<
+δεν έχει ίδια ψηφία με τον κύβο του
+====
+δεν έχει κανένα κοινό ψηφίο με τον κύβο του
+>>>>
+WHY python: 692=2²·173, 4²+26²=692, 692³=331373888, η ακολουθία 1,5,52,62,13,…,592,692,643 επαληθεύτηκε
+DESC Ο 692 δεν έχει κανένα κοινό ψηφίο με τον κύβο του, 331373888, είναι ίσος με 4² + 26² και ανήκει σε μια ακολουθία με αντιστροφή ψηφίων.
+## 1777
+EDIT
+<<<<
+</a></div><span class="Apple-style-span" style="background-color: #ffe599; color: #222222; font-size: large; line-height: 25px;">28°
+====
+</a></div><div style="font-size: 15px;">Προσοχή: στα θερμόμετρα της εικόνας οι τιμές Φαρενάιτ είναι λάθος, γιατί λείπει το +32. Το σωστό είναι \(F=\frac{9}{5}C+32\), δηλαδή 0 °C = 32 °F και 9 °C = 48,2 °F.</div><span class="Apple-style-span" style="background-color: #ffe599; color: #222222; font-size: large; line-height: 25px;">28°
+>>>>
+WHY Η εικόνα δείχνει 9 °C=16,2 °F (=9·1,8 χωρίς +32)· 16 °C=60,8 °F και 28 °C=82,4 °F, άρα τα παραδείγματα είναι σωστά
+DESC Δύο θερμοκρασίες που διαβάζονται ανάποδα στις δύο κλίμακες: 16 βαθμοί Κελσίου είναι περίπου 61 Φαρενάιτ και 28 Κελσίου περίπου 82.
+## 1782
+EDIT
+<<<<
+5^3x7x13x115
+====
+5^3x7x13x1153
+>>>>
+EDIT
+<<<<
+</div>Υπάρχουν κι άλλοι;<br />
+====
+</div>Ο αριθμός γράφεται με τα ψηφία των πρώτων παραγόντων του, χωρίς τους εκθέτες, σε άλλη σειρά. Υπάρχουν κι άλλοι;<br />
+>>>>
+WHY sympy.factorint: 13115375=5³·7·13·1153 (13|1153|7|5), 735=3·5·7² (7|3|5), 3792=2⁴·3·79 (3|79|2), 22940075=5²·229·4007
+DESC Ο 22940075 = 5² × 229 × 4007 γράφεται με τα ψηφία των πρώτων παραγόντων του. Το ίδιο ισχύει για τους 735, 3792 και 13115375.
+## 1788
+DELETE το μοναδικό περιεχόμενο, το βίντεο YouTube sxnX5_LbBDU, δεν υπάρχει πια: oembed 404 και μικρογραφία 404 (βίντεο ελέγχου με το ίδιο oembed: 200)
+## 1792
+EDIT
+<<<<
+<div style="text-align: center;"><div style="text-align: center;"><span class="Apple-style-span" style="font-size: large;"><span class="Apple-style-span" style="color: brown;"><span style="color: darkgreen;"><span class="Apple-style-span" style="background-color: #ffe599;">&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232;"> 24</span></span></span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;"><sup><span style="color: blue;">4</span></sup></span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">&nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">+</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">&nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;"><span style="color: darkgreen;">69</span></span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;"><sup><span style="color: blue;">4</span></sup></span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">&nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">+</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">&nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;"><span style="color: darkgreen;">78</span></span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;"><sup><span style="color: blue;">4</span></sup></span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">&nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">+</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">&nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;"><span style="color: darkgreen;">135</span></span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;"><sup><span style="color: blue;">4</span></sup></span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">&nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">=</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;">&nbsp;</span><span class="Apple-style-span" style="background-color: #f1c232; color: brown;"><span style="color: indigo;">824139765</span></span></span></div></div><span class="Apple-style-span" style="font-family: Verdana, sans-serif;">και</span><br />
+
+====
+
+>>>>
+WHY python: 24⁴+69⁴+78⁴+135⁴=392164578 (η σωστή ισότητα ακολουθεί ήδη)· ο 824139765 δεν βγαίνει με καμία διαμέριση των ψηφίων 1–9 σε βάσεις· οι άλλες 5 ισότητες σωστές
+DESC Πέντε αθροίσματα τέταρτων δυνάμεων όπου οι βάσεις έχουν μαζί όλα τα ψηφία 1 έως 9 μία φορά, και το ίδιο συμβαίνει με το αποτέλεσμα.
+## 1796
+EDIT
+<<<<
+που να ισούται με 1?
+====
+που να ισούται με 1;
+>>>>
+EDIT
+<<<<
+&nbsp;1-2-3+4+5+6+7-8-9 = 1&nbsp;</b></span></div><div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2-3+4+5+6+7-8-9 = 1</b>
+====
+&nbsp;1-2-3+4+5+6+7-8-9 = 1</b>
+>>>>
+EDIT
+<<<<
+<span class="Apple-style-span" style="color: blue;">1+2 3-4-5-6-7+8-9 = 1<br />
+&nbsp;1+2 3-4-5-6-7+8-9 = 1&nbsp;</span>
+====
+<span class="Apple-style-span" style="color: blue;">1+23-4-5-6-7+8-9 = 1&nbsp;</span>
+>>>>
+EDIT
+<<<<
+&nbsp;1+2+3+4+5-6-7+8-9 = 1<br />
+&nbsp;1+2+3+4+5-6-7+8-9 = 1<br />
+====
+&nbsp;1+2+3+4+5-6-7+8-9 = 1<br />
+>>>>
+EDIT
+<<<<
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3-4+5+6-7+8-9 = 1&nbsp;</b></span></div><div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3-4+5+6-7+8-9 = 1&nbsp;</b></span></div>
+====
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3-4+5+6-7+8-9 = 1&nbsp;</b></span></div>
+>>>>
+EDIT
+<<<<
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3+4-5-6+7+8-9 = 1&nbsp;</b></span></div><div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3+4-5-6+7+8-9 = 1&nbsp;</b></span></div>
+====
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3+4-5-6+7+8-9 = 1&nbsp;</b></span></div>
+>>>>
+EDIT
+<<<<
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1+2-3-4+5-6+7+8-9 = 1&nbsp;</b></span></div><div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1+2-3-4+5-6+7+8-9 = 1&nbsp;</b></span></div>
+====
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1+2-3-4+5-6+7+8-9 = 1&nbsp;</b></span></div>
+>>>>
+EDIT
+<<<<
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3+4-5+6-7-8+9 = 1&nbsp;</b></span></div><div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3+4-5+6-7-8+9 = 1&nbsp;</b></span></div>
+====
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1-2+3+4-5+6-7-8+9 = 1&nbsp;</b></span></div>
+>>>>
+EDIT
+<<<<
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1+2-3-4+5+6-7-8+9 = 1&nbsp;</b></span></div><div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1+2-3-4+5+6-7-8+9 = 1&nbsp;</b></span></div>
+====
+<div><span class="Apple-style-span" style="color: blue; font-family: Times, 'Times New Roman', serif; font-size: large;"><b style="background-color: #f1c232;">&nbsp;1+2-3-4+5+6-7-8+9 = 1&nbsp;</b></span></div>
+>>>>
+WHY python: 16 διαφορετικά παραδείγματα, όλα με αποτέλεσμα 1· 8 ήταν γραμμένα δύο φορές· στο «1+2 3-…» πρόκειται για το 23 (1+23−4−5−6−7+8−9=1)
+DESC Βάλτε + και − στα ψηφία από το 1 έως το 9 ώστε το αλγεβρικό άθροισμα να είναι 1. Πόσοι τρόποι υπάρχουν; Δίνονται μερικά παραδείγματα.
+## 1799
+EDIT
+<<<<
+Ποιος από τους παρακάτω αριθμούς είναι πρώτος;
+====
+Είναι πρώτος κάποιος από τους παρακάτω αριθμούς;
+>>>>
+WHY 741=3·13·19, 534=2·3·89, 123=3·41 και T3=111 διαιρεί τον T3k, άρα η παλιά ερώτηση δεν είχε σωστή επιλογή· η αρχική πηγή δεν βρέθηκε
+DESC Αν T_n είναι ο αριθμός που γράφεται με n άσους, είναι πρώτος κάποιος από τους T741, T534 και T123;
+## 1803
+EDIT
+<<<<
+Το Πάσχα είναι Π μέρες μετά από την 1<sup>η</sup> Απριλίου .
+====
+Το Πάσχα είναι Π μέρες μετά από την 31<sup>η</sup> Μαρτίου .
+>>>>
+WHY python-dateutil (ορθόδοξο Πάσχα): 31 Μαρτίου + Π σωστό για όλα τα έτη 1900–2099, Π από 4 έως 38· 2345: Π=26 αλλά Πάσχα 29 Απριλίου, όπως γράφει η ανάρτηση
+DESC Ένας αριθμητικός κανόνας με υπόλοιπα διαιρέσεων για την ημερομηνία του Ορθόδοξου Πάσχα από το 1900 έως το 2099.
+## 1804
+EDIT
+<<<<
+1546539<sup>
+====
+15365639<sup>
+>>>>
+EDIT
+<<<<
+1879760<sup>
+====
+18796760<sup>
+>>>>
+EDIT
+<<<<
+επί 4 φορές νικητής
+====
+επί 3 φορές νικητής
+>>>>
+EDIT
+<<<<
+δεν έχει ακέραιες λύσεις
+====
+δεν έχει θετικές ακέραιες λύσεις
+>>>>
+WHY python: 2682440⁴+15365639⁴+18796760⁴=20615673⁴ και η ισότητα του Frye ακριβείς· Putnam Fellow μία φορά και «twice more»: https://en.wikipedia.org/wiki/Noam_Elkies· με μηδενικά υπάρχουν τετριμμένες λύσεις
+DESC Ο Euler πίστευε ότι η x⁴ + y⁴ + z⁴ = k⁴ δεν έχει θετικές ακέραιες λύσεις. Οι Elkies (1987) και Frye (1988) βρήκαν αντιπαραδείγματα.
+## 1863
+EDIT
+<<<<
+$g''(x)&gt;0$</div>
+====
+$g''(x)&lt;0$</div>
+>>>>
+EDIT
+<<<<
+<img alt="Οι f, g είναι συνεχείς στο [a, b] με ίσες τιμές στα άκρα και f″ &gt; 0, g″ &gt; 0. Μια άσκηση από το mathematica.gr για τη σύγκριση των f και g."
+====
+<img alt="Γραφικές παραστάσεις μιας κυρτής f και μιας κοίλης g που τέμνονται στα a και b, με τη g πάνω από την f"
+>>>>
+WHY Η πηγή γράφει f''>0, g''<0: https://www.mathematica.gr/forum/viewtopic.php?f=61&t=75717· το σχήμα δείχνει επίσης g κοίλη
+DESC Οι f, g είναι συνεχείς στο [a, b] με ίσες τιμές στα άκρα, η f κυρτή και η g κοίλη. Να δειχθεί ότι f(x) < g(x) στο (a, b).
+TITLE Κυρτή f και κοίλη g με ίσες τιμές στα άκρα του [a, b]: Αποδείξτε ότι f(x) < g(x)
+## 1906
+EDIT
+<<<<
+τότε ποια από τις παρακάτω ισότητες δεν μπορεί να είναι σωστή?
+====
+τότε ποιες από τις παρακάτω ισότητες δεν μπορεί να είναι σωστές;
+>>>>
+EDIT
+<<<<
+<img alt="Για f(x) = −(1/a)(1/x + h)² − k με a, k θετικούς, ποια από τις ισότητες f(0) = 1, f(1) = −5, f(−1) = 5, f(−h) = −h δεν μπορεί να ισχύει;"
+====
+<img alt="Το γράμμα e σε κόκκινο φόντο"
+>>>>
+WHY f<0 στο πεδίο ορισμού και 0 εκτός πεδίου: αδύνατες δύο ισότητες· οι άλλες δύο ισχύουν για a=k=h=1 (f(1)=−5 και f(−1)=−1)
+DESC Για f(x) = −(1/a)(1/x + h)² − k με a, k θετικούς, ποιες από τις ισότητες f(0) = 1, f(1) = −5, f(−1) = 5, f(−h) = −h δεν μπορεί να ισχύουν;
+TITLE Ποιες ισότητες δεν μπορεί να ισχύουν για την f(x) = −(1/a)(1/x + h)² − k με a, k > 0;
+## 1980
+EDIT
+<<<<
+για κάθε πραγματικό αριθμό $x$.
+====
+για κάθε $x, y\in\mathbb{R}$.
+>>>>
+WHY Η εξίσωση έχει δύο μεταβλητές. Ο τύπος ΔΕΝ αλλάζει: συλλογή στο AoPS (αποτέλεσμα αναζήτησης, το PDF δεν άνοιξε) δίνει για Albania 2012 ακριβώς αυτόν, ενώ με παρένθεση το αποδίδει στο Uzbekistan 2014· και όπως γράφεται η εξίσωση στέκει μαθηματικά
+## 2041
+KEEP ο σημερινός τίτλος και το κείμενο λένε και τα δύο f(955)· η εκφώνηση είναι πλήρης
+## 2053
+EDIT
+<<<<
+που ικανοποιούν την ισότητα:
+====
+που ικανοποιούν την ανισότητα:
+>>>>
+WHY Η σχέση που ακολουθεί είναι ≤
+## 2117
+KEEP τίτλος και εκφώνηση λένε 99°· η γωνία 5,5°·t=99° δίνει ακέραια λεπτά, άρα το 99 είναι το σωστό
+## 2236
+EDIT
+<<<<
+Αν για την γνησίως αύξουσα συνάρτηση
+====
+Αν για την αύξουσα συνάρτηση
+>>>>
+EDIT
+<<<<
+<img alt="Αν a + b &lt; 1 και η f είναι γνησίως αύξουσα με ∫₀ˣ f = ∫₀^(ax) f + ∫₀^(bx) f, να αποδειχθεί ότι f = 0 (Ρουμανία 1998)."
+====
+<img alt="Πινακίδα Calculus με τα σύμβολα του ολοκληρώματος και της παραγώγου"
+>>>>
+WHY Η f=0 δεν είναι γνησίως αύξουσα, ενώ με «αύξουσα» η απόδειξη στέκει: F(x)≤(a+b)F(x), άρα F=0
+DESC Αν a + b < 1 και η f είναι αύξουσα και μη αρνητική με ∫₀ˣ f = ∫₀^(ax) f + ∫₀^(bx) f, να αποδειχθεί ότι f = 0 (Ρουμανία 1998).
+## 2253
+EDIT
+<<<<
+</a></div>
+</article>
+====
+</a></div>
+<p style="text-align: justify;">Διόρθωση: στα δύο επάνω πλαίσια της εικόνας οι παρονομαστές έχουν μπει ανάποδα. Το σωστό είναι</p>
+\[P(A|B)=\frac{P(A\cap B)}{P(B)},\qquad P(B|A)=\frac{P(B\cap A)}{P(A)}.\]
+<p style="text-align: justify;">Επειδή \(P(A\cap B)=P(B\cap A)\), προκύπτει \(P(A|B)\,P(B)=P(B|A)\,P(A)\), δηλαδή ο τύπος του Bayes στο κάτω πλαίσιο, που είναι σωστός.</p>
+</article>
+>>>>
+WHY Ορισμός δεσμευμένης πιθανότητας· η εικόνα ελέγχθηκε: P(A|B)=P(A∩B)/P(A) και P(B|A)=P(B∩A)/P(B)
+## 2269
+EDIT
+<<<<
+alt="Ταραντούλες – Πιθανότητες: Ταραντούλες"
+====
+alt="Σκεπτικό κίτρινο ανθρωπάκι με ερωτηματικό"
+>>>>
+WHY Η εκφώνηση στέκει και δεν αφορά πιθανότητες· μένει να διορθωθεί η κατηγορία/ετικέτα, που δεν φαίνεται στο html
+## 2272
+KEEP εκφώνηση, εικόνα και εμβαδόν (4+10+10=24) συμφωνούν· δεν είναι λάθος κειμένου, μόνο η κατηγορία/ετικέτα πρέπει να γίνει Συνδυαστική
+## 2316
+EDIT
+<<<<
+α_1\timesα_2\times ... \times α_{100} &nbsp;\leq99^{100}$
+====
+α_1\times α_2\times ... \times α_{100} \geq 99^{100}$
+>>>>
+EDIT
+<<<<
+alt="Σκεφτείτε θετικά – Ανισότητα: Σκεφτείτε θετικά"
+====
+alt="Σκεπτικό κίτρινο ανθρωπάκι με ερωτηματικά"
+>>>>
+WHY Όλοι οι α=1000: άθροισμα 100/1001≤1 και γινόμενο 1000^100>99^100, άρα το ≤ είναι ψευδές· με x_i=1/(1+α_i), 1−x_i≥Σ_(j≠i)x_j και ΑΜ-ΓΜ δίνουν ≥, ισότητα στα 99
+DESC Αν οι θετικοί α₁, α₂, …, α₁₀₀ ικανοποιούν 1/(1 + α₁) + … + 1/(1 + α₁₀₀) ≤ 1, να αποδειχθεί ότι το γινόμενό τους είναι τουλάχιστον 99¹⁰⁰.
+## 2325
+EDIT
+<<<<
+Let $a, b, c$ be positive real numbers such that
+====
+Έστω $a, b, c$ θετικοί πραγματικοί αριθμοί, τέτοιοι ώστε
+>>>>
+EDIT
+<<<<
+Prove that
+====
+Να αποδειχθεί ότι
+>>>>
+EDIT
+<<<<
+$abc + 9(\dfrac{a^5}
+====
+$abc + 9\Big(\dfrac{a^5}
+>>>>
+EDIT
+<<<<
+{4a^2 + ab + 4b^2} ≥
+====
+{4a^2 + ab + 4b^2}\Big) ≥
+>>>>
+EDIT
+<<<<
+Proposed by Titu Andreescu, University of Texas at Dallas, USA
+====
+Προτάθηκε από τον Titu Andreescu, University of Texas at Dallas, USA
+>>>>
+WHY python: με την παρένθεση πριν από το ≥, 400.000 τυχαίες τριάδες δίνουν ελάχιστο λόγο 1,0000002 και ισότητα για a=b=c· μετάφραση από τα αγγλικά
+## 2327
+KEEP η εκφώνηση στέκει (ελέγχθηκε αριθμητικά ότι έχει ακέραια λύση)· δεν είναι ανισότητα, άρα αλλάζει μόνο η κατηγορία/ετικέτα
+## 2342
+EDIT
+<<<<
+Αν \(Τ\) είναι το σημείο τομής με τον κύκλο και ισχύει
+====
+Αν \(Τ\) είναι το δεύτερο σημείο τομής της ευθείας \(ΓΔ\) με τον κύκλο και ισχύει
+>>>>
+WHY python, 4 τυχαία τετράπλευρα με τη δοσμένη σχέση: από όλες τις ευθείες που ορίζουν τα Α,Β,Γ,Δ,Μ,Ν,Κ μόνο η ΓΔ δίνει Τ≠Α με ΝΑ=ΝΤ· αρχική πηγή δεν βρέθηκε
+DESC Σε κυρτό ΑΒΓΔ με ΜΑ·ΜΓ + ΜΑ·ΓΔ = ΜΒ·ΜΔ, η διχοτόμος της ΑΓΔ και η ευθεία ΓΔ τέμνουν τον περίκυκλο του ΑΒΓ στα Ν και Τ. Να δειχθεί ότι ΝΑ = ΝΤ.
