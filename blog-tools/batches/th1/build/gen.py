@@ -127,7 +127,7 @@ for d in range(3):
             sv+=f'<line x1="{X}" y1="{Y_}" x2="{q_[0]}" y2="{q_[1]}" stroke="{col[(w+ch)[0]]}" stroke-width="{5-d}"/>'
     lv=nx
 assert len(nodes)==1+4+12+36 and len(set(nodes.values()))==len(nodes)
-lab=lambda w:''.join(ch if ch in 'ab' else inv[ch]+'⁻¹' for ch in w)
+lab=lambda w:''.join(ch if ch in 'ab' else inv[ch]+'⁻¹' for ch in w[::-1])
 for w,(X,Y_) in nodes.items():
     sv+=f'<circle cx="{X}" cy="{Y_}" r="{13 if not w else 9-2*len(w)+1}" fill="{y if not w else col[w[0]]}"/>'
     if 0<len(w)<3:
