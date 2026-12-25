@@ -29,6 +29,9 @@ for k,p in enumerate(o):
     if k in IMGFIX:
         u='data:image/jpeg;base64,'+base64.b64encode(open(S+IMGFIX[k],'rb').read()).decode()
         c,n=re.subn(r'(<img[^>]*src=")https?://[^"]+"',lambda m:m.group(1)+u+'"',c,count=1);assert n==1
+        a_=globals().get('ALT',{}).get(k)
+        if a_:
+            g=re.search(r'<img[^>]*src="data:[^>]*>',c);z=re.sub(r'\s+alt="[^"]*"','',g.group(0)).replace('<img','<img alt="'+html.escape(a_,quote=True)+'"',1);c=c[:g.start()]+z+c[g.end():]
         m=re.search(r'<a [^>]*>\s*(<img[^>]*src="data:[^>]*>)\s*</a>',c)
         if m: c=c[:m.start()]+m.group(1)+c[m.end():]
     c=re.sub(r'<a\b[^>]*href="https?://www\.google\.[a-z.]+/search\?[^"]*"[^>]*>(.*?)</a>',r'\1',c,flags=re.S)  # auto-inserted search links
