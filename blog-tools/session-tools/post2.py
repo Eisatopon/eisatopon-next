@@ -24,7 +24,7 @@ for i,p in N.items():
   if n: print(k,'banner -',n,end='; ')
   if 'eisatopon.blogspot.com' in re.sub('<[^>]+>','',c): print(k,'BANNER LEFT')
   c=re.sub(r'<img[^>]*clarku\.edu/[^>]*>','',c)
-  c=re.sub(r'(<img[^>]*src=")http://((?:physicsgg\.files\.wordpress|www\.futilitycloset|www\.pedagonet|www\.zompist)\.com)',r'\1https://\2',c)
+  c=re.sub(r'(<img[^>]*src=")http://((?:physicsgg\.files\.wordpress|www\.futilitycloset|www\.pedagonet|www\.zompist|t2\.gstatic|photos3\.fotosearch)\.com)',r'\1https://\2',c)
   x=bad(c)
   if x: print(k,'sep',[(y[2],y[3]) for y in x]);c=fix(c)
   p['content']=c
