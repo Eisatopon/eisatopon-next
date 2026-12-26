@@ -1,0 +1,78 @@
+1083|ok|read
+1084|ok|calc
+1085|ok|calc
+1086|ok|read
+1087|fix|read
+1088|ok|read
+1089|ok|calc
+1090|fix|calc|η εικόνα δείχνει την y=1−x² με κοίλα πάνω
+1091|ok|calc
+1092|fix|read
+1093|fix|read|ίδιο πρόβλημα με 1127
+1094|ok|read
+1095|ok|calc
+1096|fix|calc
+1097|fix|img
+1098|ok|read
+1099|ok|calc
+1100|ok|read
+1101|fix|read
+1102|fix|img
+1103|fix|calc
+1104|ok|img
+1105|ok|read
+1106|ok|calc
+1107|fix|calc
+1108|ok|calc
+1109|ok|calc
+1110|ok|read
+1111|fix|calc
+1112|ok|read
+1113|fix|calc
+1114|ok|read
+1115|fix|calc
+1116|fix|img
+1117|ok|calc
+1118|fix|calc
+1119|ok|calc
+1120|ok|read
+1121|fix|calc|ίδια ιστορία με 1134, 1138
+1122|ok|read
+1123|fix|read
+1124|fix|calc
+1125|ok|read
+1126|ok|read
+1127|fix|calc|ίδιο πρόβλημα με 1093
+1128|ok|read
+1129|fix|calc
+1130|ok|read
+1131|ok|calc
+1132|fix|read
+1133|ok|read
+1134|note|calc|είχε ήδη διορθωθεί στο ζωντανό
+1135|fix|calc
+1136|ok|calc
+1137|ok|calc
+1138|fix|img|ίδια ιστορία με 1121, 1134
+1139|ok|calc
+1140|fix|read
+1141|ok|calc
+1142|fix|read
+1143|ok|calc
+1144|ok|read
+1145|ok|calc+πηγή
+1146|ok|calc
+1147|ok|read
+1148|ok|calc
+1149|ok|calc
+1150|fix|read
+1151|note|read|μόνο εκφώνηση· η απόδειξη στην 1154
+1152|ok|calc
+1153|ok|calc
+1154|note|calc|ίδιο πρόβλημα με 1151
+1155|fix|read
+1156|ok|read
+1157|ok|read
+1158|fix|calc
+1159|ok|calc
+1160|fix|calc
