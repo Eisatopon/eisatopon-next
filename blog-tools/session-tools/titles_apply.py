@@ -4,7 +4,7 @@ sys.path.insert(0,'.')
 import bl
 from concurrent.futures import ThreadPoolExecutor as E
 b=sys.argv[1];D=f'batches/{b}/';R=json.load(open(D+'new-titles.json'));O=json.load(open(D+'old-titles.json'))
-try: done=set(json.load(open(D+'done.json')))
+try: done=set(json.load(open(D+'done-titles.json')))
 except Exception: done=set()
 T0=time.time();LIM=float(sys.argv[2]) if len(sys.argv)>2 else 540
 def f(i):
@@ -23,5 +23,5 @@ with E(12) as x:
     for n,z in enumerate(x.map(f,q)):
         r.append(z)
         if z[1] is True: done.add(z[0])
-json.dump(sorted(done),open(D+'done.json','w'))
+json.dump(sorted(done),open(D+'done-titles.json','w'))
 bad=[z for z in r if z[1] is not True];print('done',len(done),'of',len(R),'bad',len(bad),bad[:4])
