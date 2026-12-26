@@ -1,32 +1,51 @@
-"""sepfix: κείμενο μέσα σε <div class="separator"> σπάει σε στήλες (το θέμα το κάνει flex)· αφαιρεί την κλάση όπου υπάρχει κείμενο ανάμεικτο."""
-from html.parser import HTMLParser
-import re
-class H(HTMLParser):
-    def __init__(s): super().__init__(convert_charrefs=True);s.st=[];s.out=[];s.off=[0]
-    def feed_(s,c):
-        for l in c.split('\n'): s.off.append(s.off[-1]+len(l)+1)
-        s.feed(c);return s.out
-    def pos(s): a,b=s.getpos();return s.off[a-1]+b
-    def handle_starttag(s,t,a):
-        if s.st and s.st[-1][0]: s.st[-1][2]+=1
-        if t in('img','br','hr','input','source','col','wbr','embed'): return
-        sep='separator' in (dict(a).get('class') or '').split()
-        s.st.append([sep,s.pos(),0,0,t,s.get_starttag_text()])
-    def handle_data(s,d):
-        if s.st and s.st[-1][0] and d.replace('\xa0',' ').strip(): s.st[-1][2]+=1
-        n=len(re.sub(r'\s+','',d.replace('\xa0','')))
-        for x in s.st: x[3]+=n
-    def handle_endtag(s,t):
-        if t not in [x[4] for x in s.st]: return
-        while True:
-            x=s.st.pop()
-            if x[0] and x[3]>0: s.out.append((x[1],x[5],x[2],x[3]))
-            if x[4]==t: break
-def bad(c):
-    h=H()
-    return [x for x in h.feed_(re.sub(r'data:image[^"]+',lambda m:'D'*len(m.group(0)),c)) if x[2]>=2 or (x[3]>40)]
+# sepfix.py <batch>: βγάζει την κλάση separator (flex) από div που έχουν κείμενο/τύπους· δεν πειράζει τίποτα άλλο
+import json,re,sys,gzip,os,html
+sys.path.insert(0,'.')
+import bl
+from concurrent.futures import ThreadPoolExecutor as T
+VOID={'img','br','hr','input','meta','link','source','wbr','col','embed'}
+TAG=re.compile(r'<!--.*?-->|<(script|style)\b.*?</\1>|<(/?)([a-zA-Z][\w-]*)([^>]*)>',re.S)
 def fix(c):
-    for p,tag,_,_ in sorted(bad(c),reverse=True):
-        new=re.sub(r'''\s*class=(["'])separator\1''','',tag);assert c[p:p+len(tag)]==tag or 'data:' in tag
-        c=c[:p]+new+c[p+len(tag):]
-    return c
+    st=[];cut=[];pos=0
+    def text(t):
+        if html.unescape(re.sub(r'\s|&nbsp;|\u200b','',t)).strip('\u200b\xa0\ufeff'):
+            for e in st:
+                if e[1]: e[2]=True
+    for m in TAG.finditer(c):
+        text(c[pos:m.start()]);pos=m.end();n=(m.group(3) or '').lower()
+        if not n: continue
+        if m.group(2):
+            for j in range(len(st)-1,-1,-1):
+                if st[j][0]==n:
+                    for e in st[j:]:
+                        if e[1] and e[2]: cut.append(e[1])
+                    del st[j:];break
+        elif n not in VOID and not m.group(4).endswith('/'):
+            a=re.search(r'class="([^"]*)"',m.group(4)) if n=='div' else None
+            sp=(m.start(),m.end()) if a and 'separator' in a.group(1).split() else None
+            if n in('table','iframe','ul','ol','p','h2','h3') :
+                for e in st:
+                    if e[1] and n!='iframe': e[2]=True
+            st.append([n,sp,False])
+    for e in st:
+        if e[1] and e[2]: cut.append(e[1])
+    for a,b in sorted(cut,reverse=True):
+        t=c[a:b];t2=re.sub(r'class="([^"]*)"',lambda k:(lambda L:'class="'+' '.join(L)+'"' if L else '')([x for x in k.group(1).split() if x!='separator']),t,count=1)
+        c=c[:a]+re.sub(r'\s{2,}',' ',t2).replace(' >','>')+c[b:]
+    if cut: c=re.sub(r'<a\b[^>]*>',lambda m:re.sub(r'\sstyle="\s*"','',re.sub(r'margin-(?:left|right):\s*-?[\d.]+em;?\s*','',m.group(0))),c)
+    return c,len(cut)
+if __name__=='__main__':
+    A='/tmp/claude-0/s/436192197584/scratchpad/audit/';b=sys.argv[1]
+    ids=[p['id'] for p in json.load(open(A+'rev.json')) if 'separator' in p['content'] and fix(p['content'])[1] and 'Πνευματικοί Λόγοι' not in p.get('labels',[])]
+    print('candidates',len(ids))
+    def g(i):
+        try:p=bl.get(i)
+        except RuntimeError as e:
+            if str(e).startswith('404'): return i,None,None
+            raise
+        return i,p['content'],fix(p['content'])[0]
+    R=[r for r in T(12).map(g,ids) if r[1] and r[1]!=r[2]];strip=lambda s:re.sub(r'<[^>]+>','',s)
+    assert all(strip(o)==strip(n) for _,o,n in R)
+    os.makedirs(f'batches/{b}',exist_ok=True)
+    for f,k in(('new',2),('backup',1)): json.dump({r[0]:r[k] for r in R},gzip.open(f'batches/{b}/{f}.json.gz','wt'),ensure_ascii=False)
+    print('changed',len(R))
