@@ -10,4 +10,4 @@ for i in dr:
     if p['status']=='LIVE': json.dump(p,open(f'removed-posts/reverted-{i}.json','w'),ensure_ascii=False);print('DRAFT',i,p['title'][:70],bl.revert(i).get('status'))
 json.dump([U[i] for i in json.load(gzip.open(D+'new.json.gz')) if i not in dr],open(D+'urls.json','w'))
 P
-cp $A/geo/checked$K.txt batches/geo$K/; timeout 110 node session-tools/quick.js batches/geo$K/urls.json | cut -c1-250
+cp $A/geo/checked$K.txt batches/geo$K/; timeout 170 node session-tools/quick.js batches/geo$K/urls.json | cut -c1-250

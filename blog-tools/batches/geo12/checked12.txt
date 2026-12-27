@@ -1,0 +1,210 @@
+2744|note|calc|κανονικό δεκάγωνο (10 κορυφές, 35 διαγώνιοι)
+2745|ok|calc
+2746|note|calc|μήκος τόπου μόνο αριθμητικά, 21,54
+2747|ok|img
+2748|fix|calc
+2749|ok|calc
+2750|ok|calc
+2751|ok|read
+2752|ok|calc
+2753|ok|calc
+2754|ok|calc
+2755|ok|calc
+2756|ok|calc
+2757|ok|calc
+2758|ok|calc
+2759|ok|calc
+2760|fix|calc
+2761|ok|calc
+2762|fix|calc
+2763|fix|calc
+2764|fix|calc
+2765|fix|calc
+2766|fix|calc
+2767|ok|calc
+2768|draft|calc
+2769|fix|calc
+2770|fix|calc
+2771|fix|calc
+2772|ok|calc
+2773|fix|calc
+2774|fix|calc
+2775|fix|calc
+2776|ok|calc
+2777|fix|calc
+2778|ok|calc
+2779|fix|calc
+2780|fix|calc
+2781|ok|calc
+2782|fix|read|οι δραστηριότητες αθροίζουν 135 λεπτά
+2783|fix|read
+2784|fix|calc
+2785|ok|calc
+2786|fix|calc
+2787|fix|calc
+2788|fix|calc
+2789|ok|calc
+2790|ok|calc
+2791|fix|calc
+2792|fix|calc
+2793|ok|calc
+2794|ok|calc
+2795|ok|calc
+2796|ok|calc
+2797|fix|calc
+2798|fix|calc
+2799|ok|calc
+2800|ok|calc
+2801|fix|img|υπολογισμός από την εικόνα, περίπου 53%
+2802|fix|calc|ένδειξη ύψους 9 cm
+2803|fix|calc
+2804|fix|read|πρόσωπο φτιαγμένο με AI, όχι φωτογραφία του Garfield
+2805|fix|calc
+2806|note|calc|διπλή με 2892
+2807|fix|calc
+2808|fix|calc|ισοσκελές, όχι ισόπλευρο τρίγωνο με βάση την πλευρά
+2809|ok|read
+2810|note|calc|ίδιο θεώρημα με 2945
+2811|fix|calc
+2812|fix|calc
+2813|fix|read
+2814|fix|calc
+2815|fix|read
+2816|fix|calc|διακοσμητική Geometry
+2817|ok|calc
+2818|ok|calc
+2819|ok|calc
+2820|fix|calc
+2821|ok|calc
+2822|fix|calc
+2823|fix|calc
+2824|fix|calc
+2825|ok|calc
+2826|fix|read
+2827|ok|calc
+2828|fix|calc
+2829|ok|calc
+2830|ok|read
+2831|fix|calc
+2832|ok|read
+2833|draft|calc|ξύλινο τρίγωνο με δίσκους, άσχετο
+2834|fix|calc
+2835|ok|calc
+2836|note|calc|διακοσμητική, διαβήτης και χάρακας
+2837|fix|calc|το πρόβλημα 3 δίνει r μέσω κυβικής, r≈0,202a
+2838|ok|calc
+2839|fix|calc
+2840|fix|calc|η απάντηση δεν είναι απλή, θέλει τόξα συνημιτόνου
+2841|ok|read
+2842|note|calc|διακοσμητική
+2843|fix|calc
+2844|fix|calc
+2845|fix|calc
+2846|fix|calc|διακοσμητική, γράφει λανθασμένα Géometrie
+2847|ok|calc
+2848|ok|calc
+2849|ok|calc
+2850|fix|calc
+2851|note|calc|διακοσμητική
+2852|ok|calc
+2853|ok|calc
+2854|ok|calc
+2855|fix|calc
+2856|ok|calc
+2857|ok|calc
+2858|ok|calc
+2859|fix|calc
+2860|ok|calc
+2861|fix|calc
+2862|fix|calc
+2863|ok|calc
+2864|ok|calc
+2865|ok|calc
+2866|fix|calc
+2867|fix|calc
+2868|ok|calc
+2869|ok|calc
+2870|note|calc|σταυρός πλάτους περίπου 0,67 στο 4×3, άρα άνισα εμβαδά
+2871|fix|calc
+2872|ok|calc
+2873|ok|calc
+2874|fix|calc
+2875|fix|calc
+2876|ok|read
+2877|fix|calc
+2878|ok|calc
+2879|ok|calc
+2880|fix|read
+2881|fix|calc
+2882|ok|calc
+2883|fix|calc
+2884|ok|calc
+2885|fix|calc
+2886|fix|calc
+2887|ok|calc
+2888|fix|read
+2889|fix|calc
+2890|fix|calc
+2891|fix|calc
+2892|note|calc|διπλή με 2806
+2893|note|calc|διακοσμητική
+2894|ok|read
+2895|ok|calc
+2896|fix|calc
+2897|fix|read
+2898|fix|calc
+2899|fix|calc
+2900|fix|calc
+2901|fix|calc|διακοσμητική Geometry
+2902|fix|calc
+2903|ok|calc
+2904|ok|calc
+2905|ok|calc
+2906|ok|calc
+2907|fix|calc|διακοσμητική, μη ομόκεντροι κύκλοι
+2908|note|read|η ταυτότητα του εικονιζομένου δεν επαληθεύτηκε
+2909|fix|calc
+2910|fix|read
+2911|fix|calc
+2912|note|read|χαλαρή διατύπωση των θεωρημάτων
+2913|ok|calc
+2914|fix|read|η ταυτότητα του πορτρέτου δεν επαληθεύτηκε
+2915|ok|calc
+2916|fix|calc
+2917|fix|calc
+2918|fix|calc
+2919|fix|calc
+2920|fix|calc
+2921|fix|calc
+2922|fix|calc
+2923|fix|calc
+2924|fix|calc
+2925|note|calc|βάζο με ηλιοτρόπια
+2926|ok|calc
+2927|fix|read|τέταρτη εικόνα: προτομή με επιγραφή ANTISTHENES (Αντισθένης, όχι Αντιφών)· τρίτη: HIPPOCRATES, πιθανόν ο γιατρός
+2928|fix|calc|γυναίκα με πίνακα Think
+2929|fix|calc
+2930|fix|calc
+2931|ok|calc
+2932|fix|calc|αφηρημένη ζωγραφική
+2933|ok|calc
+2934|ok|calc
+2935|ok|read
+2936|fix|calc
+2937|note|calc|διακοσμητική
+2938|fix|calc
+2939|fix|calc
+2940|draft|calc
+2941|ok|read
+2942|fix|calc
+2943|fix|read
+2944|fix|calc
+2945|fix|calc|ίδιο θεώρημα με 2810
+2946|fix|calc
+2947|ok|read
+2948|fix|calc
+2949|fix|read
+2950|fix|calc
+2951|fix|calc
+2952|fix|read
+2953|fix|calc
