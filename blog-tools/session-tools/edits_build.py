@@ -20,10 +20,13 @@ def one(x):
     ds=re.findall(r'data-desc="([^"]*)"',c)
     if len(ds)!=1 or not 55<=len(ds[0])<215: w.append(f'meta {len(ds)}')
     return i,p,c,w
-R=list(T(10).map(one,F.items()));N={};O={};NT={};OT={};DR=[]
+def one_(x):
+    try: return one(x)
+    except Exception as e: print(x[0],'ΛΕΙΠΕΙ',str(e)[:40])
+R=[r for r in T(10).map(one_,F.items()) if r];N={};O={};NT={};OT={};DR=[]
 for i,p,c,w in R:
     if w: print(i,F[i]['title'][:50],w[:3])
-    if p['status']!='LIVE': print(i,'status',p['status'])
+    if p['status']!='LIVE': print(i,'ΠΑΡΑΛΕΙΠΕΤΑΙ, status',p['status']);continue
     if c!=p['content']: N[i]=c;O[i]=p['content']
     t=F[i].get('title','').strip()
     if t and t!=p['title'].strip():
