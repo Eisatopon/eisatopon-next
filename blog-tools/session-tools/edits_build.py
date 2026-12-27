@@ -4,9 +4,17 @@ sys.path.insert(0,'.')
 import bl
 from concurrent.futures import ThreadPoolExecutor as T
 b,d=sys.argv[1:3];F={os.path.basename(f)[:-5]:json.load(open(f)) for f in glob.glob(d+'/[0-9]*.json') if re.match(r'^\d{12,}$',os.path.basename(f)[:-5])}
+# AITO: η μαζική διόρθωση «αυτόν τον πρόβλημα» → «αυτό το πρόβλημα» έγινε στα ζωντανά, άρα και στα αποσπάσματα
+from urllib.parse import quote
+AITO=[(quote('αυτόν τον πρόβλημα'),quote('αυτό το πρόβλημα'))]
+def norm(t,c):
+    for a,b in AITO:
+        if t and a in t and a not in c: t=t.replace(a,b)
+    return t
 def one(x):
     i,r=x;p=bl.get(i);c=p['content'];w=[]
     for a,n in r.get('edits') or []:
+        a=norm(a,c);n=norm(n,c)
         k=c.count(a)
         if k==0 and n and n in c: continue
         if k!=1:
