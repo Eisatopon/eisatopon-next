@@ -1,0 +1,104 @@
+3576|ok|read,img
+3577|ok|calc,img
+3578|ok|calc,img
+3579|ok|calc,img
+3580|fix|calc (5 τρίγωνα)· ιστορία Markowitz ανεπιβεβαίωτη
+3581|note|calc,img
+3582|ok|calc,img
+3583|ok|calc,img
+3584|fix|read, mathworld (Erchinger περ. 1800)
+3585|ok|calc,img
+3586|ok|απόδειξη/πράξεις στο χέρι,img
+3587|ok|calc,img
+3588|fix|calc,img
+3589|fix|calc,img
+3590|fix|calc,img
+3591|ok|απόδειξη/πράξεις στο χέρι,img
+3592|fix|calc,img
+3593|ok|calc,img
+3594|ok|απόδειξη/πράξεις στο χέρι,img
+3595|ok|απόδειξη/πράξεις στο χέρι,img
+3596|fix|calc,img
+3597|ok|απόδειξη/πράξεις στο χέρι,img
+3598|ok|read,img
+3599|ok|calc,img
+3600|ok|calc,img
+3601|ok|calc,img
+3602|fix|calc,img
+3603|ok|calc,img
+3604|fix|read,img
+3605|ok|απόδειξη/πράξεις στο χέρι,img
+3606|ok|απόδειξη/πράξεις στο χέρι,img
+3607|ok|απόδειξη/πράξεις στο χέρι,img
+3608|ok|απόδειξη/πράξεις στο χέρι,img
+3609|ok|calc,img
+3610|ok|calc,img
+3611|fix|calc,img
+3612|fix|calc,img
+3613|ok|read,img
+3614|fix|calc,img
+3615|ok|calc,img
+3616|ok|calc,img
+3617|ok|απόδειξη/πράξεις στο χέρι,img
+3618|ok|calc,img
+3619|fix|calc,img
+3620|ok|calc,img
+3621|fix|calc,img
+3622|ok|calc,img
+3623|ok|calc,img
+3624|fix|read, αναζήτηση MAA (1615)
+3625|ok|απόδειξη/πράξεις στο χέρι,img
+3626|ok|read,img
+3627|ok|απόδειξη/πράξεις στο χέρι,img
+3628|fix|calc,img
+3629|ok|απόδειξη/πράξεις στο χέρι,img
+3630|ok|απόδειξη/πράξεις στο χέρι,img
+3631|ok|calc,img
+3632|fix|calc,img
+3633|ok|calc,img
+3634|ok|calc,img
+3635|ok|calc,img
+3636|fix|calc,img
+3637|ok|calc,img
+3638|ok|calc,img
+3639|ok|calc,img
+3640|ok|calc,img
+3641|fix|calc,img
+3642|fix|calc,img
+3643|fix|calc,img
+3644|ok|calc,img
+3645|fix|calc,img
+3646|fix|calc,img
+3647|ok|calc,img
+3648|fix|calc,img
+3649|ok|calc,img
+3650|ok|calc,img
+3651|ok|calc,img
+3652|ok|calc,img
+3653|fix|calc,img
+3654|ok|calc, en.wikipedia (Whitworth 1878)
+3655|fix|calc,img
+3656|fix|calc,img
+3657|fix|calc,img
+3658|ok|read, αναζήτηση Quanta 26.9.2025
+3659|ok|calc,img
+3660|ok|calc,img
+3661|ok|calc,img
+3662|note|calc,img
+3663|ok|calc,img
+3664|ok|calc,img
+3665|fix|calc,img
+3666|fix|read, ucdavis (0,35%, 1964)
+3667|ok|calc,img
+3668|fix|calc,img
+3669|ok|calc,img
+3670|ok|calc,img
+3671|ok|read,img
+3672|ok|calc,img
+3673|ok|calc,img
+3674|ok|read, el.wikipedia (όλα τα μεγέθη), JPL SBDB
+3675|ok|calc (1 ανά γωνία, άρα 4)
+3676|fix|calc,img
+3677|ok|calc,img
+3678|fix|calc,img
+3679|fix|calc,img
