@@ -1,0 +1,232 @@
+3447|ok|calc με το χέρι
+3448|ok|calc με το χέρι
+3449|fix|calc με το χέρι
+3450|ok|calc με το χέρι
+3451|ok|calc με το χέρι
+3452|ok|calc με το χέρι
+3453|ok|calc με το χέρι
+3454|fix|calc με το χέρι
+3455|ok|calc με το χέρι
+3456|ok|read
+3457|ok|calc με το χέρι
+3458|fix|calc
+3459|ok|calc με το χέρι
+3460|ok|img+calc με το χέρι
+3461|ok|calc με το χέρι
+3462|fix|calc
+3463|ok|img+calc με το χέρι
+3464|ok|calc με το χέρι
+3465|ok|img+calc με το χέρι
+3466|fix|calc με το χέρι
+3467|ok|read
+3468|ok|calc με το χέρι
+3469|ok|calc
+3470|ok|calc με το χέρι
+3471|ok|calc με το χέρι
+3472|fix|read
+3473|fix|calc με το χέρι
+3474|ok|calc με το χέρι
+3475|ok|read
+3476|fix|calc με το χέρι
+3477|ok|calc με το χέρι
+3478|fix|calc με το χέρι
+3479|ok|calc με το χέρι
+3480|fix|calc
+3481|ok|calc με το χέρι
+3482|ok|calc με το χέρι
+3483|fix|calc
+3484|fix|calc με το χέρι
+3485|ok|calc με το χέρι
+3486|ok|img+calc με το χέρι
+3487|ok|calc με το χέρι
+3488|ok|read
+3489|ok|img+calc με το χέρι
+3490|ok|calc με το χέρι
+3491|fix|calc
+3492|ok|read
+3493|ok|calc με το χέρι
+3494|ok|calc με το χέρι
+3495|ok|read
+3496|ok|calc με το χέρι
+3497|ok|calc με το χέρι
+3498|ok|read
+3499|ok|calc με το χέρι
+3500|draft|img+calc με το χέρι
+3501|note|calc με το χέρι · απάντηση Γ σωστή· οι επιλογές Δ, Ε είναι άσχετες με το ερώτημα, (3,1) άκυρο διάστημα
+3502|ok|calc με το χέρι
+3503|ok|calc με το χέρι
+3504|ok|read
+3505|ok|img+calc με το χέρι
+3506|fix|read
+3507|fix|calc με το χέρι
+3508|fix|img+calc με το χέρι
+3509|ok|calc με το χέρι
+3510|ok|calc με το χέρι
+3511|ok|read
+3512|ok|img+calc με το χέρι
+3513|ok|img+calc με το χέρι
+3514|fix|read
+3515|draft|img+calc με το χέρι
+3516|ok|calc με το χέρι
+3517|ok|calc με το χέρι
+3518|ok|calc με το χέρι
+3519|ok|calc με το χέρι
+3520|ok|calc με το χέρι
+3521|ok|calc με το χέρι
+3522|ok|img+calc με το χέρι
+3523|fix|calc με το χέρι
+3524|ok|calc με το χέρι
+3525|ok|calc με το χέρι
+3526|ok|read
+3527|ok|read
+3528|ok|img+calc με το χέρι
+3529|ok|img+calc με το χέρι
+3530|ok|img+calc με το χέρι
+3531|ok|calc με το χέρι
+3532|fix|read
+3533|ok|calc με το χέρι
+3534|ok|read
+3535|ok|read
+3536|ok|calc με το χέρι
+3537|ok|read
+3538|ok|read
+3539|ok|read
+3540|ok|img
+3541|fix|calc με το χέρι
+3542|ok|calc με το χέρι
+3543|ok|read
+3544|ok|read
+3545|ok|img
+3546|draft|calc
+3547|ok|calc με το χέρι
+3548|ok|calc με το χέρι
+3549|ok|calc με το χέρι
+3550|ok|calc με το χέρι
+3551|ok|calc με το χέρι
+3552|ok|calc με το χέρι
+3553|ok|calc με το χέρι
+3554|ok|calc με το χέρι
+3555|ok|calc με το χέρι
+3556|ok|calc με το χέρι
+3557|fix|calc με το χέρι
+3558|fix|calc με το χέρι
+3559|ok|img+calc με το χέρι
+3560|ok|img+calc με το χέρι
+3561|ok|img+calc με το χέρι
+3562|ok|calc με το χέρι
+3563|ok|img+calc με το χέρι
+3564|ok|img+calc με το χέρι
+3565|ok|img+calc με το χέρι
+3566|ok|img+calc με το χέρι
+3567|ok|calc με το χέρι
+3568|ok|calc με το χέρι
+3569|ok|calc με το χέρι
+3570|ok|img+calc με το χέρι
+3571|draft|img+calc με το χέρι
+3572|ok|calc με το χέρι
+3573|ok|calc με το χέρι
+3574|ok|img+calc με το χέρι
+3575|note|img+calc με το χέρι · δημιουργός «Νίκος Σούρουπης»: μάλλον Σούρμπης (14 άλλες αναρτήσεις), θέλει επιβεβαίωση
+3576|ok|read
+3577|ok|read
+3578|ok|read
+3579|ok|calc με το χέρι
+3580|ok|calc με το χέρι
+3581|ok|read
+3582|ok|calc με το χέρι
+3583|ok|calc με το χέρι
+3584|ok|calc με το χέρι
+3585|ok|calc
+3586|ok|calc με το χέρι
+3587|fix|read
+3588|ok|read
+3589|ok|calc με το χέρι
+3590|ok|calc με το χέρι
+3591|ok|calc με το χέρι
+3592|ok|calc με το χέρι
+3593|ok|calc με το χέρι
+3594|ok|calc με το χέρι
+3595|fix|calc με το χέρι
+3596|ok|calc με το χέρι
+3597|note|calc με το χέρι · διπλή με 3603
+3598|ok|calc με το χέρι
+3599|ok|calc με το χέρι
+3600|ok|img+calc με το χέρι
+3601|ok|calc με το χέρι
+3602|ok|calc με το χέρι
+3603|note|calc με το χέρι · διπλή με 3597
+3604|ok|read
+3605|ok|calc με το χέρι
+3606|ok|read
+3607|ok|calc με το χέρι
+3608|ok|calc
+3609|ok|calc με το χέρι
+3610|ok|calc με το χέρι
+3611|ok|calc
+3612|ok|read
+3613|ok|calc με το χέρι
+3614|ok|calc με το χέρι
+3615|ok|calc με το χέρι
+3616|ok|calc με το χέρι
+3617|ok|calc με το χέρι
+3618|ok|calc με το χέρι
+3619|ok|read
+3620|ok|calc με το χέρι
+3621|ok|calc με το χέρι
+3622|ok|read
+3623|ok|read
+3624|fix|calc με το χέρι
+3625|ok|calc με το χέρι
+3626|ok|read
+3627|fix|read
+3628|fix|img+calc με το χέρι
+3629|ok|calc με το χέρι
+3630|ok|calc με το χέρι
+3631|ok|calc με το χέρι
+3632|fix|calc · ίδιο θέμα με 3640
+3633|fix|calc με το χέρι
+3634|fix|calc με το χέρι
+3635|fix|calc με το χέρι
+3636|ok|read
+3637|ok|calc
+3638|ok|calc με το χέρι
+3639|ok|calc με το χέρι
+3640|note|calc με το χέρι · ίδιο θέμα με 3632
+3641|ok|read
+3642|fix|calc με το χέρι
+3643|note|calc με το χέρι · ίδιο θέμα με 3656
+3644|ok|calc με το χέρι
+3645|ok|read
+3646|ok|calc με το χέρι
+3647|ok|calc
+3648|ok|read
+3649|ok|read
+3650|ok|read
+3651|ok|calc με το χέρι
+3652|ok|read
+3653|ok|calc με το χέρι
+3654|ok|calc με το χέρι
+3655|ok|calc με το χέρι
+3656|note|calc με το χέρι · ίδιο θέμα με 3643
+3657|fix|calc με το χέρι
+3658|ok|calc με το χέρι
+3659|ok|calc με το χέρι
+3660|ok|calc με το χέρι
+3661|ok|calc με το χέρι
+3662|ok|calc με το χέρι
+3663|ok|calc με το χέρι
+3664|ok|calc με το χέρι
+3665|ok|calc με το χέρι
+3666|ok|calc με το χέρι
+3667|ok|calc με το χέρι
+3668|ok|calc με το χέρι
+3669|ok|calc με το χέρι
+3670|ok|calc με το χέρι
+3671|fix|calc με το χέρι
+3672|ok|calc με το χέρι
+3673|ok|calc με το χέρι
+3674|ok|calc με το χέρι
+3675|ok|read
+3676|ok|calc με το χέρι
+3677|ok|calc με το χέρι
+3678|ok|calc με το χέρι
