@@ -1,0 +1,187 @@
+4332|ok||read
+4333|ok|εικόνα στο images_todo26|img+calc
+4334|ok||calc
+4335|ok||calc
+4336|ok||calc
+4337|ok|εικόνα στο images_todo26|img+calc
+4338|ok|εικόνα στο images_todo26|img+calc
+4339|fix|Έλειπε ότι οι βάσεις είναι ακριβώς δύο· με τρίτη βάση υπάρχουν πολλές λύσεις. Πηγή (Rabinowitz, Pi Mu Epsilon Journal): https://www.futilitycloset.com/2026/05/05/census-trouble/ . Με δύο βάσεις: 4b+6-c=2c+5, c=b+4, b=11, πλήθος 35, μοναδικό.|calc
+4340|ok||calc
+4341|ok||calc
+4342|ok||calc
+4343|ok||img+calc
+4344|ok||img+calc
+4345|fix|Σε 24 ώρες με δηλητήριο 6 ωρών χωρούν περισσότεροι από ένας γύροι και αρκούν λιγότεροι δοκιμαστές, άρα το «οπότε» ήταν λάθος. Ο ένας γύρος έμεινε ως κανόνας· τότε το 10 είναι σωστό (2^9<1000<=2^10).|calc
+4346|ok||img+calc
+4347|ok||calc
+4348|fix|Το σύμβολο < μέσα σε τύπο έγινε \lt. Η απάντηση 1996 ελέγχθηκε.|calc
+4349|ok||calc
+4350|ok||read
+4351|ok|εικόνα στο images_todo26|img
+4352|ok|εικόνα στο images_todo26|img+calc
+4353|ok||img+calc
+4354|ok||calc
+4355|fix|Η πρώτη εικόνα δεν δείχνει τις θέσεις των έντεκα δέντρων· τις δείχνει μόνο η δεύτερη (σελίδα 42 του βιβλίου). Το κείμενο και το alt δείχνουν πια στη σωστή εικόνα.|img+calc
+4356|ok|εικόνα στο images_todo26|img+calc
+4357|ok|εικόνα στο images_todo26|img+calc
+4358|ok||img+calc
+4359|ok||calc
+4360|ok||img+calc
+4361|ok||img+calc
+4362|ok||calc
+4363|ok||calc
+4364|ok||calc
+4365|ok||calc
+4366|ok||calc
+4367|ok||img+calc
+4368|ok||calc
+4369|ok|παραλείφθηκε: έχει ήδη διαγραφεί ως διπλή|read
+4370|ok|εικόνα στο images_todo26|img+calc
+4371|ok||calc
+4372|ok||calc
+4373|ok|εικόνα στο images_todo26|img+calc
+4374|ok||read
+4375|ok||read
+4376|ok||read
+4377|ok||calc
+4378|ok||calc
+4379|ok||calc
+4380|ok||calc
+4381|ok||img+calc
+4382|ok||calc
+4383|fix|Οι διαστάσεις και οι θέσεις υπήρχαν μόνο στην εικόνα, και το μυρμήγκι δεν είναι σε γωνία (2 και 6 εκ. από τα άκρα της ακμής). Γράφτηκαν από την εικόνα. Έλεγχος με τα ξεδιπλώματα: ελάχιστο √(20²+4²)=4√26≈20,4.|img+calc
+4384|ok||calc
+4385|ok||calc
+4386|ok||calc
+4387|ok||calc
+4388|fix|Έλειπε ότι επιτρέπεται η ένωση γειτονικών ψηφίων: χωρίς αυτήν η αναζήτηση (με έως δύο διαδοχικές ρίζες) δεν βρίσκει τα 38, 77 και 100. Η πηγή ενώνει ψηφία (-19+96=77, 1+√9+96=100, 19/(√9/6)=38): https://www.mathsisfun.com/puzzles/1996-solution.html|calc
+4389|ok||calc
+4390|ok|εικόνα στο images_todo26|img+calc
+4391|ok||calc
+4392|ok|εικόνα στο images_todo26|img+calc
+4393|ok|εικόνα στο images_todo26|img+calc
+4394|ok||calc
+4395|ok|εικόνα στο images_todo26|img+calc
+4396|ok|εικόνα στο images_todo26|img
+4397|ok|εικόνα στο images_todo26|img+calc
+4398|ok||read
+4399|ok||calc
+4400|ok||read
+4401|ok||calc
+4402|ok||calc
+4403|ok|εικόνα στο images_todo26|img+calc
+4404|ok||calc
+4405|ok||calc
+4406|ok||calc
+4407|ok||calc
+4408|ok||calc
+4409|fix|Η εκφώνηση ζητούσε «τη» λύση, αλλά εξαντλητική αναζήτηση δίνει 22 (13 με τετραψήφιο επί μονοψήφιο, 9 με τριψήφιο επί διψήφιο), χωρίς αρχικό μηδέν και χωρίς να μετρά η σειρά των παραγόντων.|img+calc
+4410|ok||read
+4411|ok||calc
+4412|ok||calc
+4413|ok||calc
+4414|ok||read
+4415|ok||calc
+4416|ok|εικόνα στο images_todo26|img+calc
+4417|fix|Στους φυσικούς ανήκει και το 0, που ικανοποιεί κι αυτό τη συνθήκη (0=5·0), ενώ η απάντηση είναι μόνο 25. Με θετικούς ακέραιους η λύση είναι μοναδική (έλεγχος d=1..9).|calc
+4418|ok||calc
+4419|ok|εικόνα στο images_todo26|img+calc
+4420|ok||calc
+4421|ok|εικόνα στο images_todo26|img+calc
+4422|ok||calc
+4423|ok|εικόνα στο images_todo26|img+calc
+4424|ok||calc
+4425|ok||calc
+4426|fix|Η υπόδειξη έδινε λάθος διάστημα που απέκλειε τις λύσεις 5823 και 5832. Ο παρονομαστής είναι τουλάχιστον 12345, άρα ο αριθμητής τουλάχιστον 4115· το πολύ 9876. Εξαντλητικά: ακριβώς δύο λύσεις.|calc
+4427|ok||calc
+4428|ok||calc
+4429|ok||calc
+4430|fix|Ζητούσε το μέγιστο, που δεν είναι τεκμηριωμένο. Ο Loyd έδωσε 41, αλλά υπάρχει διάταξη με 44: https://www.mathsisfun.com/puzzles/marther-s-vineyard-solution.html . Έλεγχος: 8 σειρές ανά 7,45 (6,5,6,5,…), οριζόντια 10,433, ελάχιστη απόσταση 9,09.|calc
+4431|ok||calc
+4432|ok||calc
+4433|ok||calc
+4434|ok||calc
+4435|ok||calc
+4436|ok||calc
+4437|ok||calc
+4438|ok||calc
+4439|ok||calc
+4440|ok|παραλείφθηκε: έχει ήδη διαγραφεί ως διπλή|read
+4441|ok||calc
+4442|ok||calc
+4443|ok||calc
+4444|ok||calc
+4445|ok||calc
+4446|ok||calc
+4447|ok||calc
+4448|ok||calc
+4449|ok||calc
+4450|ok||calc
+4451|ok||calc
+4452|ok||calc
+4453|ok||calc
+4454|ok||calc
+4455|ok||calc
+4456|ok||calc
+4457|ok||calc
+4458|ok||read
+4459|ok||calc
+4460|ok||calc
+4461|ok|παραλείφθηκε: έχει ήδη διαγραφεί ως διπλή|read
+4462|ok||calc
+4463|ok||calc
+4464|ok||calc
+4465|ok|εικόνα στο images_todo26|img+calc
+4466|ok|εικόνα στο images_todo26|img+calc
+4467|ok||calc
+4468|fix|Το βιβλίο εκδόθηκε το 1885 (Macmillan)· το 1880 άρχισε η δημοσίευση σε συνέχειες στο The Monthly Packet. Πηγή: https://en.wikipedia.org/wiki/A_Tangled_Tale|read
+4469|fix|Το σύμβολο > μέσα σε τύπο έγινε \gt. Οι τιμές ελέγχθηκαν (1/(1-√π/2)=8,789).|calc
+4470|ok||calc
+4471|ok|εικόνα στο images_todo26|img+calc
+4472|ok||calc
+4473|ok||calc
+4474|ok||calc
+4475|ok||calc
+4476|ok||calc
+4477|ok||calc
+4478|ok||calc
+4479|ok||calc
+4480|ok||calc
+4481|ok||calc
+4482|ok||calc
+4483|ok||calc
+4484|ok||calc
+4485|ok||read
+4486|ok|εικόνα στο images_todo26|img+calc
+4487|fix|Το μοτίβο υπήρχε μόνο στην εικόνα. Γράφτηκε από αυτή: πλευρά 2n-1, γκρι 2n(n-1)=0,4,12,… και 2n(n-1)=2112 δίνει μοναδικά n=33.|img+calc
+4488|ok|εικόνα στο images_todo26|img+calc
+4489|fix|Η υπόδειξη έλεγε ότι υπάρχουν αναπόφευκτα διπλά βήματα, που δεν ισχύει: π.χ. 4,3,2,1,5,6,7,8,12,11,10,9. Και η λύση του Loyd (10,11,12,8,4,3,7,6,2,1,5,9) περνά μία φορά από κάθε παράθυρο: https://www.mathsisfun.com/puzzles/sam-loyds-monkeys-puzzle-solution.html|img+calc
+4490|ok||calc
+4491|ok||img+calc
+4492|ok||read
+4493|ok||calc
+4494|ok||calc
+4495|ok|παραλείφθηκε: έχει ήδη διαγραφεί ως διπλή|read
+4496|ok||img+calc
+4497|ok||calc
+4498|ok||calc
+4499|ok||calc
+4500|ok|εικόνα στο images_todo26|img+calc
+4501|ok||img+calc
+4502|fix|Οι αποστάσεις υπήρχαν μόνο στην εικόνα και μετρήθηκαν σε pixel (80 ανά υποδιαίρεση). Εξαντλητικά: ακριβώς δύο λύσεις, η 4,-1,5 | 3 | 1,-5 | -3,-2,2,-4 και η αντίθετή της με όλα τα πρόσημα αλλαγμένα.|img+calc
+4503|ok||img+calc
+4504|ok||calc
+4505|ok||calc
+4506|ok||img+calc
+4507|fix|Η εικόνα δεν έχει καν μαύρο βασιλιά, άρα το πρόβλημα δεν λυνόταν. Η θέση γράφτηκε από το διάγραμμα του https://www.puzzleprime.com/puzzles/brain-teasers/chess/half-move-mate . Έλεγχος με python-chess: μετά τη μετακίνηση του πύργου h1 στο f1 (το υπόλοιπο του ροκέ) είναι ματ.|img
+4508|ok||calc
+4509|ok||read
+4510|fix|Λάθος απαντήσεις στα 1 και 3. Το 1900 η Ελλάδα είχε Ιουλιανό ημερολόγιο, όπου το 1900 είναι δίσεκτο (https://www.timeanddate.com/calendar/julian-gregorian-switch.html): 29 μέρες. Το 1923 μετά τις 15 Φεβ. ήρθε η 1η Μαρτίου (https://en.wikipedia.org/wiki/List_of_adoption_dates_of_the_Gregorian_calendar_by_country), άρα με την αρχή μέσα και το τέλος έξω περνά 1 μέρα. Τα 4, 5, 6 ελέγχθηκαν.|calc
+4511|ok|εικόνα στο images_todo26|img+calc
+4512|ok||img
+4513|ok||calc
+4514|ok||read
+4515|ok||read
+4516|ok||calc
+4517|ok||read
+4518|ok||calc
