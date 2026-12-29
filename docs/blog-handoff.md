@@ -929,3 +929,4 @@ Blog: eisatopon.gr, Blogger blog id 7136655045781905113. ΜΗΝ αγγίζεις
 - Δικαιώματα: σημειώσεις «NOTES – rights» στα batches/bi*/build/*_rep_*.md (εμπορικά βιβλία σε ξένους διακομιστές), απόφαση του χρήστη.
 - **ΤΕΛΟΣ ετικέτας «Βιβλία»** (29/12): 250 ενημερώθηκαν, 48+63+3+20+54 διαγραφές, 2 πρόχειρα.
 - **related2 νέο, έτοιμο τοπικά** (scratchpad rel3/new, 31.967 αναρτήσεις, 0 κάρτες σε διαγραμμένες, 0 παλιοί τίτλοι, 28/28 δοκιμές εντάξει). Χτίσιμο: feed → `relbuild.py all.json παλιό new dims.json` → `REL=rel3 reldims.py` → `relbuild.py` ξανά. Περιμένει ΟΚ χρήστη για push στο eisatopon-data. Προσοχή: 90 αναρτήσεις του removed-posts είναι ζωντανές (επαναφέρθηκαν), μην τις εξαιρείς.
+- related2 ανέβηκε (eisatopon-data main ff5cdba, ΟΚ χρήστη 29/12), ζωντανό και ελεγμένο (session-tools/rellive.js).

@@ -1,0 +1,8 @@
+// έλεγχος ζωντανών σχετικών άρθρων (χωρίς τοπικά json): rellive.js <φάκελος related2 για επιλογή σελίδων> [N]
+const {chromium}=require('playwright');const fs=require('fs');const D=process.argv[2];const N=+process.argv[3]||24;
+let P=[];for(let i=0;i<N;i++){const k=String((i*167+5)%4096).padStart(4,'0');const d=JSON.parse(fs.readFileSync(`${D}/${k}.json`));const q=Object.keys(d);if(q.length)P.push(q[i%q.length])}
+P=['/2025/10/01-fx-2x.html','/2015/11/blog-post_67.html','/2021/12/1-2021.html','/2020/06/1-1.html',...P];
+(async()=>{const b=await chromium.launch();let n=0;const w=async()=>{while(n<P.length){const p=P[n++];const g=await b.newPage({viewport:{width:1100,height:900}});try{await g.route(/googlesyndication|doubleclick|fundingchoices|google-analytics/,r=>r.abort());
+await g.goto('https://www.eisatopon.gr'+p,{waitUntil:'domcontentloaded',timeout:30000});await g.waitForSelector('.eis-rel-card',{timeout:9000}).catch(()=>{});await g.evaluate(()=>document.querySelectorAll('.eis-rel-img').forEach(i=>i.loading='eager'));await g.waitForTimeout(3500);
+const r=await g.evaluate(()=>{const v=[...document.querySelectorAll('.eis-rel-card')];return{all:v.length,vis:v.filter(e=>e.offsetHeight).length,noimg:v.filter(e=>e.querySelector('.eis-rel-noimg')).length,t:v.slice(0,3).map(e=>e.innerText.trim().slice(0,45))}});console.log(p,JSON.stringify(r));
+if(p.includes('fx-2x')){await g.addStyleTag({content:'[class*=cookie],#cookieChoiceInfo{display:none!important}'});await(await g.$('.eis-related')).screenshot({path:'/tmp/claude-0/s/436192197584/scratchpad/rel2/shot.png'})}}catch(e){console.log(p,'ERR',e.message.slice(0,80))}await g.close()}};await Promise.all([...Array(5)].map(w));await b.close()})()
