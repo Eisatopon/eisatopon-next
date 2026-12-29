@@ -931,3 +931,4 @@ Blog: eisatopon.gr, Blogger blog id 7136655045781905113. ΜΗΝ αγγίζεις
 - **related2 νέο, έτοιμο τοπικά** (scratchpad rel3/new, 31.967 αναρτήσεις, 0 κάρτες σε διαγραμμένες, 0 παλιοί τίτλοι, 28/28 δοκιμές εντάξει). Χτίσιμο: feed → `relbuild.py all.json παλιό new dims.json` → `REL=rel3 reldims.py` → `relbuild.py` ξανά. Περιμένει ΟΚ χρήστη για push στο eisatopon-data. Προσοχή: 90 αναρτήσεις του removed-posts είναι ζωντανές (επαναφέρθηκαν), μην τις εξαιρείς.
 - related2 ανέβηκε (eisatopon-data main ff5cdba, ΟΚ χρήστη 29/12), ζωντανό και ελεγμένο (session-tools/rellive.js).
 - Πορτρέτα μαθηματικών χωρίς όνομα (te2 #63 #65 #66 #67 #72, te1 #47): διαγράφηκαν από το πρόχειρο με εντολή χρήστη 29/12.
+- **«Άρθρα Eisatopon»** (775 χωρίς αναθεώρηση, batches ar1–ar8, ταξινομημένα κατά θέμα, scratchpad ar_index.txt, arN_brief.md): ar1, ar2 σε έλεγχο (4 ελεγκτές ανά παρτίδα, A–D).
