@@ -1,5 +1,5 @@
 """post2.py <batch>: μετά το χτίσιμο: αφαιρεί το παλιό banner blogspot, κείμενο μέσα σε separator, γραμμή clarku, https στις εικόνες· δείχνει τίτλους με emoji/μακρείς."""
-import json,sys,re;sys.path[:0]=['session-tools','.'];from sepfix import bad,fix
+import json,sys,re;sys.path[:0]=['session-tools','.'];from sepfix0 import bad,fix
 b=sys.argv[1];f=f'batches/{b}/new-content.json';N=json.load(open(f));o=open(f'batches/{b}/ids.txt').read().split()
 def endspan(c,i):
     d=0
