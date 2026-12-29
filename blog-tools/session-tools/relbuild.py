@@ -1,4 +1,4 @@
-# relbuild.py <all.json> <related2 παλιό> <έξοδος>: ξαναφτιάχνει τα «Σχετικά άρθρα». Μόνο ζωντανές αναρτήσεις ΜΕ μικρογραφία, σημερινοί τίτλοι, 8 ανά ανάρτηση.
+# relbuild.py <all.json> <related2 παλιό> <έξοδος> [dims.json]: ξαναφτιάχνει τα «Σχετικά άρθρα». Μόνο ζωντανές αναρτήσεις ΜΕ μικρογραφία, σημερινοί τίτλοι, 8 ανά ανάρτηση.
 import json,re,sys,os,glob,html,unicodedata,datetime
 from urllib.parse import urlparse
 import numpy as np
@@ -15,6 +15,11 @@ def tok(u):
         return w
     return u
 for x in P:x['k']=tok(x['th'])
+if len(sys.argv)>4: # dims.json: έξω οι νεκρές και οι πολύ μικρές εικόνες (το θέμα κρύβει κάτω από 110×64)
+    DM=json.load(open(sys.argv[4]))
+    for x in P:
+        d=DM.get(x['k'])
+        if x['k'] and d is not None and (d[0]<110 or d[1]<64):x['k']=''
 def txt(x):
     c=re.sub(r'<(script|style).*?</\1>','',x['c'],flags=re.S);c=c.split('Ρώτα το AI')[0];c=re.sub(r'\$[^$]{0,400}\$|\\\(.*?\\\)|\\\[.*?\\\]',' ',c,flags=re.S)
     c=html.unescape(re.sub('<[^>]+>',' ',c));s=(x['t']+' ')*4+' '.join(l+' ' for l in x['l'])*2+c[:2500]
