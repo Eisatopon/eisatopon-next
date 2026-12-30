@@ -980,3 +980,5 @@ Blog: eisatopon.gr, Blogger blog id 7136655045781905113. ΜΗΝ αγγίζεις
 - **Αποφάσεις χρήστη:** (1) un9#83 6492860210831892200 (αφαίρεση παραγρ. 2–3), (2) un2#32 Hammack «Book of Proof» (πρόχειρο;), (3) un3#0,1,2,4,6 σύνδεσμοι σκαναρισμένων βιβλίων, (4) 36 αναρτήσεις spacemath.gsfc.nasa.gov (χωρίς DNS), 108 blogs.sch.gr (503 από εδώ, να δοκιμαστεί από Ελλάδα), opencourses.gr, karydis.ionio.gr, scidiv.bellevuecollege.edu, chesslive.de, mathp.gr, ikmc.kangaroo.org.pk, (5) strategy-map και ερωτηματολόγιο δυσαριθμησίας.
 - **Διαγράφηκαν οι 151 (un5–un10)** με αντίγραφα, έγκριση χρήστη.
 - Νέα related2 έτοιμη (scratchpad/rel6/new, reltest οκ, καμία διαγραμμένη), **περιμένει έγκριση για push**. 3 εσωτερικοί σύνδεσμοι διορθώθηκαν. Μένουν χωρίς αναθεώρηση 6.306 αναρτήσεις· προτείνεται «Σκάκι» (260).
+- **related2 ανέβηκε** (eisatopon-data 6f324f2d, 28/28).
+- **Ετικέτα «Σκάκι»** (260, παρτίδες sk1–sk3, ομάδες A 0–28, B 29–57, C 58–τέλος· scratchpad sk_index.txt, skN_brief.md, sk_fen_*.tsv για σύγκριση θέσεων· λύτης session-tools/mate.py, χρειάζεται pip chess + apt stockfish).
