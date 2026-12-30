@@ -1,0 +1,1266 @@
+{
+ "delete": [
+  {
+   "src": "live",
+   "id": "6911973726579824324",
+   "title": "Θα γινόσουν δεκτός στο Χάρβαρντ το 1869;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/02/1869.html",
+   "labels": [
+    "Πανεπιστήμιο"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "441088369960669250",
+   "title": "📘 Θέματα Προαγωγικών εξετάσεων Γυμνασίων Ρεθύμνου και Ηρακλείου τα σχολικά έτη 2012-2013 και 2013-2014",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/05/2012-2013-2013-2014.html",
+   "labels": [
+    "Α Γυμνασίου",
+    "Β Γυμνασίου",
+    "Γ Γυμνασίου"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8303386829940602532",
+   "title": "Θέματα Προαγωγικών και Απολυτήριων εξετάσεων Γυμνασίου στα Μαθηματικά (2012 - 2013)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2014/05/2012-2013.html",
+   "labels": [
+    "Α Γυμνασίου",
+    "Β Γυμνασίου",
+    "Γ Γυμνασίου",
+    "Διαγωνίσματα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2203046548595072225",
+   "title": "Μαθηματικά γραμματόσημα: World Mathematical Year 2000",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/09/world-mathematical-year-2000.html",
+   "labels": [
+    "Μαθηματικά γραμματόσημα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "1163987369607409433",
+   "title": "📘 Farkas Bolyai",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/05/farkas-bolyai.html",
+   "labels": [
+    "Μαθηματικά γραμματόσημα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5455993686010656048",
+   "title": "Μαθηματικά γραμματόσημα: Πατέρας και υιός Bolyai",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/bolyai.html",
+   "labels": [
+    "Μαθηματικά γραμματόσημα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2943338119308848730",
+   "title": "Παραλληλεπίπεδο με ακέραιες ακμές και όλες τις διαγωνίους ακέραιες: Υπάρχει;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_4895.html",
+   "labels": [
+    "Στερεομετρία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8082009821771158221",
+   "title": "Η εφαπτομένη της γωνίας KOL για σημεία της υπερβολής y = 1/x",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/blog-post_524.html",
+   "labels": [
+    "Συναρτήσεις"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "1693756159372848451",
+   "title": "Κίτρινο τετράγωνο ή πορτοκαλί περιοχή σε κύκλο: Ποιο εμβαδόν είναι μεγαλύτερο;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/blog-post_234.html",
+   "labels": [
+    "Γεωμετρία",
+    "εμβαδόν"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5924430499960302135",
+   "title": "Ίσα ορθογώνια τρίγωνα και κανονικό πεντάγωνο: Ο λόγος a/b",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/10/dfracab_7.html",
+   "labels": [
+    "Γεωμετρία",
+    "Τρίγωνα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2470135239495154426",
+   "title": "Λόγος μηκών: Ορθογώνιο τρίγωνο και κανονικό πεντάγωνο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/blog-post_4.html",
+   "labels": [
+    "Γεωμετρία",
+    "Τρίγωνα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "440769937790439999",
+   "title": "Εγγεγραμμένα εξάγωνα: Ποιο είναι μεγαλύτερο;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/04/blog-post_27.html",
+   "labels": [
+    "Γεωμετρία",
+    "Μαθηματικοί διαγωνισμοί"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "9055318127804166637",
+   "title": "Το Πρόβλημα της κυρίας Miniver",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/miniver.html",
+   "labels": [
+    "Θεωρία Παιγνίων"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8178960141843343154",
+   "title": "Ο μικρότερος αριθμός που διαιρείται με όλους τους ακεραίους από το 1 έως το 100",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/02/697203752297124771645338089353123035568.html",
+   "labels": [
+    "Αριθμοί"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "1584618398641845928",
+   "title": "Ένθετα ριζικά με συνημίτονο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/blog-post_99.html",
+   "labels": [
+    "Ταυτότητες",
+    "Τριγωνομετρία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4495990404626638285",
+   "title": "Το «άνθος» του Θυμαρίδα: Μέθοδος επίλυσης συστημάτων εξισώσεων στην αρχαία Ελλάδα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/blog-post_32.html",
+   "labels": [
+    "Άλγεβρα",
+    "Άρθρα Eisatopon",
+    "Συστήματα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "41081798134386981",
+   "title": "Αριθμοί Friedman: Αριθμοί που γράφονται με τα ίδια τους τα ψηφία, όπως 343 = (3 + 4)³",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/friedman-numbers.html",
+   "labels": [
+    "Αριθμοί"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6129407175895731626",
+   "title": "Ο ορισμός του αριθμού π από τον Karl Weierstrass",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/karl-weierstrass.html",
+   "labels": [
+    "Αριθμός π",
+    "Ολοκληρώματα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4355711150959951121",
+   "title": "Κούρεμα ορθογώνιου γκαζόν σε δακτυλίους πλάτους 1 m: Οι δυνατές τιμές της περιμέτρου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/blog-post_480.html",
+   "labels": [
+    "Γεωμετρία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7470835297499189486",
+   "title": "«Everything is nothing, with a twist»  — Kurt Vonnegut",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/everything-is-nothing-with-twist-kurt.html",
+   "labels": [
+    "Άπειρο"
+   ]
+  },
+  {
+   "src": "un5#7",
+   "id": "6929950592847573935",
+   "title": "Δωρεάν μαθήματα τεχνητής νοημοσύνης από την Google: Μάθημα 2ο - Ψηφιακός μετασχηματισμός για την απασχόληση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/12/google-2.html",
+   "labels": []
+  },
+  {
+   "src": "un5#9",
+   "id": "6576740820370044553",
+   "title": "Πόσους φύλακες χρειάζεται μία πινακοθήκη;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/blog-post_564.html",
+   "labels": []
+  },
+  {
+   "src": "un5#12",
+   "id": "2400578207431298686",
+   "title": "📘 29o Πανελλήνιο Συνέδριo Μαθηματικής Παιδείας: Εισηγήσεις στρογγυλών τραπεζιών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/11/29o-o.html",
+   "labels": []
+  },
+  {
+   "src": "un5#13",
+   "id": "8495914494001995727",
+   "title": "Πρόσκληση για υποβολή εργασιών στο 38ο ΠΑΝΕΛΛΗΝΙΟ ΣΥΝΕΔΡΙΟ ΜΑΘΗΜΑΤΙΚΗΣ ΠΑΙΔΕΙΑΣ της ΕΜΕ (Σέρρες, 24-25 και 26 Νοεμβρίου 2023)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/08/38-24-25-26-2023.html",
+   "labels": []
+  },
+  {
+   "src": "un5#14",
+   "id": "8265059398762836197",
+   "title": "Θεώρημα Wallace–Bolyai–Gerwien",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/wallacebolyaigerwien.html",
+   "labels": []
+  },
+  {
+   "src": "un5#20",
+   "id": "6343253859780821614",
+   "title": "Μαθηματικά αστέρια ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/01/blog-post_36.html",
+   "labels": []
+  },
+  {
+   "src": "un5#21",
+   "id": "4464428824667928273",
+   "title": "Μαθηματικά αστέρια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/03/blog-post_18.html",
+   "labels": []
+  },
+  {
+   "src": "un5#22",
+   "id": "2454208753342985549",
+   "title": "Μαθηματικά και Μουσική Αρμονία",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_138.html",
+   "labels": []
+  },
+  {
+   "src": "un5#24",
+   "id": "2094287831271579600",
+   "title": "Αποτελέσματα 11ου Διαγωνισμού  \"Παιχνίδι και Μαθηματικά\" (2017)  Νομού ΠΕΛΛΑΣ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2017/10/11-2017.html",
+   "labels": []
+  },
+  {
+   "src": "un5#28",
+   "id": "6624363159040695772",
+   "title": "📘 Γ' Λυκείου: Διπλά Ολοκληρώματα (Μεθοδολογία)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/02/blog-post_2343.html",
+   "labels": []
+  },
+  {
+   "src": "un5#29",
+   "id": "6108384779768742601",
+   "title": "Ανισότητα Cauchy - Schwarz - Buniakowskί στα  Ολοκληρώματα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/08/cauchy-schwarz-buniakowsk.html",
+   "labels": []
+  },
+  {
+   "src": "un5#31",
+   "id": "6327530792264208555",
+   "title": "Μαθηματικά κατεύθυνσης Γ΄ Λυκείου: 2ο ΔΙΑΓΩΝΙΣΜΑ από το study4exams [2021 - 2022]",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/01/2-study4exams-2021-2022.html",
+   "labels": []
+  },
+  {
+   "src": "un5#36",
+   "id": "5806073771754659767",
+   "title": "📘 Γ΄ Λυκείου Μαθηματικά κατεύθυνσης 2012 : Μοριοδότηση ερωτημάτων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/01/2012_10.html",
+   "labels": []
+  },
+  {
+   "src": "un5#49",
+   "id": "4884394770779610280",
+   "title": "7ος Διαγωνισμός Μαθηματικής και Λογικής Σκέψης του Κολλεγίου Ανατόλια για μαθητές Γυμνασίου και Λυκείου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2017/11/7.html",
+   "labels": []
+  },
+  {
+   "src": "un5#53",
+   "id": "6641465878720700664",
+   "title": "ΑΠΟΤΕΛΕΣΜΑΤΑ - ΘΕΜΑΤΑ & ΛΥΣΕΙΣ 40ης ΕΘΝΙΚΗΣ ΜΑΘΗΜΑΤΙΚΗΣ ΟΛΥΜΠΙΑΔΑΣ «O ΑΡΧΙΜΗΔΗΣ» 18/2/2023",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/40-o-1822023_28.html",
+   "labels": []
+  },
+  {
+   "src": "un5#54",
+   "id": "6069850877486217399",
+   "title": "Εκπαιδευτήρια Μαντουλίδη - Εξετάσεις Υποτροφιών Ενδιάμεσων Τάξεων - Θέματα παλαιότερων ετών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/05/blog-post_79.html",
+   "labels": []
+  },
+  {
+   "src": "un5#56",
+   "id": "7653933562581906728",
+   "title": "📘 Τα θέματα των εξετάσεων των Προτύπων Γυμνασίων στα Μαθηματικά (2019)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2019/06/blog-post_21.html",
+   "labels": []
+  },
+  {
+   "src": "un5#58",
+   "id": "568458786447713122",
+   "title": "📘 Θέματα Ο.Ε.Φ.Ε.",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2014/07/blog-post_18.html",
+   "labels": []
+  },
+  {
+   "src": "un5#76",
+   "id": "3766416368417896896",
+   "title": "📘 lim(x→0) sinx/x=1",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/displaystylelimx-rightarrow-0.html",
+   "labels": []
+  },
+  {
+   "src": "un5#78",
+   "id": "5754248989137770977",
+   "title": "Ποιο είναι το αποτέλεσμα της πράξης 1 – 1 + 1 – 1 + 1 – 1 + …; Γνωρίστε τη σειρά Grandi!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/1-1-1-1-1-1-grandi.html",
+   "labels": []
+  },
+  {
+   "src": "un5#83",
+   "id": "1499977980685253118",
+   "title": "📘 Σημείο Mathot",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/05/mathot.html",
+   "labels": []
+  },
+  {
+   "src": "un5#89",
+   "id": "21679394480496409",
+   "title": "📘 Σαν σήμερα: Στις 5 Μαρτίου 1915 γεννήθηκε ο Laurent Schwartz",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/blog-post_85.html",
+   "labels": []
+  },
+  {
+   "src": "un5#98",
+   "id": "4905632690983778309",
+   "title": "📘 Σωστό ?",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2021/12/blog-post_0.html",
+   "labels": []
+  },
+  {
+   "src": "un6#2",
+   "id": "89132122499016753",
+   "title": "Clay Mathematics Institute: A Tribute to Euler",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/clay-mathematics-institute-tribute-to.html",
+   "labels": []
+  },
+  {
+   "src": "un6#8",
+   "id": "737704672280015035",
+   "title": "Τέλεια εξίσωση! Καλά Χριστούγεννα! ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/blog-post_90.html",
+   "labels": []
+  },
+  {
+   "src": "un6#18",
+   "id": "352667354105519530",
+   "title": "Σύλληψη μέχρι το τέλος Μαΐου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/blog-post_67.html",
+   "labels": []
+  },
+  {
+   "src": "un6#20",
+   "id": "6598404831904545682",
+   "title": "📘 Σκάλα γερμένη: Να βρεθεί το μήκος του τμήματος από το πάνω μέρος του κουτιού μέχρι το πάνω μέρος της σκάλας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/blog-post_736.html",
+   "labels": []
+  },
+  {
+   "src": "un6#22",
+   "id": "650448322696972481",
+   "title": "Η Δύναμη των Εκθετών³ στην Ανάλυση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/blog-post_611.html",
+   "labels": []
+  },
+  {
+   "src": "un6#24",
+   "id": "1608137139006698478",
+   "title": "📘 Τετραπλή σύνθεση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/01/blog-post_6.html",
+   "labels": []
+  },
+  {
+   "src": "un6#27",
+   "id": "20735416096497781",
+   "title": "♦ Θεώρημα Monge & D’ Alembert",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2010/12/monge-d-alembert.html",
+   "labels": []
+  },
+  {
+   "src": "un6#30",
+   "id": "542601439868407210",
+   "title": "📘 Εφαπτομένη γωνίας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/blog-post_6362.html",
+   "labels": []
+  },
+  {
+   "src": "un6#40",
+   "id": "5748709473250050425",
+   "title": "Έντομα σε n- γωνο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/n.html",
+   "labels": []
+  },
+  {
+   "src": "un6#42",
+   "id": "2573907550835814989",
+   "title": "Υπολογισμός της ακτίνας διαδοχικών εφαπτόμενων σφαιρών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/04/blog-post_401.html",
+   "labels": []
+  },
+  {
+   "src": "un6#44",
+   "id": "4261578523862751842",
+   "title": "📘 Κίτρινο = πορτοκαλί [2]",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/2_77.html",
+   "labels": []
+  },
+  {
+   "src": "un6#49",
+   "id": "5634067881202410011",
+   "title": "Λόγος x/y",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/04/dfracxy.html",
+   "labels": []
+  },
+  {
+   "src": "un6#51",
+   "id": "6915716224558267312",
+   "title": "τετμημένη <  τεταγμένη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/blog-post_2906.html",
+   "labels": []
+  },
+  {
+   "src": "un6#54",
+   "id": "5040296590593188957",
+   "title": "Το θεώρημα της βρετανικής σημαίας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_599.html",
+   "labels": []
+  },
+  {
+   "src": "un6#73",
+   "id": "3503391870689433094",
+   "title": "Τετράγωνα επικαλυπτόμενα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/09/blog-post_92.html",
+   "labels": []
+  },
+  {
+   "src": "un6#76",
+   "id": "7509547276201637438",
+   "title": "6 ίσα ορθογώνια τρίγωνα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/11/6.html",
+   "labels": []
+  },
+  {
+   "src": "un6#77",
+   "id": "1536396131573455679",
+   "title": "Αποφύγετε τα τρίγωνα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2019/06/blog-post_49.html",
+   "labels": []
+  },
+  {
+   "src": "un6#78",
+   "id": "6263451438460473739",
+   "title": "📘 Equitable Slice",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/09/equitable-slice.html",
+   "labels": []
+  },
+  {
+   "src": "un6#89",
+   "id": "2491647495727905671",
+   "title": "Βρείτε τη γωνία x",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/06/x.html",
+   "labels": []
+  },
+  {
+   "src": "un6#94",
+   "id": "4199233874009316586",
+   "title": "📘 Έχουμε;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/03/blog-post_3546.html",
+   "labels": []
+  },
+  {
+   "src": "un6#97",
+   "id": "5023632876106492480",
+   "title": "📘 Αξίωμα του Pasch",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/09/pasch.html",
+   "labels": []
+  },
+  {
+   "src": "un7#3",
+   "id": "6512796385479858855",
+   "title": "Από τρίγωνο σε τετράγωνο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/10/blog-post_5309.html",
+   "labels": []
+  },
+  {
+   "src": "un7#5",
+   "id": "6914844524042863446",
+   "title": "Ορθογώνιο τρίγωνο 3-4-5",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/07/3-4-5.html",
+   "labels": []
+  },
+  {
+   "src": "un7#13",
+   "id": "4840245751582458499",
+   "title": "Τρίγωνο Pascal → αριθμοί Fibonacci",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/pascal-rightarrow-fibonacci.html",
+   "labels": []
+  },
+  {
+   "src": "un7#15",
+   "id": "8731855108148710472",
+   "title": "Το τρίγωνο του Πασκάλ και ο αριθμός π",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/blog-post_553.html",
+   "labels": []
+  },
+  {
+   "src": "un7#27",
+   "id": "819179129807441478",
+   "title": "Η σπείρα του Θεόδωρου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/5_16.html",
+   "labels": []
+  },
+  {
+   "src": "un7#30",
+   "id": "5604476400023466243",
+   "title": "Περιγραφή κατασκευής",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/09/blog-post_158.html",
+   "labels": []
+  },
+  {
+   "src": "un7#31",
+   "id": "4461630236978848959",
+   "title": "Όλα τα μέρη κύκλου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/blog-post_809.html",
+   "labels": []
+  },
+  {
+   "src": "un7#32",
+   "id": "6709201202495709639",
+   "title": "📘 Γαλάζια μέρη [2]",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/2_19.html",
+   "labels": []
+  },
+  {
+   "src": "un7#39",
+   "id": "5296925777850110867",
+   "title": "Τρεις κύκλοι και ένα ορθογώνιο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_708.html",
+   "labels": []
+  },
+  {
+   "src": "un7#41",
+   "id": "8654164215333528703",
+   "title": "📘 Έξι κύκλοι",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/05/blog-post_203.html",
+   "labels": []
+  },
+  {
+   "src": "un7#50",
+   "id": "6148148552878339350",
+   "title": "📘 Εμβαδόν εξαγώνου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/08/blog-post_18.html",
+   "labels": []
+  },
+  {
+   "src": "un7#53",
+   "id": "1001543977701750061",
+   "title": "📘 Στα δύο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/09/blog-post_962.html",
+   "labels": []
+  },
+  {
+   "src": "un7#54",
+   "id": "6912663112168774010",
+   "title": "📘 Τριχρωμία",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_335.html",
+   "labels": []
+  },
+  {
+   "src": "un7#60",
+   "id": "3120730069904990461",
+   "title": "📘 Ακέραιο μήκος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/blog-post_99.html",
+   "labels": []
+  },
+  {
+   "src": "un7#61",
+   "id": "3424452548011627313",
+   "title": "Διαστάσεις ορθογωνίου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/01/blog-post_34.html",
+   "labels": []
+  },
+  {
+   "src": "un7#62",
+   "id": "681073989136767757",
+   "title": "Περιστρεφόμενο τετράγωνο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/02/blog-post_953.html",
+   "labels": []
+  },
+  {
+   "src": "un7#72",
+   "id": "2686554357885334198",
+   "title": "Πολύχρωμο πεντάγωνο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/blog-post_684.html",
+   "labels": []
+  },
+  {
+   "src": "un7#74",
+   "id": "4329769127382043658",
+   "title": "📘 Φιμέ γυαλί",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/05/blog-post_146.html",
+   "labels": []
+  },
+  {
+   "src": "un7#86",
+   "id": "263451289877169908",
+   "title": "📘 Ανισότητες από Μαθηματικούς Διαγωνισμούς και Ολυμπιάδες - 3",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/04/3.html",
+   "labels": []
+  },
+  {
+   "src": "un7#90",
+   "id": "4930586051446145297",
+   "title": "📘 Συστήματα για μαθηματικούς διαγωνισμούς - 25",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/25.html",
+   "labels": []
+  },
+  {
+   "src": "un7#91",
+   "id": "7411175185246367057",
+   "title": "📘 Συστήματα για Μαθηματικούς Διαγωνισμούς [15]",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/15.html",
+   "labels": []
+  },
+  {
+   "src": "un7#97",
+   "id": "1315678701158721476",
+   "title": "📘 Σύγκριση εξαγώνων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/04/blog-post_877.html",
+   "labels": []
+  },
+  {
+   "src": "un8#0",
+   "id": "1769534353683685270",
+   "title": "📘 x^(2/3)+y^(2/3)+ z^(2/3)=1",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/02/x-frac23y-frac23-z-frac231.html",
+   "labels": []
+  },
+  {
+   "src": "un8#5",
+   "id": "4554455715616283348",
+   "title": "📘 Μακριά παράσταση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/08/blog-post_8.html",
+   "labels": []
+  },
+  {
+   "src": "un8#7",
+   "id": "2027723888552294769",
+   "title": "📘 Απ' όλα μέσα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/06/blog-post_184.html",
+   "labels": []
+  },
+  {
+   "src": "un8#12",
+   "id": "2957556745095436570",
+   "title": "📘 Μοναδική τιμή",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/09/blog-post_60.html",
+   "labels": []
+  },
+  {
+   "src": "un8#22",
+   "id": "6563869200688539715",
+   "title": "Peacock's Tail Sangaku",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/peacocks-tail-sangaku.html",
+   "labels": []
+  },
+  {
+   "src": "un8#29",
+   "id": "6565096148903296833",
+   "title": "📘 1 = - 1",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2017/12/1-1.html",
+   "labels": []
+  },
+  {
+   "src": "un8#30",
+   "id": "5046730661355840282",
+   "title": "📘 Κοίτα να δεις !",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_139.html",
+   "labels": []
+  },
+  {
+   "src": "un8#40",
+   "id": "3631061867242108609",
+   "title": "📘 Μία ανισότητα, μία εξίσωση και ένα σύστημα [8]",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/06/8.html",
+   "labels": []
+  },
+  {
+   "src": "un8#42",
+   "id": "2260934299144678428",
+   "title": "📘 Τρίτης τάξης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/09/blog-post_705.html",
+   "labels": []
+  },
+  {
+   "src": "un8#44",
+   "id": "911853549307253663",
+   "title": "Φανταστική Βάση, Φανταστικός Εκθέτης, Πραγματικό Αποτέλεσμα!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/blog-post_277.html",
+   "labels": []
+  },
+  {
+   "src": "un8#48",
+   "id": "8565157872119162249",
+   "title": "Απόδειξη Ανισότητας για Θετικούς Αριθμούς",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/blog-post_120.html",
+   "labels": []
+  },
+  {
+   "src": "un8#52",
+   "id": "5365968112353155661",
+   "title": "Γινόμενο από σχήμα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/08/blog-post_179.html",
+   "labels": []
+  },
+  {
+   "src": "un8#57",
+   "id": "2319177234617325678",
+   "title": "Ο Τύπος Παρεμβολής του Lagrange (Lagrange Interpolation Formula)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/lagrange-lagrange-interpolation-formula.html",
+   "labels": []
+  },
+  {
+   "src": "un8#58",
+   "id": "3853699416206459726",
+   "title": "Η πρόκληση του Van Roomen (1593) και ο θρίαμβος του François Viète: όταν η τριγωνομετρία λύνει ένα πολυώνυμο 45ου βαθμού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/van-roomen-1593-francois-viete-45.html",
+   "labels": []
+  },
+  {
+   "src": "un8#59",
+   "id": "3262674599183175512",
+   "title": "Ο τύπος του Viete για το π",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/viete.html",
+   "labels": []
+  },
+  {
+   "src": "un8#63",
+   "id": "5720538416412738524",
+   "title": "Το Θεώρημα του Marden και η Έλλειψη του Steiner",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/marden-steiner.html",
+   "labels": []
+  },
+  {
+   "src": "un8#64",
+   "id": "1521304119996453145",
+   "title": "Μέθοδος του Νεύτωνα για Τετραγωνικές Ρίζες",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_293.html",
+   "labels": []
+  },
+  {
+   "src": "un8#69",
+   "id": "7286882162942197497",
+   "title": "Iδιότητα αριθμών σε οποιαδήποτε βάση ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/i.html",
+   "labels": []
+  },
+  {
+   "src": "un8#70",
+   "id": "934288004999384760",
+   "title": "Joseph Liouville: Ο Πατέρας των Υπερβατικών Αριθμών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/joseph-liouville.html",
+   "labels": []
+  },
+  {
+   "src": "un8#73",
+   "id": "1828263585971373250",
+   "title": "🔢 Το Σημείο Feynman: Έξι Εννιάρια Κρυμμένα Μέσα στο π",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/08/feynman.html",
+   "labels": []
+  },
+  {
+   "src": "un8#74",
+   "id": "901697863419803134",
+   "title": "📘 Τέσσερα εννιάρια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/blog-post_8356.html",
+   "labels": []
+  },
+  {
+   "src": "un8#78",
+   "id": "7880356730584962938",
+   "title": "📘 Πρώτο δεκαδικό",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/09/blog-post_6.html",
+   "labels": []
+  },
+  {
+   "src": "un8#80",
+   "id": "8572178693446585945",
+   "title": "🔺Το Τρίγωνο των Πρώτων — Ένα μοτίβο που σπάει στο όγδοο βήμα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/09/blog-post_11.html",
+   "labels": []
+  },
+  {
+   "src": "un8#81",
+   "id": "5587145086693476580",
+   "title": "Κυματιζόμενος πρώτος αριθμός: Τι είναι και ποιος ανακάλυψε το μεγαλύτερο παράδειγμα;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/blog-post_173.html",
+   "labels": []
+  },
+  {
+   "src": "un8#83",
+   "id": "1963172384964935715",
+   "title": "📘 Οι διαιρέτες των πρώτων 5000 αριθμών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/02/5000.html",
+   "labels": []
+  },
+  {
+   "src": "un8#89",
+   "id": "3703532740697354830",
+   "title": "Ο Μεγαλύτερος Γνωστός Μεταβλητός Πρώτος Αριθμός",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_262.html",
+   "labels": []
+  },
+  {
+   "src": "un8#90",
+   "id": "4593666792820319343",
+   "title": "📘 O μικρότερος και ο μεγαλύτερος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2011/03/o.html",
+   "labels": []
+  },
+  {
+   "src": "un8#96",
+   "id": "1983876385834569551",
+   "title": "📘 Νο 136",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/07/136.html",
+   "labels": []
+  },
+  {
+   "src": "un9#4",
+   "id": "5872583414768499142",
+   "title": "📘 Ίσον 1",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/1.html",
+   "labels": []
+  },
+  {
+   "src": "un9#5",
+   "id": "4563794143900666098",
+   "title": "Κατασκευές με τα ψηφία 1, 2 και 3",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/1-2-3.html",
+   "labels": []
+  },
+  {
+   "src": "un9#7",
+   "id": "3016684622226536689",
+   "title": "Όλα τα ψηφία για το ΕΝΑ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_02.html",
+   "labels": []
+  },
+  {
+   "src": "un9#9",
+   "id": "6939418134491831159",
+   "title": "Ακέραια πολλαπλάσια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/02/blog-post_95.html",
+   "labels": []
+  },
+  {
+   "src": "un9#10",
+   "id": "1410120482446138506",
+   "title": "📘 S=p²+q²+r²+s²",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/09/sp2q2r2s2.html",
+   "labels": []
+  },
+  {
+   "src": "un9#17",
+   "id": "5372274849157275945",
+   "title": "🧠 Ο 10ψήφιος Κωδικός του Συνταγματάρχη Σάντερς – Μπορείς να τον Σπάσεις;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/10_01852458155.html",
+   "labels": []
+  },
+  {
+   "src": "un9#20",
+   "id": "913643931223554124",
+   "title": "📘 ∆ιαµέριση αριθμού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/10/blog-post_856.html",
+   "labels": []
+  },
+  {
+   "src": "un9#45",
+   "id": "7487367936390638613",
+   "title": "Ένα όμορφα απλό πρόβλημα θεωρίας αριθμών (Ινδική Μαθηματική Ολυμπιάδα 2025)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/2025_01738260972.html",
+   "labels": []
+  },
+  {
+   "src": "un9#47",
+   "id": "6745574347682240745",
+   "title": "Εκπαιδευτήρια Αυγουλέα-Λιναρδάτου: 13η Διημερίδα με θέμα: «Τεχνολογίες Αιχμής στην Εκπαιδευτική Πράξη» (11-12 Μαρτίου 2023)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/13.html",
+   "labels": []
+  },
+  {
+   "src": "un9#54",
+   "id": "4070897556137508000",
+   "title": "📘 Μεγάλα ύψη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/blog-post_0.html",
+   "labels": []
+  },
+  {
+   "src": "un9#58",
+   "id": "5849256880163229579",
+   "title": "📘 Τι επιλέγω ?",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/12/e.html",
+   "labels": []
+  },
+  {
+   "src": "un9#60",
+   "id": "3630249272327341758",
+   "title": "Δύο φορές παραγωγίσιμη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/blog-post_254.html",
+   "labels": []
+  },
+  {
+   "src": "un9#62",
+   "id": "4194725908568887822",
+   "title": "📘 Δύο φορές",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_56.html",
+   "labels": []
+  },
+  {
+   "src": "un9#65",
+   "id": "1749153836306412082",
+   "title": "Μπάλες ποδοσφαίρου και μπέιζμπολ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/10/blog-post_29.html",
+   "labels": []
+  },
+  {
+   "src": "un9#66",
+   "id": "920188774079067443",
+   "title": "📘 Ο πατέρας της επιστήμης των υπολογιστών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2010/12/blog-post_2695.html",
+   "labels": []
+  },
+  {
+   "src": "un9#78",
+   "id": "8271974841473026750",
+   "title": "Τομές σε μία πίτσα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/blog-post_5191.html",
+   "labels": []
+  },
+  {
+   "src": "un9#82",
+   "id": "5794980384991390792",
+   "title": "🔒 Μπορείς να Βρεις xⁿ + yⁿ = zⁿ για n > 2; (Το Θεώρημα του Fermat σε Προκαλεί!)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/x-y-z-n-2-fermat.html",
+   "labels": []
+  },
+  {
+   "src": "un9#90",
+   "id": "5748681494045672068",
+   "title": "Πόσες Πέστροφες Είχε Πιάσει ο Χαράλαμπος;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_133.html",
+   "labels": []
+  },
+  {
+   "src": "un9#97",
+   "id": "3280228977335124374",
+   "title": "Μικρός και μεγάλος κύλινδρος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/08/blog-post_84.html",
+   "labels": []
+  },
+  {
+   "src": "un10#4",
+   "id": "7896612404862753713",
+   "title": "🕊️ Ρυθμός μεταβολής: Πόσο γρήγορα απομακρύνεται το περιστέρι από το σημείο K;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/10/k_038111092.html",
+   "labels": []
+  },
+  {
+   "src": "un10#15",
+   "id": "4808619299592647346",
+   "title": "📘 99 μυρμήγκια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/99.html",
+   "labels": []
+  },
+  {
+   "src": "un10#16",
+   "id": "373509057934660210",
+   "title": "📘 Δύο πλοία",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/blog-post_71.html",
+   "labels": []
+  },
+  {
+   "src": "un10#35",
+   "id": "4240598079652513400",
+   "title": "Γρίφος «Natives in a Circle»: Αλήθεια ή ψέμα; Βρες το ποσοστό των ψευτών στον κύκλο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/02/natives-in-circle.html",
+   "labels": []
+  },
+  {
+   "src": "un10#37",
+   "id": "1523736030456192011",
+   "title": "Linear Mandarin: Όταν τα Κινέζικα Γίνονται Γραμμική Άλγεβρα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/02/linear-mandarin.html",
+   "labels": []
+  },
+  {
+   "src": "un10#40",
+   "id": "7900941890332850674",
+   "title": "Πόσοι όροι της σειράς 1/(n ln n) χρειάζονται για να ξεπεράσει το άθροισμα το 10;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/04/blog-post_41.html",
+   "labels": []
+  },
+  {
+   "src": "un10#43",
+   "id": "2786738048623553560",
+   "title": "Sam Loyd Puzzles: Το Μυστήριο των Γεωμετρικών Αριθμών του Πλάτωνα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/09/sam-loyd-puzzles_0681674082.html",
+   "labels": []
+  },
+  {
+   "src": "un10#45",
+   "id": "3137258416679331081",
+   "title": "Uncle George’s Will – A Classic Fraction Puzzle with Diamonds",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/uncle-georges-will-classic-fraction.html",
+   "labels": []
+  },
+  {
+   "src": "un10#62",
+   "id": "2599788608882621885",
+   "title": "Ο αστροφυσικός Neil deGrasse Tyson εξηγεί τι είναι ο Υπερκύβος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/06/neil-degrasse-tyson.html",
+   "labels": []
+  },
+  {
+   "src": "un10#67",
+   "id": "3755049949821184934",
+   "title": "Καλή και ευλογημένη ημέρα ! Το 2024 έχει ολοκληρωθεί κατά 50% σήμερα  ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/07/2024-50.html",
+   "labels": []
+  },
+  {
+   "src": "un10#76",
+   "id": "1637710657440813094",
+   "title": "Nikola Tesla: The Genius Who Lit the World",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/nikola-tesla-genius-who-lit-world.html",
+   "labels": []
+  },
+  {
+   "src": "un10#82",
+   "id": "4597910527318491073",
+   "title": "📘 Δοκιμασία εισαγωγής μαθητών στα ΠΡΟΤΥΠΑ ΠΕΙΡΑΜΑΤΙΚΑ ΓΥΜΝΑΣΙΑ και ΛΥΚΕΙΑ (2018)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/04/2018.html",
+   "labels": []
+  },
+  {
+   "src": "un10#83",
+   "id": "1185617372634610464",
+   "title": "📘 Δοκιμασία εισαγωγής μαθητών στα ΠΡΟΤΥΠΑ ΠΕΙΡΑΜΑΤΙΚΑ ΓΥΜΝΑΣΙΑ και ΛΥΚΕΙΑ (2017)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/04/2017.html",
+   "labels": []
+  },
+  {
+   "src": "un10#84",
+   "id": "1204538128247084932",
+   "title": "Σάββατο 23 - 11- 2019: 1ο Μαθηματικό Βιωματικό Εργαστήρι ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2019/09/23-11-2019-1.html",
+   "labels": []
+  },
+  {
+   "src": "un10#85",
+   "id": "2823732698576228738",
+   "title": "Στις 6 & 7 Απριλίου 2022 θα διεξαχθεί το 2° Διαδικτυακό Μαθητικό Μαθηματικό Φεστιβάλ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/03/6-7-2022-2.html",
+   "labels": []
+  },
+  {
+   "src": "un10#94",
+   "id": "3972744329071461437",
+   "title": "📘 a²+c²=b⁺d²",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/a2c2bd2.html",
+   "labels": []
+  },
+  {
+   "src": "un10#97",
+   "id": "468512686668378083",
+   "title": "4 - digit palindrome",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/09/4-digit-palindrome.html",
+   "labels": []
+  },
+  {
+   "src": "un10#100",
+   "id": "7536171724730280883",
+   "title": "📘 2016=2⁵× 3²×7",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/201625times-32times7.html",
+   "labels": []
+  }
+ ],
+ "draft": []
+}
