@@ -1,0 +1,480 @@
+{
+ "delete": [
+  {
+   "src": "live",
+   "id": "5424626355306999777",
+   "title": "Μπορούν τα ζώα να μετρήσουν;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/blog-post_218.html",
+   "labels": [
+    "Άρθρα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7542275417828535430",
+   "title": "Το φαινόμενο Flynn",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/07/flynn.html",
+   "labels": [
+    "IQ Test"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "695343465812628892",
+   "title": "Πώς συμβάλλουν οι γονείς στο άγχος για τα μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/10/blog-post_55.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2441035581278130442",
+   "title": "Η γυναίκα του Πυθαγόρα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_23.html",
+   "labels": [
+    "Πυθαγόρας"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7621105403579263364",
+   "title": "Θεανώ η Θουρία, η σύζυγος του Πυθαγόρα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/07/blog-post_803.html",
+   "labels": [
+    "Πυθαγόρας"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6301332230435549127",
+   "title": "📘 Θεανώ η Θουρία: Η Θεανώ η Θουρία ήταν αρχαία Ελληνίδα μαθηματικός και αστρονόμος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/08/blog-post_7987.html",
+   "labels": [
+    "Μαθηματικά",
+    "Πυθαγόρας"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5041214406237309478",
+   "title": "⭕ Ο Κύκλος του Mohr - Πώς οπτικοποιούμε τις τάσεις σε ένα υλικό",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/07/mohr.html",
+   "labels": [
+    "Κύκλος",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8480863398106226446",
+   "title": "OpenAI + Gemini στην 66η Διεθνή Ολυμπιάδα Μαθηματικών 2025: Το πρώτο χρυσό μετάλλιο!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/openai-gemini-66.html",
+   "labels": [
+    "Μαθηματικές Ολυμπιάδες",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2310666847227676432",
+   "title": "Η Τεχνητή Νοημοσύνη λύνει προβλήματα της Διεθνούς Μαθηματικής Ολυμπιάδας σε επίπεδο αργυρού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/07/blog-post_762.html",
+   "labels": [
+    "Μαθηματικές Ολυμπιάδες",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4413105499409835117",
+   "title": "Ο Elon Musk ανακοινώνει το “Grokipedia”: τον ανταγωνιστή της Wikipedia από την xAI",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/elon-musk-grokipedia-wikipedia-xai.html",
+   "labels": [
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2376190245292614733",
+   "title": "✴️ Αλληλεπίδραση του Γινομένου Kronecker με Αντιστροφή, Ψευδοαντίστροφο και Αντιστροφή Διάταξης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/kronecker.html",
+   "labels": [
+    "Γραμμική Άλγεβρα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2312560421478362870",
+   "title": "🧮 Ιδιοτιμές για Ανθρώπους που Κοιμήθηκαν στη Γραμμική Άλγεβρα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/09/blog-post_962.html",
+   "labels": [
+    "Γραμμική Άλγεβρα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4075252836560765231",
+   "title": "Εσωτερικό γινόμενο: Πώς μετρά την ομοιότητα δύο διανυσμάτων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/05/blog-post_19.html",
+   "labels": [
+    "Άλγεβρα",
+    "Ανισότητες",
+    "Μαθηματικά κατεύθυνσης Β Λυκείου"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2416659971762357228",
+   "title": "Τα Ελληνικά Γράμματα της Αλφαβήτου στις Επιστήμες - Η Παγκόσμια Συμβολική Γλώσσα των Μαθηματικών και της Φυσικής",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/02/blog-post_321.html",
+   "labels": [
+    "Επιστήμη"
+   ]
+  },
+  {
+   "src": "ar7#18",
+   "id": "6915114166432018820",
+   "title": "Πώς η Τομογραφία και τα Μαθηματικά Σώζουν Ζωές",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/blog-post_1131.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar7#40",
+   "id": "4862036450320266713",
+   "title": "Το Μέλλον της Ανθρωπότητας και ο Κίνδυνος από την Τεχνητή Νοημοσύνη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_455.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar7#50",
+   "id": "3010665215817948458",
+   "title": "Η Τεχνητή Νοημοσύνη Αποκτά Νέες Αισθήσεις: Πώς η AI Θα Δει τον Κόσμο που Εμείς Δεν Βλέπουμε                             ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/05/ai.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Εκπαίδευση",
+    "Επιστήμη",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar7#54",
+   "id": "6426732142305132286",
+   "title": "Σκέψου Διανυσματικά: Έτσι «Καταλαβαίνει» η Τεχνητή Νοημοσύνη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_364.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Διανύσματα",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar7#55",
+   "id": "6957853674906080",
+   "title": "Πώς Δουλεύει το ChatGPT: Η Τεχνητή Νοημοσύνη που Μιλάει σαν Άνθρωπος και Καταλαβαίνει τα Μυστικά του Κόσμου!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/chatgpt.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar7#72",
+   "id": "6923311406308991043",
+   "title": "Eigenvalues και Eigenvectors: Τα Μαθηματικά Πίσω από το PCA, τις Γέφυρες και τη Google",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/eigenvalues-eigenvectors-pca-google.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar7#78",
+   "id": "5965082605031798984",
+   "title": "Topological Data Analysis (TDA) – Όταν η Τοπολογία Συναντά τα Δεδομένα 🧩",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/topological-data-analysis-tda.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τοπολογία"
+   ]
+  },
+  {
+   "src": "ar7#80",
+   "id": "1577934891040086800",
+   "title": "Topological Data Analysis in Life Sciences: A Mathematical Breakthrough",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/topological-data-analysis-in-life.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Επιστήμη",
+    "Τοπολογία"
+   ]
+  },
+  {
+   "src": "ar7#90",
+   "id": "5684251512549669822",
+   "title": "🧠 Διαφορική Γεωμετρία: Από τον Χωροχρόνο του Αϊνστάιν έως τη Μηχανική Μάθηση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/blog-post_819.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Άρθρα Eisatopon",
+    "Διαφορική Γεωμετρία"
+   ]
+  },
+  {
+   "src": "ar8#6",
+   "id": "8065767402765105085",
+   "title": "Η Δύναμη μιας Απλής Προσομοίωσης: Η Μέθοδος Monte Carlo",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/04/monte-carlo.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar8#7",
+   "id": "8855878489606705664",
+   "title": "Hamiltonian Monte Carlo: όταν η Στατιστική γίνεται… Φυσική",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/hamiltonian-monte-carlo.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Στατιστική",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "ar8#8",
+   "id": "5562063951059636013",
+   "title": "Ο αλγόριθμος Hamilton Monte Carlo (HMC)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/hamilton-monte-carlo-hmc.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar8#10",
+   "id": "7638835280446474864",
+   "title": "Why Automatic Camera Flash Uses Probability Theory",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/why-automatic-camera-flash-uses_21.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Μαθηματικά στην Καθημερινότητα"
+   ]
+  },
+  {
+   "src": "ar8#13",
+   "id": "954637962281297656",
+   "title": "Μπορούν τα Μαθηματικά να Προβλέψουν την Επόμενη Οικονομική Κρίση;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/blog-post_627.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ar8#21",
+   "id": "7680243249932763263",
+   "title": " Πώς τα Μαθηματικά Μπορούν να Γίνουν Ασπίδα ενάντια στα Fake News",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/fake-news.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar8#22",
+   "id": "3942059244825233473",
+   "title": "Mathematics, Truth and AI: Can Algorithms Prevent the Spread of Fake News?",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/mathematics-truth-and-ai-can-algorithms.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar8#35",
+   "id": "4717504706738052580",
+   "title": "Chronic Stress Reshapes Your Brain: How Hidden Damage Happens and How to Reverse It",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/chronic-stress-reshapes-your-brain-how_028752191.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar8#39",
+   "id": "2019928736997485392",
+   "title": "🧠 Το Φαινόμενο της Google: Γιατί Ξεχνάμε Όσα Μαθαίνουμε στο Διαδίκτυο;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/google.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar8#43",
+   "id": "4976366049474391558",
+   "title": "📚 Η Τεχνική Feynman: Ο Απλούστερος Τρόπος για να Κατακτήσεις Οποιοδήποτε Γνωστικό Αντικείμενο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/feynman.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Εκπαίδευση"
+   ]
+  },
+  {
+   "src": "ar8#49",
+   "id": "1912682922468051579",
+   "title": "Το Εκπαιδευτικό Μοντέλο της Σιγκαπούρης στα Μαθηματικά: Το Μυστικό Πίσω από την Παγκόσμια Επιτυχία",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_11.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Εκπαίδευση"
+   ]
+  },
+  {
+   "src": "ar8#52",
+   "id": "4672536122821461591",
+   "title": "Η Τεχνητή Νοημοσύνη “ξαναγράφει” τα Μαθηματικά: τέλος οι πράξεις, αρχή της σκέψης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/05/blog-post_37.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Εκπαίδευση",
+    "Μαθηματικά",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar8#54",
+   "id": "6462505519523562339",
+   "title": " How AI Transforms Mathematics Education in the 21st Century",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/12/how-ai-transforms-mathematics-education.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Εκπαίδευση",
+    "Μαθηματικά",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar8#65",
+   "id": "2502589146030688134",
+   "title": "10 Βασικές Τεχνικές Επίλυσης Μαθηματικών Προβλημάτων για Κάθε Μαθητή",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/10_12.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ar8#89",
+   "id": "3444647622600521793",
+   "title": "Πώς η Εποχή του Κινητού και της Τεχνητής Νοημοσύνης Αλλάζει το IQ μας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/iq_31.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "IQ Test"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2081948524674857387",
+   "title": "Τυχαίος περίπατος σε 1, 2 και 3 διαστάσεις: Ποια είναι η πιθανότητα επιστροφής;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/blog-post_319.html",
+   "labels": [
+    "Θεωρήματα",
+    "Πιθανότητες"
+   ]
+  }
+ ],
+ "draft": [
+  {
+   "src": "ar7#24",
+   "why": "Ψευδής ισχυρισμός: η ταχύτητα του ChatGPT «δεν αλλάζει ποτέ»",
+   "id": "7606896326465350748",
+   "title": "Why AI Response Speed Never Changes: The Truth About ChatGPT’s Performance Consistency",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/12/why-ai-response-speed-never-changes.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar7#57",
+   "why": "Το Grok βαθμολογεί τον εαυτό του, χωρίς πηγές, παλιές εκδόσεις",
+   "id": "8147867837851187505",
+   "title": "Τι Λέει ο Elon Musk (Grok) για τα Κινέζικα AI; DeepSeek και Kimi σε Σύγκριση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/05/elon-musk-grok-ai-deepseek-kimi.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar7#58",
+   "why": "Αχρονολόγητες γνώμες για 8 προϊόντα AI που δεν ελέγχονται",
+   "id": "7849616126707536880",
+   "title": "Σύγκριση AI 2026: Ποιο είναι πραγματικά το καλύτερο; (Όχι αυτό που νομίζεις)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/04/ai-2026-ai.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar8#56",
+   "why": "Διαφημιστικό κείμενο εταιρείας (Tau) που δεν ισχύει πια",
+   "id": "9023645712716961667",
+   "title": "Tau: Η Τεχνητή Νοημοσύνη που Υπόσχεται να Αλλάξει Ριζικά την Εκπαίδευση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/tau.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Εκπαίδευση",
+    "Τεχνητή νοημοσύνη"
+   ]
+  }
+ ]
+}
