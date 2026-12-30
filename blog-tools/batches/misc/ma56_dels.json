@@ -1,0 +1,891 @@
+{
+ "delete": [
+  {
+   "src": "live",
+   "id": "8110402107153068276",
+   "title": "Διαφωνίες μαθηματικών: Λάθος πρόβλημα, Σωστό–Λάθος, επαλήθευση και πλήθος ριζών (βίντεο)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/1_0768399538.html",
+   "labels": [
+    "Α Λυκείου",
+    "Άλγεβρα",
+    "Β Λυκείου",
+    "Μαθηματικά κατεύθυνσης Γ Λυκείου"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "1488723638804460777",
+   "title": "2 - Σημεία διαφωνιών μεταξύ μαθηματικών: Ερωτήματα τύπου Σ – Λ ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/2_21.html",
+   "labels": []
+  },
+  {
+   "src": "live",
+   "id": "7490675687163173905",
+   "title": "3 - Σημεία διαφωνιών μεταξύ μαθηματικών: Επαλήθευση ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/3_0814337819.html",
+   "labels": []
+  },
+  {
+   "src": "live",
+   "id": "3666604033629514418",
+   "title": "4 - Σημεία διαφωνιών μεταξύ μαθηματικών: Αριθμός ριζών εξίσωσης ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/4_01208596800.html",
+   "labels": []
+  },
+  {
+   "src": "live",
+   "id": "253243679856453076",
+   "title": "📘 Γνωρίζετε ότι ...",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/blog-post_317.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "798753117520618104",
+   "title": "Ποιος Εφηύρε το Σύμβολο ×; Η Ιστορία πίσω από το Γνωστό Σύμβολο του Πολλαπλασιασμού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/04/blog-post_35.html",
+   "labels": [
+    "Ιστορικά στοιχεία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4253270019489053198",
+   "title": "ΙΣΤΟΣΕΛΙΔΑ: National Museum of Mathematics (MOMATH)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/national-museum-of-mathematics-momath.html",
+   "labels": [
+    "Ιστοσελίδες"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "1478798800933580754",
+   "title": "The Longest Proof in the History of Mathematics",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/12/the-longest-proof-in-history-of.html",
+   "labels": [
+    "Άλυτα προβλήματα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7355759220391707572",
+   "title": "Γκριγκόρι Πέρελμαν: Ο μαθηματικός που έλυσε την Εικασία του Πουανκαρέ και αρνήθηκε το Μετάλλιο Fields",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/fields.html",
+   "labels": [
+    "Άλυτα προβλήματα",
+    "Βραβεία Fields",
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4374582375325700350",
+   "title": "Αυτός είναι ο μαθηματικός Γκριγκόρι Πέρελμαν ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/blog-post_83.html",
+   "labels": [
+    "Βραβεία Fields"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5922136154398857244",
+   "title": "🕉️ Ο Αριαμπάτα — Η Ιδιοφυΐα που Μέτρησε τον Ουρανό",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/08/blog-post_7416.html",
+   "labels": [
+    "Ιστορικά στοιχεία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5415158755539706962",
+   "title": "Zenzizenzizenzic: Η αγγλική μαθηματική λέξη του 1557 και η προέλευσή της",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/zenzizizizizizizic.html",
+   "labels": [
+    "Άλγεβρα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8892517787924921029",
+   "title": "🔢 Zenzizenzizenzic: Η Παράξενη Μαθηματική Λέξη που Σήμαινε την Όγδοη Δύναμη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/11/zenzizenzizenzic.html",
+   "labels": [
+    "Παράξενα Μαθηματικά"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7660297285574412323",
+   "title": "Zenzizenzizenzic: Η πιο αλλόκοτη λέξη στην ιστορία των μαθηματικών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/zenzizenzizenzic.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5889379283620386037",
+   "title": "Shakuntala Devi: Η «ανθρώπινη υπολογιστική μηχανή» και η 23η ρίζα αριθμού 201 ψηφίων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/shakuntala-devi.html",
+   "labels": [
+    "Άλγεβρα"
+   ]
+  },
+  {
+   "src": "ma5#2",
+   "id": "7361924947630509183",
+   "title": "Τα μαθηματικά στην καθημερινότητά μας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/02/blog-post_68.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#4",
+   "id": "2388615666724850366",
+   "title": "📘 Αγγλοελληνικό Λεξικό Μαθηματικών Όρων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/08/blog-post_1055.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#5",
+   "id": "5447044843285566041",
+   "title": "Μαθηματικά: εφαρμογές στην καθημερινή ζωή",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/blog-post_33.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#6",
+   "id": "661893883076521263",
+   "title": "Εφαρμογές μαθηματικών για Android: Desmos Graphing Calculator",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/android-desmos-graphing-calculator.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#12",
+   "id": "2020405052718190866",
+   "title": "Jean Baptiste Joseph Fourier (1768–1830): Ο Μαθηματικός της Θερμότητας και των Σειρών Fourier",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/jean-baptiste-joseph-fourier-17681830.html",
+   "labels": [
+    "Μαθηματικά",
+    "Σειρές"
+   ]
+  },
+  {
+   "src": "ma5#13",
+   "id": "4884280558359075747",
+   "title": "Ζαν Μπατίστ Ζοζέφ Φουριέ (1768 –1830)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/1768-1830.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#17",
+   "id": "7156687711961308345",
+   "title": "📘 Fourier Transform",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/fourer-transform.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#18",
+   "id": "5249416020875856090",
+   "title": "Ο Μετασχηματισμός Fourier — Κάθε Πολύπλοκο Σήμα Είναι Άθροισμα Απλών Κυμάτων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/07/fourier.html",
+   "labels": [
+    "Μαθηματικά",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "ma5#20",
+   "id": "4973673337056484083",
+   "title": "Σαν σήμερα, στις 5 Οκτωβρίου το 1781, γεννήθηκε ο Μπέρναρντ Μπολζάνο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/10/5-1781.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#23",
+   "id": "4438141004898570671",
+   "title": "Nicolas Bourbaki: ένας κορυφαίος μαθηματικός που… δεν υπήρξε ποτέ !",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/nicolas-bourbaki.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#24",
+   "id": "8031147304900569770",
+   "title": "Πώς να γίνω καλύτερος στα Mαθηματικά; - Συζήτηση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/12/m.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#26",
+   "id": "7696080767425334243",
+   "title": "Να παντρευτείς μαθηματικό;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_25.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#31",
+   "id": "2221397663659595551",
+   "title": "Μαθηματικοί στα χαρτονομίσματα: Carl Friedrich Gauss",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/carl-friedrich-gauss.html",
+   "labels": [
+    "Μαθηματικά",
+    "Gauss"
+   ]
+  },
+  {
+   "src": "ma5#37",
+   "id": "6717483650515317843",
+   "title": "📘 J.L.Lagrange: ο πρόδρομος της γλώσσας των (ε,δ)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/11/jllagrange.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#42",
+   "id": "8896004725029916086",
+   "title": "Γιαπωνέζικη μέθοδος πολλαπλασιασμού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/blog-post_252.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#45",
+   "id": "7930457882286032174",
+   "title": "Design a Roller Coaster",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/design-roller-coaster.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#47",
+   "id": "5874756689297300910",
+   "title": "Υπεραπροσδιόριστη μορφή",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/09/blog-post_943.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#48",
+   "id": "1050786854673738915",
+   "title": "Τα Μαθηματικά είναι παντού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2014/01/blog-post_4205.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#49",
+   "id": "1996163225723654522",
+   "title": "Ανάρτηση θεμάτων και απαντήσεων της γραπτής δοκιμασίας για την εισαγωγή στα Πρότυπα Γυμνάσια και Λύκεια 2025",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/2025.html",
+   "labels": [
+    "Εκπαίδευση",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#55",
+   "id": "7751695931140027119",
+   "title": "📘 Η κομψότητα του μαθηματικού τεχνάσματος του Carathéodory",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/04/caratheodory.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#60",
+   "id": "4069435009133060430",
+   "title": "Το Ελληνικό Αλφάβητο και η Χρήση του στα Μαθηματικά 🔠➗",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/blog-post_8122.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#61",
+   "id": "2455989469260626062",
+   "title": "Ελληνικό αλφάβητο: Όσοι σπουδάζουν μαθηματικά και φυσική ανά τον κόσμο είναι εξοικειωμένοι με το αλφάβητο μας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/10/blog-post_777.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#62",
+   "id": "7694614327978256626",
+   "title": "📘 Ανακύκλωση: Το διεθνές σύμβολο της ανακύκλωσης απεικονίζει μια λωρίδα Möbius",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/07/blog-post_7050.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#63",
+   "id": "8605626996810599815",
+   "title": "📘 Ρητογραμμικοί Μετασχηματισμοί Mobius",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/11/mobius.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#64",
+   "id": "4606876666919582800",
+   "title": "📘 Γεωμετρικοί Μετασχηματισμοί",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/07/blog-post_1578.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#65",
+   "id": "5744868949440147102",
+   "title": "Μερικά βασικά μαθηματικά σύμβολα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/blog-post_764.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#66",
+   "id": "5151611741037550978",
+   "title": "Ιστορία των Στοιχειωδών Μαθηματικών Συμβόλων - Τα Σύμβολα διαίρεσης ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/05/blog-post_29.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#67",
+   "id": "4749356205310003912",
+   "title": "📘 Γνωρίζετε ότι;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/blog-post_08.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#68",
+   "id": "3576660029314335324",
+   "title": "Πότε εμφανίστηκε για πρώτη φορά στα μαθηματικά το σύμβολο της ισότητας;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/blog-post_489.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#69",
+   "id": "5384605275701905148",
+   "title": "Πότε χρησιμοποιήθηκε για πρώτη φορά για την απόλυτη τιμή το σύμβολο | | ;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/blog-post_982.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#76",
+   "id": "8140183194007413392",
+   "title": "📘 Σωκρατικός διάλογος για τα Μαθηματικά: ΣΩΚΡΑΤΗΣ: Ψάχνεις για κανέναν, αγαπητέ µου Ιπποκράτη;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/03/blog-post_4530.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#80",
+   "id": "87856404617613892",
+   "title": "📘 Μαθηματικά: Γιατί;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/03/blog-post_6042.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#83",
+   "id": "5825097351257604459",
+   "title": "✍️ Τα Μαθηματικά Υπήρχαν Πριν από Εμάς; Ή τα Δημιουργήσαμε Εμείς; ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/blog-post_52.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#84",
+   "id": "1061680511480602957",
+   "title": "Εθνικό Αρχείο Διδακτορικών Διατριβών στα Μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2014/02/blog-post_1306.html",
+   "labels": [
+    "Ιστοσελίδες",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#95",
+   "id": "4775003004693240128",
+   "title": "3DXM Virtual Math Museum: Εκεί όπου η Μαθηματική Φαντασία Συναντά την Τεχνολογία της Εικονικής Πραγματικότητας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/3dxm-virtual-math-museum.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma5#97",
+   "id": "1422551766342863184",
+   "title": "National Museum of Mathematics (MoMath) in New York City",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/national-museum-of-mathematics-momath.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#5",
+   "id": "6580620446323297196",
+   "title": "Ο μαθηματικός Θανάσης Φωκάς στην «Κ»: Το ασυνείδητο κατανοεί πιο πολλά από το συνειδητό",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/12/blog-post_0.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#9",
+   "id": "2876380555319575403",
+   "title": "📘 Μαθηματικά: Έμφυτη Γνώση και Εγκεφαλικές Απεικονίσεις",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/07/blog-post_4875.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#10",
+   "id": "3466966479858856429",
+   "title": "📘 Καθαρά Μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/09/blog-post.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#17",
+   "id": "6503536222359320407",
+   "title": "Paul Erdős - Ο μαθηματικός \"άστεγος\"",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/paul-erdos.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#18",
+   "id": "5487976588665270467",
+   "title": "H μεγαλύτερη απόδειξη στην ιστορία των Μαθηματικών. Καταλαμβάνει χώρο 200 terabytes",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/h-200-terabytes.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#21",
+   "id": "6974446240959809155",
+   "title": "Ο Ερημίτης των Μαθηματικών: Η Ιστορία του Γκριγκόρι Πέρελμαν",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/blog-post_50.html",
+   "labels": [
+    "Βραβεία Fields",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#23",
+   "id": "4503447142770011405",
+   "title": "Γκριγκόρι Πέρελμαν και η εικασία του Πουανκαρέ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2011/08/grigoriy-perelman-1966.html",
+   "labels": [
+    "Βραβεία Fields",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#25",
+   "id": "6495147440481536072",
+   "title": "O ανυπότακτος Πέρελμαν (ελληνικοί υπότιτλοι)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/07/o.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#27",
+   "id": "1437960157917443568",
+   "title": "Κάρεν Κέσκουλα Ούλενμπεκ (Βραβείο Abel 2019)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/abel-2019.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#29",
+   "id": "6469283141253867003",
+   "title": "Γιατί δεν υπάρχει Νόμπελ στα Μαθηματικά;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_223.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#42",
+   "id": "5116645041276555954",
+   "title": "AI Math Master – Ο Έξυπνος Συνεργάτης σας για κάθε Μαθηματική Πρόκληση 🧠✨",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/ai-math-master.html",
+   "labels": [
+    "Μαθηματικά",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ma6#49",
+   "id": "6255118066970354388",
+   "title": "📘 Το mentoring στα Μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/02/mentoring.html",
+   "labels": [
+    "Εκπαίδευση",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#54",
+   "id": "8692126711260431632",
+   "title": "University College Cork is the academic home of George Boole",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/university-college-cork-is-academic.html",
+   "labels": [
+    "Ιστοσελίδες",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#56",
+   "id": "8878646537674657280",
+   "title": "Ο μαθηματικός που με δύο αριθμούς και τρεις πράξεις επινόησε την «νοημοσύνη» των υπολογιστών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2017/09/blog-post_1.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#59",
+   "id": "5419719514489973197",
+   "title": "Η Μνήμη που Ξεπέρασε τα Όρια: Ένα Επεισόδιο από τη Ζωή του John von Neumann",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/john-von-neumann.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#61",
+   "id": "4341825167712146385",
+   "title": "Τα έργα του Βραχμαγκούπτα (598 – 670)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/598-670.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#68",
+   "id": "6034286091690880757",
+   "title": "📘 Ζenzizenzizenzic",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/enzizenzizenzic.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#69",
+   "id": "1475312751523592457",
+   "title": "Πώς δημιουργήθηκαν τυχαία τα σύμβολα συν (+) και πλην (-). Οι εξισώσεις τον 11ο αιώνα γράφονταν με λέξεις!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/11.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#70",
+   "id": "905645039659641616",
+   "title": "Πώς ένας Ιταλός λούστρος έλυνε μαθηματικές πράξεις σε ελάχιστα δευτερόλεπτα και άλλοι αγράμματοι αριθμομνήμονες που κατέπληξαν την επιστημονική κοινότητα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2018/04/blog-post_25.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#72",
+   "id": "2758360162343890635",
+   "title": "Το doodle της Google (4/11/13) αφιερωμένο στη Σακουντάλα Ντεβί",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/11/doodle-google-41113.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#76",
+   "id": "9025605191661042242",
+   "title": "Μέναιχμος, ο δάσκαλος των Μαθηματικών του Μεγάλου Αλεξάνδρου – Ευάγγελος Σπανδάγος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_432.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#84",
+   "id": "8977431881152536989",
+   "title": " Λέων ο Φιλόσοφος ή Μαθηματικός (790 - 869)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/790-869.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#86",
+   "id": "8919713580225556299",
+   "title": "Λέων ο Μαθηματικός: ο μεγαλύτερος επιστήμονας του Βυζαντίου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/blog-post_719.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#87",
+   "id": "3449579765190543528",
+   "title": "Gerolamo Cardano: Ο αιρετικός μαθηματικός της Αναγέννησης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/gerolamo-cardano.html",
+   "labels": [
+    "Άρθρα",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#90",
+   "id": "5876951569775421206",
+   "title": "Η νύχτα πριν από τη μονομαχία: Μαρτυρίες και λεπτομέρειες από την «μαθηματική διαθήκη» του Évariste Galois",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/evariste-galois.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#91",
+   "id": "5107764288074787312",
+   "title": "Ευάριστος Γκαλουά – Η ιστορία μιας αδικοχαμένης μεγαλοφυίας | Μέρος Α’",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_605.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#92",
+   "id": "6600040757295301621",
+   "title": "Η Τελευταία Νύχτα του Γκαλουά: Μια Μαθηματική Κληρονομιά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/blog-post_753.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#93",
+   "id": "3192694426535790230",
+   "title": "Εβαρίστ Γκαλουά: Το λαμπρό μυαλό που έπεσε στη σιωπή μόλις στα 20 του χρόνια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/20_31.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#95",
+   "id": "9206254944629218148",
+   "title": "Σαν σήμερα γεννήθηκε ο Γάλλος μαθηματικός Εβαρίστ Γκαλουά (1811 - 1832)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/10/1811-1832.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#96",
+   "id": "3211902479769451247",
+   "title": "ΧΡΙΣΤΟΣ ΠΑΠΑΚΥΡΙΑΚΟΠΟΥΛΟΣ - Ο σημαντικός ερευνητής της Γεωμετρικής Τοπολογίας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/08/blog-post_29.html",
+   "labels": [
+    "Μαθηματικά",
+    "Τοπολογία"
+   ]
+  },
+  {
+   "src": "ma6#97",
+   "id": "6276183936365224134",
+   "title": "Χρίστος Παπακυριακόπουλος: Ο «Πάπα» του Πρίνστον και η Εικασία του Πουανκαρέ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/07/blog-post_554.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#99",
+   "id": "8817890532081686748",
+   "title": "Ο «αδικημένος» κύριος Παπακυριακόπουλος: Το τεράστιο έργο του ιδιόρρυθμου Ελληνα μαθηματικού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2017/08/blog-post_19.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#100",
+   "id": "2691924584914752785",
+   "title": "Χρήστος Παπακυριακόπουλος (1914 – 1976)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/11/1914-1976.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#101",
+   "id": "4123052388581834157",
+   "title": "Στη μαθηματικό Ελένη Χατζηδημητρίου, το πρώτο πτυχίο με 10 στην ιστορία της Σχολής Θετικών Επιστημών του ΑΠΘ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/07/10.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  }
+ ],
+ "draft": [
+  {
+   "src": "ma6#24",
+   "why": "Ψευδής απόδοση στο New Yorker (φόβος απαγωγής του Πέρελμαν)",
+   "id": "5202798479963835599",
+   "title": "Sylvia Nasar: Ο Πέρελμαν φοβόταν για τη ζωή του – Ο πραγματικός λόγος που αρνήθηκε το βραβείο του εκατομμυρίου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/sylvia-nasar.html",
+   "labels": [
+    "Εικασία",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma6#52",
+   "why": "Το ενσωματωμένο εργαλείο strategy-map διδάσκει λανθασμένες προτάσεις",
+   "id": "8299892341562972954",
+   "title": "🎯 Νέο εργαλείο: Χάρτης Στρατηγικών για Μαθηματικά Προβλήματα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/12/blog-post_30.html",
+   "labels": [
+    "Εκπαίδευση",
+    "Μαθηματικά"
+   ]
+  }
+ ]
+}
