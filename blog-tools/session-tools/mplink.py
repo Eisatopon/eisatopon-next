@@ -8,13 +8,18 @@ for b in(1,2,3):
         for u in dict.fromkeys(re.findall(r'(?:href|<iframe[^>]*?src|<embed[^>]*?src|data)=["\']([^"\']+)',c)):
             u=html.unescape(u);u='https:'+u if u.startswith('//') else u
             if u.startswith('http') and not re.search('googleusercontent|bp.blogspot|eisatopon',u):W.setdefault(u,[]).append(f'mp{b}#{k}')
+import subprocess,hashlib,os
+os.makedirs(S+'q/mpl',exist_ok=True)
 def g(u):
-    try:
-        r=urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(u,safe=":/?&=%#,+~;@!$'()*"),headers={'User-Agent':'eisatopon-image-research/1.0'}),timeout=12);d=r.read(150000)
-        t=re.search(rb'<title[^>]*>(.*?)</title>',d,re.S|re.I)
-        return u,r.status,r.headers.get('content-type','')[:30],r.url,(html.unescape(t.group(1).decode('utf8','replace')).strip()[:90] if t else d[:8].decode('latin1'))
-    except Exception as e:return u,getattr(e,'code',0),'',getattr(e,'url','') or '',str(e)[:80]
-with T(32) as t:R=list(t.map(g,W))
+    f=S+'q/mpl/'+hashlib.md5(u.encode()).hexdigest()
+    if os.path.exists(f+'.json'):return json.load(open(f+'.json'))
+    q=urllib.parse.quote(u,safe=":/?&=%#,+~;@!$'()*")
+    o=subprocess.run(['curl','-sL','-m','10','--max-redirs','6','-r','0-200000','-A','eisatopon-image-research/1.0','-o',f,'-w','%{http_code}\t%{content_type}\t%{url_effective}\t%{exitcode}',q],capture_output=True,text=True).stdout.split('\t')
+    d=open(f,'rb').read() if os.path.exists(f) else b''
+    t=re.search(rb'<title[^>]*>(.*?)</title>',d,re.S|re.I);m=re.search(rb'og:title" content="([^"]*)',d)
+    h=(m or t);h=html.unescape(h.group(1).decode('utf8','replace')).strip()[:90] if h else d[:8].decode('latin1')
+    r=[u,int(o[0]),o[1][:30],o[2],h if o[3]=='0' or d else 'exit '+o[3]];json.dump(r,open(f+'.json','w'));return r
+with T(24) as t:R=list(t.map(g,W))
 json.dump([list(r)+[W[r[0]]] for r in R],open(S+'q/mplink.json','w'),ensure_ascii=False)
 from collections import Counter
 print(len(R),Counter((urllib.parse.urlparse(r[0]).netloc,r[1],r[4][:40]) for r in R).most_common(45))
