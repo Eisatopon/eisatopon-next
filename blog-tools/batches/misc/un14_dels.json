@@ -1,0 +1,1006 @@
+{
+ "delete": [
+  {
+   "src": "live",
+   "id": "3481376709627307933",
+   "title": "Hyperboloid of Revolution",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/hyperboloid-of-revolution.html",
+   "labels": [
+    "Γνωστές καμπύλες"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2615686584152423944",
+   "title": "Problem of the Week: Average speed",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/problem-of-week-average-speed.html",
+   "labels": [
+    "Problem of the week"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2631318687196119013",
+   "title": "Problem of the week: Saturn",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/problem-of-week-saturn.html",
+   "labels": [
+    "Problem of the week"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6572491055336077687",
+   "title": "39 - Βρες τον αριθμό <img src=\"https://pic.sopili.net/pub/emoji/noto-emoji/png/128/emoji_u2753.png\" width=20 height=20>",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/41.html",
+   "labels": [
+    "Αριθμογρίφοι"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "1921131808880011644",
+   "title": "Μετατοπίσεις παραβολής ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/blog-post_880.html",
+   "labels": [
+    "Β Λυκείου"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4308811223875695326",
+   "title": "Ολοκλήρωση κατά Riemann: Πώς υπολογίζουμε το εμβαδόν κάτω από μια καμπύλη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/riemann.html",
+   "labels": []
+  },
+  {
+   "src": "live",
+   "id": "9171073712608484183",
+   "title": "Μαθηματικά γραμματόσημα: Gottfried Wilhelm Leibniz (1646 – 1716)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/gottfried-wilhelm-leibniz-1646-1716.html",
+   "labels": [
+    "Μαθηματικά γραμματόσημα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5815926121367997039",
+   "title": "Μαθηματικά γραμματόσημα: Gottfried Wilhelm von Leibniz (1646-1716)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/09/gottfried-wilhelm-von-leibniz-1646-1716.html",
+   "labels": [
+    "Μαθηματικά γραμματόσημα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6585363642488171019",
+   "title": "Ολοκληρώθηκε με επιτυχία το 6ο Μαθηματικό Καλοκαιρινό Σχολείο στη Βέροια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/08/6_6302.html",
+   "labels": [
+    "Ελληνική Μαθηματική Εταιρεία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "9121878046316071919",
+   "title": "🦁 Η Μαθηματική Θεωρία του Κυνηγιού Λιονταριών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/09/blog-post_912.html",
+   "labels": [
+    "Χαριτωμένες Ιστορίες",
+    "Χιούμορ"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2071978907350096219",
+   "title": "🧠 Ο φοιτητής που έλυσε άλυτα προβλήματα επειδή δεν ήξερε ότι ήταν άλυτα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/08/blog-post_822.html",
+   "labels": [
+    "Άλυτα προβλήματα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7847889151801914893",
+   "title": "Κ. Δασκαλάκης (ΜΙΤ): Η τεχνητή νοημοσύνη είναι μια μεγάλη ευκαιρία, αλλά με πολλούς κινδύνους",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/04/blog-post_46.html",
+   "labels": [
+    "Διάφορα"
+   ]
+  },
+  {
+   "src": "un1#1",
+   "id": "1925361670110988346",
+   "title": "Hyperboloid of Revolution",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/hyperboloid-of-revolution.html",
+   "labels": []
+  },
+  {
+   "src": "un1#2",
+   "id": "5249972669336865053",
+   "title": "The Aizawa Attractor",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/the-aizawa-attractor.html",
+   "labels": []
+  },
+  {
+   "src": "un1#3",
+   "id": "8963542520361667828",
+   "title": "📘 Lorenz attractor",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/lorenz-attractor.html",
+   "labels": []
+  },
+  {
+   "src": "un1#5",
+   "id": "1214378699353783591",
+   "title": "📘 Can anyone help?",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/can-anyone-help.html",
+   "labels": []
+  },
+  {
+   "src": "un1#6",
+   "id": "7396765446418302434",
+   "title": "📘 Δυναμικό υπόρριζο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/blog-post_800.html",
+   "labels": []
+  },
+  {
+   "src": "un1#10",
+   "id": "6390044737403531075",
+   "title": "Κύριε, βρήκα ότι π =3 !",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/3_01668030947.html",
+   "labels": []
+  },
+  {
+   "src": "un1#11",
+   "id": "8001214346948467855",
+   "title": "Ν- οστός όρος πυραμιδικής ακολουθίας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_398.html",
+   "labels": []
+  },
+  {
+   "src": "un1#14",
+   "id": "2806277427122195360",
+   "title": "3000 Solved Problems in Calculus (pdf)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/01/3000-solved-problems-in-calculus-pdf.html",
+   "labels": []
+  },
+  {
+   "src": "un1#17",
+   "id": "6406054280710339641",
+   "title": "Calculus of Ramanujan’s Infinite Nested Radicals",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/calculus-of-ramanujans-infinite-nested.html",
+   "labels": []
+  },
+  {
+   "src": "un1#19",
+   "id": "484271442380209229",
+   "title": "📘 1729 - Αριθμός Ramanujan",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/04/1729-ramanujan.html",
+   "labels": []
+  },
+  {
+   "src": "un1#20",
+   "id": "4519436193280208983",
+   "title": "MATH LESSONS: Algebra For Beginners - Basic Introduction (233 video, playlist)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/math-lessons-algebra-for-beginners_22.html",
+   "labels": []
+  },
+  {
+   "src": "un1#30",
+   "id": "4038296407887234760",
+   "title": "[23] - Algebraic Inequalities for Contests",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/23-algebraic-inequalities-for-contests.html",
+   "labels": []
+  },
+  {
+   "src": "un1#31",
+   "id": "710648605382526846",
+   "title": "[3] - Algebraic Equations for Contests",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/10/3-algebraic-equations-for-contests.html",
+   "labels": []
+  },
+  {
+   "src": "un1#33",
+   "id": "5953061602966018940",
+   "title": "[7] - Algebraic Systems for Contests",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/6-algebraic-systems-for-contests_0714601229.html",
+   "labels": []
+  },
+  {
+   "src": "un1#34",
+   "id": "7156740133893543040",
+   "title": "Weitzenböck's Inequality",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/05/weitzenbocks-inequality.html",
+   "labels": []
+  },
+  {
+   "src": "un1#39",
+   "id": "522616934896626187",
+   "title": "International Kangaroo Math Contest - PAST PAPERS (2005 - 2022)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/05/international-kangaroo-math-contest.html",
+   "labels": []
+  },
+  {
+   "src": "un1#42",
+   "id": "273161906667103756",
+   "title": "Math Bitesize: Learn One Concept a Day | FRACTIONS ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/04/math-bitesize-learn-one-concept-day.html",
+   "labels": []
+  },
+  {
+   "src": "un1#44",
+   "id": "6647517113008335939",
+   "title": "📘 Math clips: Carry on Teacher (1959)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/06/math-clips-carry-on-teacher-1959.html",
+   "labels": []
+  },
+  {
+   "src": "un1#56",
+   "id": "721624562091684974",
+   "title": "📘 IMO 2024, Problem 6",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/10/imo-2024-problem-6.html",
+   "labels": []
+  },
+  {
+   "src": "un1#57",
+   "id": "5725366483242803473",
+   "title": "Norwegian MO 2024: Abelkonkurransen Finale",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/norwegian-mo-2024-abelkonkurransen.html",
+   "labels": []
+  },
+  {
+   "src": "un1#60",
+   "id": "7436587860573352941",
+   "title": "Problem of the Week: Average speed",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/problem-of-week-average-speed.html",
+   "labels": []
+  },
+  {
+   "src": "un1#61",
+   "id": "1847236270223616592",
+   "title": "📘 Problem of the Week - 2004 AMC 10A, Problem 25",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/11/problem-of-week-2004-amc-10a-problem-25.html",
+   "labels": []
+  },
+  {
+   "src": "un1#64",
+   "id": "8676964249650927106",
+   "title": "Problem of the week: Different digits",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/problem-of-week-different-digits.html",
+   "labels": []
+  },
+  {
+   "src": "un1#66",
+   "id": "8551203587626949549",
+   "title": "William Lowell Putnam Mathematics Competition - Archive",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/07/william-lowell-putnam-mathematics.html",
+   "labels": []
+  },
+  {
+   "src": "un1#67",
+   "id": "1229716703965291553",
+   "title": "Missouri State University's Problem Corner: Advanced Problem Archive",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/missouri-state-universitys-problem.html",
+   "labels": []
+  },
+  {
+   "src": "un1#70",
+   "id": "999287424066301062",
+   "title": "Crux Digital Archive - All issues 1975 - 2023 (pdf)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/crux-digital-archive-all-issues-1975.html",
+   "labels": []
+  },
+  {
+   "src": "un1#73",
+   "id": "1854852191050018839",
+   "title": "2025: It's a Mathematical Wonder !",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/2025-its-mathematical-wonder.html",
+   "labels": []
+  },
+  {
+   "src": "un1#81",
+   "id": "2255733393248979932",
+   "title": "📘 Greek National Olympiad 2010, Problem 3",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/greek-national-olympiad-2010-problem-3.html",
+   "labels": []
+  },
+  {
+   "src": "un1#82",
+   "id": "4697252372056025211",
+   "title": "Indian Regional and National Mathematical Olympiad (2000 - 2015)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/08/indian-regional-and-national.html",
+   "labels": []
+  },
+  {
+   "src": "un1#83",
+   "id": "7485923095564351863",
+   "title": "📘 Indian National Mathematical Olympiad 2015, Problem 6",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/indian-national-mathematical-olympiad.html",
+   "labels": []
+  },
+  {
+   "src": "un1#86",
+   "id": "1958335608776054834",
+   "title": "📘 International Mathematical Olympiad 2021 - Problem 2",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/international-mathematical-olympiad_01385326051.html",
+   "labels": []
+  },
+  {
+   "src": "un1#87",
+   "id": "8864064859705854649",
+   "title": "USA Mathematical Olympiad 2024",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/usa-mathematical-olympiad-2024.html",
+   "labels": []
+  },
+  {
+   "src": "un1#88",
+   "id": "7141044935757619860",
+   "title": "Mathematical Excalibur: Inequalities with Product Condition",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/mathematical-excalibur-inequalities.html",
+   "labels": []
+  },
+  {
+   "src": "un1#99",
+   "id": "837708710133929296",
+   "title": "The Gaussian Integral",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/12/the-gaussian-integral.html",
+   "labels": []
+  },
+  {
+   "src": "un2#2",
+   "id": "4716441846456724222",
+   "title": "📘 Beta Function",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/beta-function.html",
+   "labels": []
+  },
+  {
+   "src": "un2#3",
+   "id": "188604885592468319",
+   "title": "The Riemann Hypothesis",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/10/the-riemann-hypothesis.html",
+   "labels": []
+  },
+  {
+   "src": "un2#5",
+   "id": "7944790683326484951",
+   "title": "Riemann Zeta Function and Σ(n=1→∞) n",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/10/riemann-zeta-function-and-sumn1-infty-n.html",
+   "labels": []
+  },
+  {
+   "src": "un2#6",
+   "id": "2127600629490027717",
+   "title": "The Riemann Integral",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/12/the-riemann-integral.html",
+   "labels": []
+  },
+  {
+   "src": "un2#7",
+   "id": "8651867446097563048",
+   "title": "MIT University just released free online courses (No payment is required)  ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/mit-university-just-released-free.html",
+   "labels": []
+  },
+  {
+   "src": "un2#12",
+   "id": "1887388121899514488",
+   "title": "Spherical Cosine Rule ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/spherical-cosine-rule.html",
+   "labels": []
+  },
+  {
+   "src": "un2#14",
+   "id": "7863530838532915444",
+   "title": "Proof of AM ≥ GM using integration",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/proof-of-am-geq-gm-using-integration.html",
+   "labels": []
+  },
+  {
+   "src": "un2#26",
+   "id": "2918973590798445281",
+   "title": "Herman Minkowski: The man who is best known for his work on the theory of relativity",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/herman-minkowski-man-who-is-best-known.html",
+   "labels": []
+  },
+  {
+   "src": "un2#27",
+   "id": "7914406417665940997",
+   "title": "Scientist of the Day: Carl Friedrich Gauss",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/scientist-of-day-carl-friedrich-gauss.html",
+   "labels": []
+  },
+  {
+   "src": "un2#28",
+   "id": "7910664944040137503",
+   "title": "Carl Friedrich Gauss: The Prince of Mathematicians",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/carl-friedrich-gauss-prince-of.html",
+   "labels": []
+  },
+  {
+   "src": "un2#29",
+   "id": "8462734908567970344",
+   "title": "📘 Factorions: Are there any factorions other than those listed in the picture;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/factorions.html",
+   "labels": []
+  },
+  {
+   "src": "un2#31",
+   "id": "235025093692195796",
+   "title": "An irrational number power another irrational number can be rational!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/an-irrational-number-power-another.html",
+   "labels": []
+  },
+  {
+   "src": "un2#36",
+   "id": "4866091595039433756",
+   "title": "Σαν σήμερα, 26 Μαρτίου, γεννήθηκε ο Paul Erdős",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/26-paul-erdos.html",
+   "labels": []
+  },
+  {
+   "src": "un2#40",
+   "id": "2433722971729858015",
+   "title": " The List of Hilbert’s Twenty-Three Problems: Hilbert’s Sixth Problem",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/08/the-list-of-hilberts-twenty-three_25.html",
+   "labels": []
+  },
+  {
+   "src": "un2#43",
+   "id": "8103560110773608206",
+   "title": "These Are the 10 Hardest Math Problems Ever Solved",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/these-are-10-hardest-math-problems-ever.html",
+   "labels": []
+  },
+  {
+   "src": "un2#53",
+   "id": "8172208911529750949",
+   "title": "Sam Loyds Laundry Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-laundry-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#54",
+   "id": "3298255814328216313",
+   "title": "Sam Loyds Puzzling Scales",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-puzzling-scales.html",
+   "labels": []
+  },
+  {
+   "src": "un2#55",
+   "id": "4227756489616483557",
+   "title": "Sam Loyd's Boxer's Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-boxers-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#56",
+   "id": "6623491958083332268",
+   "title": "Sam Loyd's Juggler Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-juggler-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#57",
+   "id": "7015228901625880368",
+   "title": "Sam Loyd's Battle of Hastings Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-battle-of-hastings-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#58",
+   "id": "7604188835728264391",
+   "title": "Sam Loyd's Keys Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-keys-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#59",
+   "id": "2576958086234849409",
+   "title": "Sam Loyd's Banana Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-banana-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#60",
+   "id": "721972382823134189",
+   "title": "Sam Loyd's Engineer's Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-engineers-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#61",
+   "id": "7708873687758369313",
+   "title": "Sam Loyd's Archery Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-archery-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#63",
+   "id": "3066058391578025747",
+   "title": "Sam Loyd's Jack and Jill Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-jack-and-jill-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#64",
+   "id": "8706445711616159743",
+   "title": "Sam Loyd's Carrying Puzzle",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/sam-loyds-carrying-puzzle.html",
+   "labels": []
+  },
+  {
+   "src": "un2#65",
+   "id": "5439639719015677516",
+   "title": "Hair Counting Logic Puzzle – Maximum Population of Kargul’s Village",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/hair-counting-logic-puzzle-maximum.html",
+   "labels": []
+  },
+  {
+   "src": "un2#71",
+   "id": "4553894704216261333",
+   "title": "📘 The Pizza Theorem",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/02/the-pizza-theorem.html",
+   "labels": []
+  },
+  {
+   "src": "un2#74",
+   "id": "661069261185981733",
+   "title": "📘 Monsky's Theorem",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/05/monskys-theorem.html",
+   "labels": []
+  },
+  {
+   "src": "un2#75",
+   "id": "5742195300604147916",
+   "title": "Nicomachus's theorem",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/12/nicomachuss-theorem.html",
+   "labels": []
+  },
+  {
+   "src": "un2#77",
+   "id": "4910404626827448093",
+   "title": "Van Aubel's Theorem and some Generalizations",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/09/van-aubels-theorem-and-some.html",
+   "labels": []
+  },
+  {
+   "src": "un2#87",
+   "id": "646775647396018287",
+   "title": "Λημνίσκος Bernoulli (Lemniscate Bernoulli)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/bernoulli-lemniscate-bernoulli.html",
+   "labels": []
+  },
+  {
+   "src": "un2#92",
+   "id": "1979420376852581239",
+   "title": "The Beauty of Fourier",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/the-beauty-of-fourier.html",
+   "labels": []
+  },
+  {
+   "src": "un2#93",
+   "id": "5960001378449932151",
+   "title": "📘 Fourier Transform",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/09/fourier-transform.html",
+   "labels": []
+  },
+  {
+   "src": "un2#94",
+   "id": "2386953091065459233",
+   "title": "256th birthday to Joseph Fourier",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/256th-birthday-to-joseph-fourier.html",
+   "labels": []
+  },
+  {
+   "src": "un2#95",
+   "id": "324831328372679054",
+   "title": "Joseph Fourier: The Man and the Mathematician",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/joseph-fourier-man-and-mathematician.html",
+   "labels": []
+  },
+  {
+   "src": "un2#100",
+   "id": "6104237302526861238",
+   "title": "ΒΙΒΛΙΟ: MATHEMATICAL RECREATIONS (pdf)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/mathematical-recreations-pdf.html",
+   "labels": []
+  },
+  {
+   "src": "un3#5",
+   "id": "4697115405022323559",
+   "title": "ΒΙΒΛΙΟ: Functional Equations (Tutorial - Advanced) by Radovanovic (pdf)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/functional-equations-tutorial-advanced.html",
+   "labels": []
+  },
+  {
+   "src": "un3#7",
+   "id": "1905155608252767257",
+   "title": "ΒΙΒΛΙΟ: Geometric Inequalities [1969] (pdf)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/geometric-inequalities-1969-pdf.html",
+   "labels": []
+  },
+  {
+   "src": "un3#9",
+   "id": "8725898248259959421",
+   "title": "Παρατηρήσεις κ. Γιώργου Μπούκη με αφορμή την διάλεξη του κ. Μπόλη ''Μη τετριμμένες γενικεύσεις του Πυθαγορείου Θεωρήματος''",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/blog-post_49.html",
+   "labels": []
+  },
+  {
+   "src": "un3#16",
+   "id": "5639444185701991922",
+   "title": "Online Integral Calculator. Solve integrals with Wolfram|Alpha",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/online-integral-calculator-solve.html",
+   "labels": []
+  },
+  {
+   "src": "un3#21",
+   "id": "7347231352938488075",
+   "title": "Διαδικτυακή Διάλεξη με Θέμα: «Τα Στοιχεία (του Ευκλείδη): Κεντρική επιρροή στον Δυτικό πολιτισμό»",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2021/05/blog-post_17.html",
+   "labels": []
+  },
+  {
+   "src": "un3#32",
+   "id": "6876454752829621196",
+   "title": "📘 Measurement and Scale",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/03/measurement-and-scale.html",
+   "labels": []
+  },
+  {
+   "src": "un3#33",
+   "id": "6318028221692607687",
+   "title": "📘 Properties of Shape: Arches",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/03/properties-of-shape-arches.html",
+   "labels": []
+  },
+  {
+   "src": "un3#45",
+   "id": "6950588148461848830",
+   "title": "Το ολοκλήρωμα της ημέρας 19/8/2024",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/1982024.html",
+   "labels": []
+  },
+  {
+   "src": "un3#47",
+   "id": "4590921170659061188",
+   "title": "Το ολοκλήρωμα της ημέρας 9/5/2023",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/05/952023.html",
+   "labels": []
+  },
+  {
+   "src": "un3#48",
+   "id": "4385647395096423257",
+   "title": "Το ολοκλήρωμα της ημέρας 12/5/2023",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/05/1252023.html",
+   "labels": []
+  },
+  {
+   "src": "un3#51",
+   "id": "1184876729010731466",
+   "title": "Το ολοκλήρωμα της ημέρας 8/5/2023",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/05/852023.html",
+   "labels": []
+  },
+  {
+   "src": "un3#57",
+   "id": "6218160942542054564",
+   "title": "Το ολοκλήρωμα της ημέρας 25/10/2023",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/10/25102023.html",
+   "labels": []
+  },
+  {
+   "src": "un3#58",
+   "id": "6367432687752136269",
+   "title": "Το ολοκλήρωμα της ημέρας 3/11/2023",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/3112023.html",
+   "labels": []
+  },
+  {
+   "src": "un3#59",
+   "id": "1773375840999692951",
+   "title": "Το ολοκλήρωμα της ημέρας 14/7/2023",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/07/1472023.html",
+   "labels": []
+  },
+  {
+   "src": "un3#61",
+   "id": "3440885533773220924",
+   "title": "Το ολοκλήρωμα της ημέρας 15/11/2024",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/15112024.html",
+   "labels": []
+  },
+  {
+   "src": "un3#75",
+   "id": "8298718057943893083",
+   "title": "Ποιο είναι το παιδί  σε αυτή την παλιά φωτογραφία;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_699.html",
+   "labels": []
+  },
+  {
+   "src": "un3#80",
+   "id": "6634083510528949828",
+   "title": "📘 Choco Leibniz",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/05/choco-leibniz.html",
+   "labels": []
+  },
+  {
+   "src": "un3#85",
+   "id": "3746140913055149925",
+   "title": "Τα σύμβολα του Λογισμού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_584.html",
+   "labels": []
+  },
+  {
+   "src": "un3#87",
+   "id": "1460877028500221775",
+   "title": "Περιστροφή γραφήματος (για φίλους του απειροστικού Λογισμού)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/07/blog-post_5.html",
+   "labels": []
+  },
+  {
+   "src": "un3#93",
+   "id": "688298882652545406",
+   "title": "Ο Άλμπερτ Αϊνστάιν ως πρόσωπο του αιώνα στο εξώφυλλο του περιοδικού TIME, Δεκέμβριος 1999",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/time-1999.html",
+   "labels": []
+  },
+  {
+   "src": "un3#96",
+   "id": "5236942615076563389",
+   "title": "Μια Απόδειξη στα 20: Ο Dirichlet και το  𝑛 = 5 του Fermat",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/20-dirichlet-5-fermat.html",
+   "labels": []
+  },
+  {
+   "src": "un3#97",
+   "id": "3815166468290697362",
+   "title": "📌 Γεωμετρική Απόδειξη της Ιδιότητας του Φυσικού Λογαρίθμου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_535.html",
+   "labels": []
+  },
+  {
+   "src": "un4#11",
+   "id": "5658365881590892067",
+   "title": "Η χρυσή αναλογία είναι μια μαθηματική αναλογία που παρατηρείται συχνά στη φύση και την τέχνη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/blog-post_39.html",
+   "labels": []
+  },
+  {
+   "src": "un4#15",
+   "id": "6677736496137651113",
+   "title": "Ο Αρίσταρχος ο Σάμιος ανακάλυψε πρώτος ότι η Γη γυρίζει γύρω από τον Ήλιο ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/blog-post_508.html",
+   "labels": []
+  },
+  {
+   "src": "un4#17",
+   "id": "6266853293984392254",
+   "title": "🌕 Η Σελήνη, η Γη και οι Μυστηριώδεις Βρόχοι της Τροχιάς",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_737.html",
+   "labels": []
+  },
+  {
+   "src": "un4#23",
+   "id": "8712500570053686239",
+   "title": "Πόσο μπορεί να επηρεάσει το νόμισμα;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2017/02/blog-post.html",
+   "labels": []
+  },
+  {
+   "src": "un4#33",
+   "id": "1606391789522655837",
+   "title": "Οικογενειακό πάρτι",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/10/blog-post_9.html",
+   "labels": []
+  },
+  {
+   "src": "un4#36",
+   "id": "1022222418621685004",
+   "title": "Το παράδοξο των γενεθλίων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/blog-post_110.html",
+   "labels": []
+  },
+  {
+   "src": "un4#38",
+   "id": "910873023868239011",
+   "title": "Σωρός κουκουναριών ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/blog-post_794.html",
+   "labels": []
+  },
+  {
+   "src": "un4#49",
+   "id": "1318146379200355646",
+   "title": "📘 CTY GREECE ΕΞΕΤΑΣΕΙΣ 2016 - 2017",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/11/cty-greece-2016-17.html",
+   "labels": []
+  },
+  {
+   "src": "un4#59",
+   "id": "424949162418134262",
+   "title": "🧠 Ο… απρόσεκτος πατέρας της Κυβερνητικής: Norbert Wiener",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/norbert-wiener.html",
+   "labels": []
+  },
+  {
+   "src": "un4#63",
+   "id": "24040821009783073",
+   "title": "📘 Πυθαγόρας - Η Σχολή των Αθηνών: Λεπτομέρεια από το έργο του Raffaello Sanzio (1511)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/11/blog-post_231.html",
+   "labels": []
+  },
+  {
+   "src": "un4#70",
+   "id": "4384732358892845953",
+   "title": "📘 Επτά θερμοκρασίες",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/10/blog-post_66.html",
+   "labels": []
+  },
+  {
+   "src": "un4#72",
+   "id": "4302550310353331654",
+   "title": "Η Εκθετική Δύναμη της Υπομονής: Ένα Μαθηματικό Μάθημα Ζωής",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/blog-post_696.html",
+   "labels": []
+  },
+  {
+   "src": "un4#75",
+   "id": "529271605246860816",
+   "title": "📘 Φυσική τριάδα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/02/blog-post_15.html",
+   "labels": []
+  },
+  {
+   "src": "un4#79",
+   "id": "3470904910200873579",
+   "title": "Η Ιστορία του George Dantzig: Ο Φοιτητής που Έλυσε τα Άλυτα και Δημιούργησε τη Μέθοδο Simplex",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/george-dantzig-simplex.html",
+   "labels": []
+  },
+  {
+   "src": "un4#88",
+   "id": "8545018594432227505",
+   "title": "📘 Σχέση των Μαθηματικών με την Τέχνη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/12/blog-post_3955.html",
+   "labels": []
+  },
+  {
+   "src": "un4#100",
+   "id": "6959042789244472810",
+   "title": "Εισηγήσεις του Νίκου Ιωσηφίδη σε Μαθηματικές ημερίδες και συνέδρια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/04/blog-post_50.html",
+   "labels": []
+  }
+ ],
+ "draft": [
+  {
+   "src": "un4#92",
+   "why": "Φωτογραφικό κουίζ χωρίς απάντηση και χωρίς πηγή",
+   "id": "6102238841124604376",
+   "title": "Μαθηματικοί σε Πίνακες: Ιστορικές Μορφές σε Καλλιτεχνική Αναπαράσταση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_92.html",
+   "labels": []
+  }
+ ]
+}
