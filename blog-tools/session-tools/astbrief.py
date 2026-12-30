@@ -1,0 +1,21 @@
+"""astbrief.py: οδηγίες για τις παρτίδες ast1–ast3 (ετικέτα «Αστρονομία»)."""
+import re
+S='/tmp/claude-0/s/436192197584/scratchpad/';t=open(S+'sk1_brief.md').read()
+i=t.index('CHESS POSTS (label');j=t.index('PROBLEMS, EXERCISES, RIDDLES')
+new='''ASTRONOMY POSTS (label «Αστρονομία»; the posts already have their label: no «## LABELS» section). Mostly 2024–2026: short texts with one picture, NASA pictures of the day, copied social-media claims, AI-assisted articles, bare pictures/GIFs/videos, Space Math problems.
+0. LINKS: S/q/astlink.json (S = the scratch dir) = [url, status, content type, final url, title or first bytes, posts]; while the check runs, single results are in S/q/astl/*.json. spacemath.gsfc.nasa.gov has no DNS tonight: «## HOLD <index>» for the link; the post itself: if the problem is readable in the picture or text, type it in Greek and solve it (then the post stands without the link; keep the link text as a source «Space Math @ NASA» without href only if the problem is fully typed).
+1. NUMBERS: distances, diameters, masses, temperatures, speeds, ages, counts of moons, records: check EVERY one against NASA/JPL (science.nasa.gov, ssd.jpl.nasa.gov, nssdc.gsfc.nasa.gov planetary fact sheets, exoplanetarchive.ipac.caltech.edu), ESA, ESO, IAU or the cited paper. Number of moons and records are time-dependent (state the date; look up the current value in December 2026). Units and scientific notation in LaTeX; thousands with a Greek point or thin space, decimals with a comma. Recompute every travel time, scale comparison, light time, gravity value.
+2. PICTURES: look at every one. Say what the picture really is: photograph (instrument, date, credit), composite, simulation, artist's impression, AI-made picture. A post that presents an artist's impression, a simulation, a wrong or edited picture as a photograph → correct the text and title. Search the original (images.nasa.gov, apod.nasa.gov, esa.int, eso.org, commons.wikimedia.org) and give the credit line («Εικόνα: NASA/JPL-Caltech») only when found. AI-made diagrams with wrong labels, wrong planet order, wrong number of moons, garbled letters → «## IMG <index>» and either remove it by an edit or, if the post is only this picture, DRAFT. A «portrait» of a historical person made by AI must be said to be such or removed.
+3. Social-media claims («η NASA ανακοίνωσε …», «επιστήμονες του Oxford …»): find the paper or the press release; false or not traceable → correct, soften or DRAFT.
+4. Bare pictures/GIFs/videos without text: 40–100 Greek words with checked facts on what is seen. GIF files «ssstwitter….gif» that give 404 (list: S/q/astimgbad.json, also try the original address once): the post without other substance → «## DEADLINK <index>»; with a good text of its own → remove the dead picture by an edit and keep. Animated files that work are in S/ast<b>i too (some as .gif).
+5. Past events (eclipses, solstices, conjunctions, launches, «σαν σήμερα», «απόψε»): past tense with the full date; check times and places (NASA eclipse pages, timeanddate, USNO); keep if it has lasting content, a pure announcement that has passed → DEADLINK «πέρασε».
+6. History of astronomy (Αρίσταρχος, Εύδοξος, Γαλιλαίος, Κέπλερ, al-Biruni …): sources as in the ARTICLES section; quotations traced or marked «αποδίδεται».
+7. TITLES: what is seen or explained, with the names people search for: «Ιώ: Το ηφαίστειο Loki όπως το φωτογράφισε το Juno». No emoji, no hype, no «σαν σήμερα» without the date.
+8. DUPLICATES: same picture or the same fact told twice (planet sizes, distances, speed of light, black holes …) → keep the better. Append every decision at once to S/ast_dup.txt («delete<TAB>keep<TAB>reason») and read this file before you decide; compare also with the whole blog (all9.json).
+
+'''
+t=t[:i]+new+t[j:];t=re.sub(r'\nLIVENESS LIST[^\n]*','',t)
+for b,n in((1,60),(2,61),(3,61)):
+    x=t.replace('sk1',f'ast{b}').replace('sk_index','ast_index').replace('all6.json','all9.json').replace('«Σκάκι»','«Αστρονομία»')
+    x=re.sub(r'batch ast\d: \d+ posts',f'batch ast{b}: {n} posts',x).replace('lists all 260 posts','lists all 182 posts').replace('all 31,176 live posts, 30 Dec evening','all 31,093 live posts, 30 Dec night')
+    open(S+f'ast{b}_brief.md','w').write(x);open(S+f'zbast{b}.sh','w').write(open(S+'zbsk1.sh').read().replace('sk1',f'ast{b}'))
