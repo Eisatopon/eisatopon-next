@@ -1,0 +1,570 @@
+{
+ "delete": [
+  {
+   "src": "live",
+   "id": "3764318828003734380",
+   "title": " Πάπας Σιλβέστρος Β' (946-1003): Ένας Πάπας με Μαθηματικό Μυαλό",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/946-1003.html",
+   "labels": [
+    "Ιστορικά στοιχεία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "1726414059046960191",
+   "title": "Νιλς Χένρικ Άμπελ: Μια Σύντομη Ζωή γεμάτη Μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/blog-post_12.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2354208346764974331",
+   "title": "Γνωρίζουν μαθηματικά οι μέλισσες;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/03/blog-post_85.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6045089997709551390",
+   "title": "Τα μαθηματικά πριν από τον ύπνο μπορούν να βελτιώσουν τη μνήμη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/blog-post_441.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2071067001222274112",
+   "title": "Κοραλλιογενείς ύφαλοι και υπερβολική γεωμετρία: Μια συνάντηση φύσης και μαθηματικών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/blog-post_54.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Γεωμετρία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4435232954020511343",
+   "title": "29 Μαΐου 1919: Η Έκλειψη που Επιβεβαίωσε τον Αϊνστάιν και Άλλαξε την Επιστήμη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/29-1919.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4070479300298183634",
+   "title": "Τι είναι η βαρύτητα; Από τον Νεύτωνα μέχρι τον Αϊνστάιν, η μαθηματική περιγραφή της πιο μυστηριώδους δύναμης του σύμπαντος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/04/blog-post_24.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Φυσική",
+    "Isaac Newton"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2828761122476212923",
+   "title": "Ήταν το έργο του Αϊνστάιν δικό του;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/blog-post_489.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8792107242797081700",
+   "title": "Oppenheimer, Dirac, Pais – A Legendary 1947 Meeting at the Institute for Advanced Study",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/oppenheimer-dirac-pais-legendary-1947.html",
+   "labels": [
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7209004350532214976",
+   "title": "🕐 Τι Είναι Ένα Αττοδευτερόλεπτο; Η Πιο Μικρή Μονάδα Χρόνου που Μπορείς να Φανταστείς",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_629.html",
+   "labels": [
+    "Διάφορα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7663656939113890307",
+   "title": "Αττοδευτερόλεπτο (attosecond)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/attosecond.html",
+   "labels": [
+    "Προβλήματα Φυσικής"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6878966641016025234",
+   "title": "Το Κβαντικό Κενό: Όταν το «Τίποτα» Είναι Πλήρες Ενέργειας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/blog-post_544.html",
+   "labels": [
+    "Αστρονομία",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2888109782539426283",
+   "title": "🌌 Το Κενό που δεν είναι Κενό!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/blog-post_248.html",
+   "labels": [
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4277631924858286465",
+   "title": "📘 Lombard Street !",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/12/lombard-street.html",
+   "labels": [
+    "Διάφορα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6435758427714218697",
+   "title": "Οι Ισημερίες και τα Ηλιοστάσια: Το Φυσικό Ρολόι της Γης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/blog-post_220.html",
+   "labels": [
+    "Αστρονομία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "3270376990543013077",
+   "title": "Πώς ο Ερατοσθένης υπολόγισε την περιφέρεια της Γης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/12/blog-post_5097.html",
+   "labels": [
+    "Ερατοσθένης",
+    "Τριγωνομετρία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8581843568875442627",
+   "title": "🌞 Αναξαγόρας και ο Πύρινος Ήλιος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/blog-post_614.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "ar5#14",
+   "id": "6144658549091993569",
+   "title": "Σρινιβάσα Ραμανούτζαν: Ο αυτοδίδακτος ιδιοφυής Ινδός που άλλαξε για πάντα τα μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/blog-post_787.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Ραμανουτζάν"
+   ]
+  },
+  {
+   "src": "ar5#16",
+   "id": "3953283676560320856",
+   "title": " Νιλς Άμπελ: Ο Ιδιοφυής Μαθηματικός που Έγραψε Ιστορία ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_508.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ar5#17",
+   "id": "5221186783519413068",
+   "title": "Grigori Perelman: A Quiet Genius, Personal Choices, and True Stories Behind a Mathematical Breakthrough",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/12/grigori-perelman-quiet-genius-personal.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Διάσημοι Μαθηματικοί",
+    "Ιστορικά στοιχεία"
+   ]
+  },
+  {
+   "src": "ar5#18",
+   "id": "4771704153806666588",
+   "title": "Carl Friedrich Gauss: Childhood, Personality, and True Stories from the Life of a Mathematical Genius",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/12/carl-friedrich-gauss-childhood.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Διάσημοι Μαθηματικοί",
+    "Gauss"
+   ]
+  },
+  {
+   "src": "ar5#19",
+   "id": "4113250775895768505",
+   "title": "Gottfried Wilhelm Leibniz: Dates, Places, and the Life of a Universal Mind",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/12/gottfried-wilhelm-leibniz-dates-places.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Διάσημοι Μαθηματικοί"
+   ]
+  },
+  {
+   "src": "ar5#20",
+   "id": "6158801517950503391",
+   "title": "Évariste Galois: Ο Έφηβος που Άλλαξε τα Μαθηματικά για Πάντα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/02/evariste-galois.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar5#21",
+   "id": "6060101577242997964",
+   "title": "Évariste Galois: Dates, Places, and the True Story of a Short and Revolutionary Life",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/12/evariste-galois-dates-places-and-true.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Διάσημοι Μαθηματικοί"
+   ]
+  },
+  {
+   "src": "ar5#26",
+   "id": "4015429811760298987",
+   "title": "🧠 Η Ιδιοφυΐα του Gauss: Όταν η Ανθρωπολογία των Μαθηματικών Συναντά την Τεχνητή Νοημοσύνη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/gauss_0980060342.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Τεχνητή νοημοσύνη",
+    "Gauss"
+   ]
+  },
+  {
+   "src": "ar5#29",
+   "id": "3771684865881340239",
+   "title": "Pierre de Fermat – Το Διάσημο Περιθώριο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/pierre-de-fermat.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Fermat"
+   ]
+  },
+  {
+   "src": "ar5#31",
+   "id": "5563640430061361904",
+   "title": "René Descartes και η σπασμένη λάμπα — Πώς ένα παιδικό περιστατικό οδήγησε στη γέννηση της Αναλυτικής Γεωμετρίας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/rene-descartes.html",
+   "labels": [
+    "Αναλυτική Γεωμετρία",
+    "Άρθρα Eisatopon",
+    "René Descartes"
+   ]
+  },
+  {
+   "src": "ar5#35",
+   "id": "9073901074587190337",
+   "title": "1638: Ο Ντεκάρτ Προκαλεί τον Φερμά – Η Επιστολή που Δοκίμασε τον Λογισμό",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/1638.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "René Descartes"
+   ]
+  },
+  {
+   "src": "ar5#39",
+   "id": "4068968877865937021",
+   "title": "Η \"Στήλη Ροζέττα\" των Μαθηματικών ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/blog-post_682.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar5#52",
+   "id": "118217338282199617",
+   "title": "Γιατί το Φτερούγισμα μιας Πεταλούδας Μπορεί να Προκαλέσει Τυφώνα: Μικρές Αλλαγές που Διαμορφώνουν τον Κόσμο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_920.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar5#53",
+   "id": "6602332514477226524",
+   "title": "🦋 Φαινόμενο της Πεταλούδας: Το μικρό λάθος του Edward Lorenz που γέννησε τη Θεωρία του Χάους",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/10/edward-lorenz.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar5#63",
+   "id": "345450991205194001",
+   "title": "Η πρόγνωση καιρού που κέρδισε τον Δεύτερο Παγκόσμιο Πόλεμο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/blog-post_1665.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar5#69",
+   "id": "4263122487209984922",
+   "title": "Πρόβλεψη Καιρού: Ο Ρόλος των Μαθηματικών, των Υπολογιστών και του Χάους",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/blog-post_850.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ar5#77",
+   "id": "4774849949922682947",
+   "title": "Οι Κύκλοι του Milankovitch – Η Μαθηματική Εξήγηση των Παγετώνων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/04/milankovitch.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar5#79",
+   "id": "7333656572679335285",
+   "title": " Κύκλοι Milankovitch: Η Επίδραση της Τροχιάς της Γης στο Κλίμα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/milankovitch.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Αστρονομία"
+   ]
+  },
+  {
+   "src": "ar6#9",
+   "id": "6297478464775735628",
+   "title": "Ο αριθμός e – από τον τόκο στις εκθετικές διαδικασίες",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/02/e.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "αριθμός e"
+   ]
+  },
+  {
+   "src": "ar6#10",
+   "id": "8021919636375876226",
+   "title": "Ορίζοντας τον αριθμό e και τη «φυσικότητά» του — Ο πιο φυσικός αριθμός των μαθηματικών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/e_21.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Λογάριθμοι"
+   ]
+  },
+  {
+   "src": "ar6#11",
+   "id": "8951574938579413513",
+   "title": "Ο Αριθμός e: Ο Κρυφός Πυλώνας των Μαθηματικών 📈",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/e.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "αριθμός e"
+   ]
+  },
+  {
+   "src": "ar6#16",
+   "id": "3909212352509331721",
+   "title": "Η Ισοδυναμία Μάζας – Ενέργειας και η Υπολογιστική Δύναμη της Τεχνητής Νοημοσύνης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/blog-post_9.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "ar6#22",
+   "id": "8371194642626674071",
+   "title": "Johannes Kepler: Ο αστρονόμος που έσωσε τη μητέρα του και άλλαξε για πάντα την επιστήμη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/johannes-kepler.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Αστρονομία"
+   ]
+  },
+  {
+   "src": "ar6#28",
+   "id": "7693979807292975740",
+   "title": "Η Έκλειψη του 1919 και η Ανατροπή της Νευτώνειας Κοσμολογίας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/11/1919.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Άρθρα Eisatopon",
+    "Αστρονομία",
+    "Isaac Newton"
+   ]
+  },
+  {
+   "src": "ar6#33",
+   "id": "8169760345670139811",
+   "title": "Αν το Σύμπαν διαστέλλεται, σε τι διαστέλλεται;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/blog-post_81.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Αστρονομία"
+   ]
+  },
+  {
+   "src": "ar6#49",
+   "id": "3842881398975420864",
+   "title": "Η Εξίσωση που Άλλαξε τη Φυσική: Ο Paul Dirac και η Αντιύλη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/03/paul-dirac.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "ar6#52",
+   "id": "6825691970195964168",
+   "title": "Η Σιωπηλή Επανάσταση: Πώς ο Max Planck Άλλαξε για Πάντα τη Φυσική",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/max-planck.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "ar6#59",
+   "id": "3811394210547746340",
+   "title": "Τα Μαθηματικά της Κβαντικής Φυσικής: Η Αρχή της Αβεβαιότητας και οι Επανάστασεις στην Κατανόηση του Σύμπαντος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/blog-post_561.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  },
+  {
+   "src": "ar6#67",
+   "id": "772553540282654123",
+   "title": "Origami και Φυσική Σωματιδίων: Το Amplituhedron και το Μυστήριο του Σύμπαντος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/origami-amplituhedron.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Αστρονομία",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "ar6#70",
+   "id": "1666381201301598548",
+   "title": " Galton Board – Πώς η Τυχαιότητα Δημιουργεί την Κανονική Κατανομή",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/02/galton-board.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Στατιστική"
+   ]
+  },
+  {
+   "src": "ar6#81",
+   "id": "602566243291327683",
+   "title": "Χαρτογραφώντας τη Γη: Πώς τα Μαθηματικά Μεταμορφώνουν τη Σφαίρα σε Επίπεδο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/blog-post_798.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  }
+ ],
+ "draft": [
+  {
+   "src": "ar5#8",
+   "why": "Πρόσωπο που δεν εντοπίζεται σε καμία πηγή (Κυριάκος Νεάρχου)",
+   "id": "7621611757681060340",
+   "title": "Σπουδαίοι Έλληνες Μαθηματικοί του 20ού Αιώνα: Κυριάκος Νεάρχου (1901–1972)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/20-19011972.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ar5#58",
+   "why": "Ψευδής βασικός ισχυρισμός για τα μαθηματικά της ΤΝ",
+   "id": "3592705895809149005",
+   "title": "Πώς τα Λάθος Μαθηματικά Περιορίζουν την AI — και η Λύση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/ai_0781134735.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Μαθηματικά",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "ar6#54",
+   "why": "Ψευδής βασικός ισχυρισμός: «η ένωση βαρύτητας και κβαντικής θεωρίας έχει ήδη γίνει»",
+   "id": "7001953995551707565",
+   "title": "Η Εξίσωση Σρέντινγκερ–Νεύτωνα: Μια Αναζήτηση για κάτι που Ίσως Δεν Υπάρχει",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/blog-post_06.html",
+   "labels": [
+    "Άρθρα Eisatopon",
+    "Φυσική",
+    "Isaac Newton"
+   ]
+  },
+  {
+   "src": "ar6#96",
+   "why": "Ατεκμηρίωτοι ισχυρισμοί και ανεύρετη δήλωση για υπαρκτό πρόσωπο",
+   "id": "1116158304310448591",
+   "title": "Ο Νόβακ Τζόκοβιτς και τα Μαθηματικά του Τένις: Η Επιστήμη πίσω από την Ακρίβεια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/blog-post_717.html",
+   "labels": [
+    "Άρθρα Eisatopon"
+   ]
+  }
+ ]
+}
