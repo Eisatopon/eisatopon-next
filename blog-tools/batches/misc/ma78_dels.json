@@ -1,0 +1,571 @@
+{
+ "delete": [
+  {
+   "src": "live",
+   "id": "5767822740655345478",
+   "title": "➗ 0,999... = 1: Δεν Είναι Κόλπο, Είναι Γεγονός!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/08/0999-1.html",
+   "labels": [
+    "Παράξενα Μαθηματικά"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2087562481924663317",
+   "title": "Χιούμορ με μαθηματική ακρίβεια",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/07/blog-post_896.html",
+   "labels": [
+    "Χιούμορ"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4926532629057928439",
+   "title": "196884 = 196883 + 1 | Το Παράδοξο που Οδήγησε στο Monstrous Moonshine",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/02/196884-196883-1-monstrous-moonshine.html",
+   "labels": [
+    "Παράξενα Μαθηματικά"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4988811731037557915",
+   "title": "O Landau και οι πινακίδες κυκλοφορίας αυτοκινήτων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/o-landau.html",
+   "labels": []
+  },
+  {
+   "src": "live",
+   "id": "8871476848261282424",
+   "title": "Άλαν Τούρινγκ: Η Ιδιοφυΐα που Διαμόρφωσε την Ψηφιακή Εποχή",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_134.html",
+   "labels": []
+  },
+  {
+   "src": "live",
+   "id": "4361064895132001144",
+   "title": "Σοφία Κοβαλέφσκαγια (1850–1891): Η πρώτη γυναίκα διδάκτωρ στα μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/18501891.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7159449371294347860",
+   "title": "Τέρενς Τάο - το παιδί θαύμα: Γεννήθηκε το 1975 στην Αυστραλία",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2011/01/blog-post_8605.html",
+   "labels": [
+    "Βραβεία Fields",
+    "Μαθηματικές Ολυμπιάδες"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2732720779107603732",
+   "title": "Ada Lovelace: Το Πρώτο Πρόγραμμα Υπολογιστή στην Ιστορία",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/08/ada-lovelace_0229926165.html",
+   "labels": [
+    "Επιστήμη"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6544975372331826344",
+   "title": "📘 Εικασία Toeplitz: Κάθε απλή κλειστή καμπύλη στο επίπεδο περιέχει τις κορυφές ενός τετραγώνου;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/11/toeplitz.html",
+   "labels": [
+    "Εικασία"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2098315555800398320",
+   "title": "🕵️ Ο Μαθηματικός που Συνελήφθη ως Γερμανός Κατάσκοπος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/08/blog-post_213.html",
+   "labels": [
+    "Χαριτωμένες Ιστορίες"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5633316752987773708",
+   "title": "Ο μαθηματικός «βανδαλισμός» που άλλαξε τη Γεωμετρία: Τα τετραδόνια του Hamilton",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/08/blog-post_846.html",
+   "labels": [
+    "Γεωμετρία",
+    "Μιγαδικοί αριθμοί"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6171060925665295837",
+   "title": "The Night Newton Solved the Brachistochrone — Η πρόκληση του Bernoulli που λύθηκε σε μία νύχτα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/the-night-newton-solved-brachistochrone.html",
+   "labels": [
+    "Γνωρίζετε ότι",
+    "Bernoulli",
+    "Isaac Newton"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6722632150720619331",
+   "title": "Newton Solved the Brachistochrone Overnight (1697) — A Legendary Moment in Math History",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/01/newton-solved-brachistochrone-overnight.html",
+   "labels": [
+    "Γνωστές καμπύλες",
+    "Bernoulli",
+    "Isaac Newton"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "111079303584090567",
+   "title": "📘 Η συντριπτική υπεροχή του Λάμπνιτς επί του Νεύτωνα: Ποιός ήταν ο Λάιμπνιτς;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/07/blog-post_437.html",
+   "labels": [
+    "Isaac Newton"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5921529429439792672",
+   "title": "David Hilbert: The Architect of Modern Mathematics",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/david-hilbert-architect-of-modern.html",
+   "labels": [
+    "David Hilbert"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2981848955682218874",
+   "title": "Karl Weierstrass (1815–1897): Ο Πατέρας της Σύγχρονης Ανάλυσης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/karl-weierstrass-18151897.html",
+   "labels": [
+    "Ανάλυση"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8546325394823703305",
+   "title": "Ο αλγόριθμος του Dijkstra ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/dijkstra.html",
+   "labels": [
+    "Διάφορα"
+   ]
+  },
+  {
+   "src": "ma7#6",
+   "id": "5254290988349593809",
+   "title": "📘 Υποτροφία για Σπουδές στα Μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/03/blog-post_9963.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#7",
+   "id": "6944250231473462273",
+   "title": "Ο κορυφαίος Έλληνας μαθηματικός που έγραψε για την κβαντομηχανική, ίδρυσε σχολές, δίδαξε σε 3 ηπείρους",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/05/3.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#13",
+   "id": "7426721167908085183",
+   "title": "Ο άνθρωπος που νίκησε τον Χίτλερ με τα μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/12/blog-post_8.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#15",
+   "id": "7192658136379419953",
+   "title": "Μια 37χρονη Ιρανή η πρώτη γυναίκα στον κόσμο που λαμβάνει το «Νομπέλ» των Μαθηματικών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2014/08/37.html",
+   "labels": [
+    "Βραβεία Fields",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#17",
+   "id": "4238499463824865276",
+   "title": "Maria Gaetana Agnesi: Η πρώτη γυναίκα που συνέγραψε ένα εγχειρίδιο μαθηματικών και η πρώτη γυναίκα καθηγήτρια μαθηματικών σε πανεπιστήμιο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/maria-gaetana-agnesi.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#39",
+   "id": "276090369168091455",
+   "title": "📘 Voronoi Diagrams",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/09/voronoi-diagrams.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#40",
+   "id": "4352683335949805246",
+   "title": "Τρεις Αριθμοί, Ένα Σημείο -- Οι Καρτεσιανές Συντεταγμένες στον Χώρο",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/07/blog-post_23.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#52",
+   "id": "5380418408016515317",
+   "title": "📘 10o Διήμερο Διαλόγου για τη Διδασκαλία των Μαθηματικών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/02/10o.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#59",
+   "id": "5839697321348422942",
+   "title": "Η Δύναμη του Εις Άτοπον",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/blog-post_12.html",
+   "labels": [
+    "Μαθηματικά",
+    "G. H.Hardy"
+   ]
+  },
+  {
+   "src": "ma7#62",
+   "id": "2237588722137375034",
+   "title": "Άσκηση vs Πρόβλημα: Μια Μαθηματική Διάκριση",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/vs_24.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#64",
+   "id": "1536598522253444562",
+   "title": "Στάδια επίλυσης ενός μαθηματικού προβλήματος",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/09/blog-post_76.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#73",
+   "id": "4006887657231254262",
+   "title": "Γιατί το 1+1=2 δεν είναι τόσο απλό όσο νομίζεις",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/112.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#79",
+   "id": "2761384066228615308",
+   "title": "Κλάσματα μέσα σε κλάσματα: Η ομορφιά των συνεχών κλασμάτων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/blog-post_315.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#80",
+   "id": "1600534939273903273",
+   "title": "30 Έννοιες που Μπερδεύουν Μαθητές και Δασκάλους (1/30)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/30-130.html",
+   "labels": [
+    "Αριθμητική",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#86",
+   "id": "2344690768030155483",
+   "title": "Τι είναι αξίωμα στα Μαθηματικά;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/12/blog-post_12.html",
+   "labels": [
+    "Μαθηματικά",
+    "Μαθηματική λογική"
+   ]
+  },
+  {
+   "src": "ma7#92",
+   "id": "6198584950815290560",
+   "title": "Παραδείγματα και Αντιπαραδείγματα στα Μαθηματικά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2011/07/blog-post_4672.html",
+   "labels": [
+    "Εκπαίδευση",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#93",
+   "id": "8631993835552567221",
+   "title": "Ο Μαθηματικός που Άφησε το Σημάδι του: Pierre de Fermat",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/pierre-de-fermat.html",
+   "labels": [
+    "Μαθηματικά",
+    "Fermat"
+   ]
+  },
+  {
+   "src": "ma7#96",
+   "id": "2832145112396495801",
+   "title": "Fields Medal 2022: Στην Ουκρανή μαθηματικό Maryna Viazovska",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/02/fields-medal-2022-maryna-viazovska.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma7#100",
+   "id": "8140351815507678997",
+   "title": "👾 196884 = 196883 + 1 — Η απίστευτη ιστορία του Monstrous Moonshine",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/09/196884-196883-1-monstrous-moonshine_0345267546.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#6",
+   "id": "7577624594419823595",
+   "title": "Τα Μαθηματικά στη Ζωή: Από τις Βάσεις στον Λογισμό και την Εφαρμογή",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/03/blog-post_83.html",
+   "labels": [
+    "Εκπαίδευση",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#11",
+   "id": "1219121567708676400",
+   "title": "Ορισμοί των Μαθηματικών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/09/blog-post_24.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Μαθηματικά",
+    "David Hilbert"
+   ]
+  },
+  {
+   "src": "ma8#13",
+   "id": "659615598028975036",
+   "title": "David Hilbert και η Θεμελίωση των Μαθηματικών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/07/david-hilbert.html",
+   "labels": [
+    "Μαθηματικά",
+    "David Hilbert"
+   ]
+  },
+  {
+   "src": "ma8#26",
+   "id": "3702741524705799000",
+   "title": "Τι σημαίνει η λέξη «μαθηματικά»;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/09/blog-post_73.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#31",
+   "id": "5940992994594218968",
+   "title": "Τήνος – «Γεωμετρία και μαθηματικά στη μαρμαροτεχνία»",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/10/blog-post_86.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#33",
+   "id": "1029950191538948682",
+   "title": "📘 2ο Θερινό Σχολείο Θεωρίας Τελεστών, Καρλόβασι 23 - 28 Ιουλίου 2012",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/06/2-23-28-2012.html",
+   "labels": [
+    "Μαθηματικά",
+    "Πανεπιστήμιο"
+   ]
+  },
+  {
+   "src": "ma8#37",
+   "id": "2489854796727912628",
+   "title": "Φεστιβάλ Μουσικής και Μαθηματικών «Festum π» 2023",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/06/festum-2023.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#43",
+   "id": "5393391018034597410",
+   "title": "Τα Μαθηματικά «αλλιώς»: Ο εναλλακτικός τρόπος διδασκαλίας τους στα σχολεία, με αναπάντεχα υλικά (video)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2022/12/video.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#52",
+   "id": "7081198495527528379",
+   "title": "Έχετε ... μαθηματικά προβλήματα στη δουλειά σας;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/05/blog-post_72.html",
+   "labels": [
+    "Ιστοσελίδες",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#57",
+   "id": "3135331384396935042",
+   "title": "Η καλλιτεχνική ομορφιά των μαθηματικών",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/01/blog-post_776.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#63",
+   "id": "7075068486803714146",
+   "title": "📘 Η Βεβαιότητα των Μαθηματικών στην Επίλυση Αβέβαιων Προβλημάτων",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/07/blog-post_8011.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#70",
+   "id": "4438963792511965922",
+   "title": "Διαμάχη µεταξύ Newton και Leibniz για την πατρότητα του Απειροστικοῦ Λογισµού",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2016/12/newton-leibniz.html",
+   "labels": [
+    "Μαθηματικά",
+    "Isaac Newton"
+   ]
+  },
+  {
+   "src": "ma8#74",
+   "id": "2357988396411282043",
+   "title": "Ποσειδώνας: Ο Πλανήτης της Μαθηματικής Πρόβλεψης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/01/blog-post_25.html",
+   "labels": [
+    "Αστρονομία",
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#76",
+   "id": "2454805660019594613",
+   "title": "📘 Gottfried Leibnitz (1646 - 1716)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2011/10/gottfried-leibnitz-1646-1716.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#78",
+   "id": "421060540719770984",
+   "title": "Gottfried Wilhelm Leibniz (1 July 1646 – 14 November 1716) ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/02/gottfried-wilhelm-leibniz-1-july-1646.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#79",
+   "id": "8474330983957016416",
+   "title": "Gottfried Wilhelm Leibniz (1646–1716): Ο Οικουμενικός Νους της Επιστήμης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/gottfried-wilhelm-leibniz-16461716.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#83",
+   "id": "2578544834603045153",
+   "title": "1η Ιουλίου 1646: Γεννιέται ο Γκότφριντ Λάιμπνιτς – Ένας Πολυμαθής του 17ου Αιώνα",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/1-1646-17.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#90",
+   "id": "4904034408459896002",
+   "title": "Alexander Grothendieck: Ο Οραματιστής Μαθηματικός που Επαναπροσδιόρισε την Αλγεβρική Γεωμετρία",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/alexander-grothendieck.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  },
+  {
+   "src": "ma8#93",
+   "id": "2859722474485702936",
+   "title": "Who Is Alexander Grothendieck? Ένα άρθρο που περιγράφει τη ζωή, ενός από τους μεγαλύτερους μαθηματικούς του 20ου αιώνα!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/09/who-is-alexander-grothendieck-20.html",
+   "labels": [
+    "Μαθηματικά"
+   ]
+  }
+ ],
+ "draft": []
+}
