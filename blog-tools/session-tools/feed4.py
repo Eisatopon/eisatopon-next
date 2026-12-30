@@ -1,6 +1,6 @@
 import json,urllib.request,time,os
 from concurrent.futures import ThreadPoolExecutor as T
-O='/tmp/claude-0/s/436192197584/scratchpad/q/feed5';os.makedirs(O,exist_ok=True);N=150
+O='/tmp/claude-0/s/436192197584/scratchpad/q/feed6';os.makedirs(O,exist_ok=True);N=150
 def g(s):
     f=f'{O}/{s:05d}.json'
     if os.path.exists(f):return len(json.load(open(f)))
@@ -32,4 +32,4 @@ for rnd in range(6):
 U={}
 for f in os.listdir(O):
     for e in json.load(open(f'{O}/{f}')):U[e['id']]=e
-print('μοναδικές',len(U));json.dump(list(U.values()),open('/tmp/claude-0/s/436192197584/scratchpad/q/all5.json','w'),ensure_ascii=False)
+print('μοναδικές',len(U));json.dump(list(U.values()),open('/tmp/claude-0/s/436192197584/scratchpad/q/all6.json','w'),ensure_ascii=False)
