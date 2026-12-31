@@ -9,7 +9,7 @@ o=open('ids.txt').read().split();C={k:json.load(open(p+'.json')) for k,p in enum
 E={};D={};T={}
 for g in GG:
     s=open(S+f'{BB}_rep_{g}.md').read()+'\n## END\n'
-    for m in re.finditer(r'^OLD:\n```\n(.*?)\n```\nNEW:\n```\n(.*?)\n?```\n(?=Evidence)',s,re.S|re.M):
+    for m in re.finditer(r'^OLD:\n```\n(.*?)\n```\nNEW:\n```\n(.*?)\n?```\n(?=\s*(?:Evidence|OLD:|## ))',s,re.S|re.M):
         h=re.findall(r'^## (\d+)\b',s[:m.start()],re.M)[-1];E.setdefault(int(h),[]).append((m.group(1),m.group(2)))
     d=re.search(r'^## DESC\n(.*?)(?=^## )',s,re.S|re.M).group(1)
     for k,t in re.findall(r'^- (\d+): (.+)$',d,re.M): D[int(k)]=t.strip()
