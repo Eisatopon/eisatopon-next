@@ -1,0 +1,7 @@
+SKIP={}
+DRAFT={}
+EXTDEL={}
+IMGFIX={}
+ALT={}
+NEWT={}
+OVR={}
