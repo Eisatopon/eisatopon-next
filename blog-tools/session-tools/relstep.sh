@@ -20,5 +20,6 @@ n=sys.argv[1];S='/tmp/claude-0/s/436192197584/scratchpad/';t=''.join(open(f'{S}r
 live={urlparse(p['u']).path for p in json.load(open(f'{S}q/all{n}.json'))}
 for f in glob.glob('../batches/misc/*_dels.json'):
     d=json.load(open(f));u|={urlparse(x['url']).path for x in (d.get('delete',[]) if isinstance(d,dict) else d) if x.get('url')}
-print('διαγραμμένες στη λίστα',sum(x+'"' in t for x in u-live),'από',len(u))
+import re
+z=set(re.findall(r'/\d{4}/\d\d/[^"/]+?\.html',t));print('διαγραμμένες στη λίστα',len((u-live)&z),'από',len(u),'· διευθύνσεις',len(z))
 P
