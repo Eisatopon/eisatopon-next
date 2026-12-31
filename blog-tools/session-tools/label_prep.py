@@ -28,7 +28,7 @@ for b in range(n):
         x=re.sub(r'<script.*?</script>',' [SCRIPT] ',x,flags=re.S);x=re.sub(r'<(br|/p|/div|/li|/h\d)[^>]*>','\n',x);x=html.unescape(re.sub(r'<[^>]+>','',x))
         x=re.sub(r'[ \t\xa0]+',' ',x);x=re.sub(r'\s*\n\s*','\n',x).replace(' [] ',' ').strip()
         out.append(f"### {k} | {p['id']} | {p['title']} | {p['published'][:10]} | {', '.join(p.get('labels',[]))}\n{x}\n")
-        cells+=[(k,j,u) for j,u in enumerate(im)]
+        cells+=[(k,j,u) for j,u in enumerate(im[:12])]
     open(f'{S}/{B}_digest.txt','w').write('\n'.join(out))
     G=list(E(8).map(lambda t:geti(t[2]),cells));os.makedirs(f'{S}/{B}i',exist_ok=True)
     W,Hh=520,470;sh=[]
