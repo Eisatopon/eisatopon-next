@@ -1064,3 +1064,6 @@ Blog: eisatopon.gr, Blogger blog id 7136655045781905113. ΜΗΝ αγγίζεις
 
 ## 31 Δεκ 2026 – Problem of the week (64), Puzzles (74) δημοσιεύτηκαν
 - 31 διαγραφές, 1 πρόχειρο (Tetra Tangle). Τρέχουν: εμβαδόν (em1, em2), Β Γυμνασίου (bg1, bg2).
+
+- Τομείς που έγιναν καζίνο/πωλούνται (spamscan.py, 1774 τομείς): xrisxron.gr, egmo2022.hu, biztekmojo.com, p-theodoropoulos.gr, patirstavros.gr· αποσυνδέθηκαν ή διαγράφηκαν.
+## Β Γυμνασίου (bg1, bg2): 64 δημοσιευμένες, 9 διαγραφές. Περιμένει em2.
