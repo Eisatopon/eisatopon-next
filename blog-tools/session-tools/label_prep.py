@@ -3,7 +3,7 @@ import sys,json,os,re,html,subprocess,io,bl
 from concurrent.futures import ThreadPoolExecutor as E
 from PIL import Image,ImageDraw
 S=os.environ['S'];lab,pre,n=sys.argv[1],sys.argv[2],int(sys.argv[3])
-P={p['id']:p for p in json.load(open(S+'/q/all23.json'))};ids=json.load(open(S+'/scan/ids.json'))
+P={p['id']:p for p in json.load(open(S+'/q/all24.json'))};ids=json.load(open(S+'/scan/ids.json'))
 C=json.load(open('batches/misc/scan_cand.json'));D=set(C['delA'])
 import glob
 DONE={x for g in glob.glob('batches/*/ids.txt') if not os.path.basename(os.path.dirname(g)).startswith(pre) for x in open(g).read().split()}
@@ -29,6 +29,7 @@ for b in range(n):
         x=re.sub(r'[ \t\xa0]+',' ',x);x=re.sub(r'\s*\n\s*','\n',x).replace(' [] ',' ').strip()
         out.append(f"### {k} | {p['id']} | {p['title']} | {p['published'][:10]} | {', '.join(p.get('labels',[]))}\n{x}\n")
         cells+=[(k,j,u) for j,u in enumerate(im[:12])]
+        if len(im)>12:print('ΠΟΛΛΕΣ ΕΙΚΟΝΕΣ',k,p['id'],p['title'][:60],len(im));out[-1]+=f'[ΠΡΟΣΟΧΗ: {len(im)} εικόνες, στα φύλλα μόνο οι 12 πρώτες]\n'
     open(f'{S}/{B}_digest.txt','w').write('\n'.join(out))
     G=list(E(8).map(lambda t:geti(t[2]),cells));os.makedirs(f'{S}/{B}i',exist_ok=True)
     W,Hh=520,470;sh=[]
