@@ -5,6 +5,9 @@ from PIL import Image,ImageDraw
 S=os.environ['S'];lab,pre,n=sys.argv[1],sys.argv[2],int(sys.argv[3])
 P={p['id']:p for p in json.load(open(S+'/q/all14.json'))};ids=json.load(open(S+'/scan/ids.json'))
 C=json.load(open('batches/misc/scan_cand.json'));D=set(C['delA'])
+import glob
+DONE={x for g in glob.glob('batches/*/ids.txt') if not os.path.basename(os.path.dirname(g)).startswith(pre) for x in open(g).read().split()}
+D|=DONE|set(json.load(open('batches/misc/tg_sc_scan_dels.json')))
 bad={u:k for f in('links','imgs') for k,v in json.load(open(S+f'/scan/{f}_bad.json')).items() for u in v}
 T=sorted((i for i in ids if lab in P[i]['l'] and i not in D),key=lambda i:P[i]['t'].lower().strip('📘🧩📐🧮 '))
 m=-(-len(T)//n);print(len(T),'ανά',m)
