@@ -1,15 +1,8 @@
-# dupshow.py n1,n2 …: δείχνει ομάδες αναρτήσεων (νούμερα πακέτων Γρίφων ή id) πλάι πλάι
-import sys,json,re,bl
-d=json.load(open('/tmp/claude-0/s/436192197584/scratchpad/audit/gri/index.json'))
-for g in sys.argv[1:]:
-    buf=[];z=0;print_=print
-    def print(*a):buf.append(' '.join(map(str,a)))
-    for x in g.split(','):
-        i=x if len(x)>9 else d[int(x)]
-        try:p=bl.get(i)
-        except Exception:print('  ',i,'ΛΕΙΠΕΙ');continue
-        if 'TRASH' in p['status']:print('  ',i,'σβησμένη');continue
-        t=' '.join(re.sub('<[^>]+>',' ',re.sub(r'<(script|style).*?</\1>','',p['content'],flags=re.S)).split()).split('🤖')[0];z+=not int(p['replies']['totalItems']);print('  ',x,i,'σχ',p['replies']['totalItems'],'μήκ',len(t),p['title'][:75],'|',t[:240])
-    print=print_
-    if z and len(buf)>1:print_('— '+g+'\n'+'\n'.join(buf))
-    else:print_('— '+g+' όλες με σχόλια ή σβησμένες')
+# dupshow.py <p>_dup.txt <N> : δείχνει τα ζεύγη διπλοτύπων (σβήνεται → μένει) από το allN
+import json,os,sys
+S=os.environ['S'];P={p['id']:p for p in json.load(open(f'{S}/q/all{sys.argv[2]}.json'))}
+D=[l.rstrip().split('\t') for l in open(f'{S}/{sys.argv[1]}') if l.strip()];dd={a[0] for a in D}
+z={'t':'ΟΧΙ ΣΤΟ FEED','c':'','p':''}
+for a in D:
+    x,y=P.get(a[0],z),P.get(a[1],z);r=lambda q:'rev' if 'eis-meta' in q['c'] else '-'
+    print(r(x),x['t'][:55],len(x['c']),'→','ΑΛΥΣΙΔΑ' if a[1] in dd else '',r(y),y['t'][:55],len(y['c']),'|',(a+[''])[2][:170])
