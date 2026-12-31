@@ -1105,3 +1105,5 @@ Blog: eisatopon.gr, Blogger blog id 7136655045781905113. ΜΗΝ αγγίζεις
 ## Τεχνητή νοημοσύνη 36 δημοσιευμένες. Τρέχουν arx1, gau1, frc1.
 
 ## Gauss 31, Αρχιμήδης 38 δημοσιευμένες. Τρέχουν frc1, spi1+vid1· έτοιμα art1, sei1, mig1, eik1.
+
+## fractals 35, Σπιρτόξυλα 33, Video 29 δημοσιευμένες· related all30.
