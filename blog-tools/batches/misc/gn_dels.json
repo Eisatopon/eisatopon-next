@@ -1,0 +1,246 @@
+{
+ "delete": [
+  {
+   "src": "live",
+   "id": "4966970277262439297",
+   "title": "⚛️ Φυσική: Penguin diagram",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/07/penguin-diagram.html",
+   "labels": [
+    "Προβλήματα Φυσικής"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "4788194136370668266",
+   "title": "Η Μαθηματική Ομορφιά του Χρόνου: Αποκαλύπτοντας τα 86.400.000 Χιλιοστά του Δευτερολέπτου μιας Ημέρας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/86400000.html",
+   "labels": [
+    "Γρίφοι"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5064522228609483849",
+   "title": "⏱️ 5⁵ × 4⁴ × 3³ × 2² × 1¹ -- Γιατί Ισούται Ακριβώς με τα Millisecond μιας Ημέρας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/07/5-4-3-2-1-millisecond.html",
+   "labels": [
+    "Μαθηματικά για Όλους"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "7438291825734961076",
+   "title": "📘 Σαν τα ψηλά βουνά: Το όρος Έβερεστ ψηλώνει συνεχώς",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/07/blog-post_8762.html",
+   "labels": [
+    "Διάφορα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "601601762564127500",
+   "title": "🌀 Η Καμπύλη Hilbert: Πώς μια Καμπύλη Μπορεί να Γεμίσει Ένα Ολόκληρο Τετράγωνο;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/hilbert.html",
+   "labels": [
+    "Γνωστές καμπύλες",
+    "David Hilbert"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "490282354313058826",
+   "title": "📘 Καμπύλη Hilbert",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/hilbert.html",
+   "labels": [
+    "Γνωστές καμπύλες",
+    "David Hilbert"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "5130278177757270964",
+   "title": "🔺 Ο τροχός που δεν είναι κύκλος — Το τρίγωνο του Reuleaux",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/10/reuleaux.html",
+   "labels": [
+    "Κύκλος",
+    "Τρίγωνα"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "8478236776012960644",
+   "title": "Ρενέ Ντεκάρτ: Ο πρώτος που έγραψε τις δυνάμεις με εκθέτες, όπως x² (1637)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/blog-post_96.html",
+   "labels": [
+    "Άλγεβρα",
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "2637174123133633707",
+   "title": "Το πρόβλημα των γενεθλίων: Με 23 άτομα η πιθανότητα σύμπτωσης ξεπερνά το 50%",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/06/greater-than-50.html",
+   "labels": [
+    "Πιθανότητες"
+   ]
+  },
+  {
+   "src": "live",
+   "id": "6033382703588001442",
+   "title": "📘 Möbius Strip",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/mobius-strip.html",
+   "labels": [
+    "Τοπολογία"
+   ]
+  },
+  {
+   "src": "gn1#1",
+   "id": "1134636623951502572",
+   "title": "📘 Γιατί εντυπωσιάζει η Πυραμίδα του Χέοπα; Είναι η μεγαλύτερη από τις πυραμίδες που σώζονται",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2012/01/blog-post_7907.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "gn1#6",
+   "id": "3979744571730883257",
+   "title": "📘 Γνωρίζετε ότι ...",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_98.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "gn1#7",
+   "id": "6986812114643664148",
+   "title": "📘 Γνωρίζετε ότι ...",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_03.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "gn1#9",
+   "id": "4431959721200640543",
+   "title": "📘 Γνωρίζετε ότι ...",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_763.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "gn1#10",
+   "id": "7763738588740152468",
+   "title": "📘 Γνωρίζετε ότι ...",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/blog-post_46.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "gn1#12",
+   "id": "1946018935255869025",
+   "title": "📘 Γνωρίζετε ότι ...",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/03/blog-post_674.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "gn1#32",
+   "id": "7272126226708747306",
+   "title": "Ποιος Εμπνεύστηκε τον Όρο «Τεχνητή Νοημοσύνη»;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/blog-post_179.html",
+   "labels": [
+    "Γνωρίζετε ότι",
+    "Τεχνητή νοημοσύνη"
+   ]
+  },
+  {
+   "src": "gn1#36",
+   "id": "1873185406013256199",
+   "title": "Γνωρίζατε ότι 6 Εβδομάδες Ισοδυναμούν με 10 Παραγοντικό Δευτερόλεπτα;",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/6-10.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "gn1#49",
+   "id": "9193315256447088815",
+   "title": "🧮 Η επανάσταση του d/dx!",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/ddx.html",
+   "labels": [
+    "Γνωρίζετε ότι",
+    "Isaac Newton"
+   ]
+  },
+  {
+   "src": "gn2#44",
+   "id": "8953188352563417528",
+   "title": "«Θα κουβαλάμε το τηλέφωνο στην τσέπη» – Μια προφητεία του 1963 για τα smartphones",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/02/1963-smartphones.html",
+   "labels": [
+    "Γνωρίζετε ότι"
+   ]
+  },
+  {
+   "src": "gn3#0",
+   "id": "5487372968872776842",
+   "title": "Zacharias Dase: Ο Άνθρωπος που Έγινε Υπολογιστής πριν από τους Υπολογιστές",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/08/zacharias-dase.html",
+   "labels": [
+    "Γνωρίζετε ότι",
+    "Ιστορικά στοιχεία"
+   ]
+  },
+  {
+   "src": "gn3#30",
+   "id": "8321079910123353204",
+   "title": "⚖️ Pierre de Fermat — Ο δικαστής που έκανε τα Μαθηματικά «χόμπι»",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/10/pierre-de-fermat.html",
+   "labels": [
+    "Γνωρίζετε ότι",
+    "Fermat"
+   ]
+  }
+ ],
+ "draft": [
+  {
+   "src": "gn1#3",
+   "why": "ποσοστά φοιτητών 1878–1911 χωρίς πηγή· δεν επιβεβαιώθηκαν σε τρεις αναζητήσεις",
+   "id": "255564393430532404",
+   "title": "📘 1,7 %",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/04/17_26.html",
+   "labels": [
+    "Γνωρίζετε ότι",
+    "Πανεπιστήμιο"
+   ]
+  }
+ ]
+}
