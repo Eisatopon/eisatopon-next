@@ -1,0 +1,226 @@
+{
+ "delete": [
+  {
+   "src": "ei1#19",
+   "id": "7183820848416406450",
+   "title": "📘 Marie Curie και Albert Einstein",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/01/marie-curie-albert-einstein.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei1#21",
+   "id": "9125508909210897980",
+   "title": "📘 Einstein & Willem de Sitter",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2013/02/einstein-desitter.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei1#29",
+   "id": "3686068957179308693",
+   "title": "Ένας αιώνας κι εννιά δευτερόλεπτα Γενικής Σχετικότητας",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2015/11/blog-post_43.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei1#39",
+   "id": "8894526272211511061",
+   "title": "Einstein, Heisenberg, Curie, Bohr, Planck, Dirac and more! ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2023/12/einstein-heisenberg-curie-bohr-planck.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei1#49",
+   "id": "1713990608350987286",
+   "title": "Einstein at Lincoln University",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/02/einstein-at-lincoln-university.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei2#9",
+   "id": "3787687762501398654",
+   "title": "Μια σελίδα από το αρχικό χειρόγραφο του Αϊνστάιν",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/04/blog-post_585.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei2#23",
+   "id": "3440736929396216640",
+   "title": "10 MOST BEAUTIFUL EQUATIONS: 1. Einstein's Field Equations (General Relativity)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/08/10-most-beautiful-equations-einsteins.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Προβλήματα Φυσικής"
+   ]
+  },
+  {
+   "src": "ei2#31",
+   "id": "8144810106214579404",
+   "title": "📘 Μην το σβήνετε! Αϊνστάιν (1931)",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/10/1931.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei2#32",
+   "id": "6297777935970947828",
+   "title": "Η βαρύτητα δεν είναι δύναμη",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/blog-post_90.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "ei2#33",
+   "id": "1064178989398608480",
+   "title": "Κοσμολογική σταθερά",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/11/blog-post_593.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Φυσική"
+   ]
+  },
+  {
+   "src": "ei2#35",
+   "id": "2370569228602255049",
+   "title": "Ιστορικές Συζητήσεις: Einstein, Yukawa, Wheeler και Bhabha ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/12/einstein-yukawa-wheeler-bhabha.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei2#44",
+   "id": "8625907646841509997",
+   "title": "Ο Κurt Gödel και η Ανατροπή του Χρόνου",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/urt-godel.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Gödel"
+   ]
+  },
+  {
+   "src": "ei2#47",
+   "id": "3786391762506710852",
+   "title": "Η Απρόβλεπτη Φιλία του Αϊνστάιν και του Γκέντελ και η Εξέταση Υπηκοότητας των ΗΠΑ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/02/blog-post_565.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Gödel"
+   ]
+  },
+  {
+   "src": "ei2#50",
+   "id": "2552883699322222952",
+   "title": "Ο Αϊνστάιν και η Ηρεμία της Νορβηγικής Φύσης",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/04/blog-post_99.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei3#7",
+   "id": "4788774193506773369",
+   "title": "Άλμπερτ Αϊνστάιν: Ομιλία στο Πανεπιστήμιο Λίνκολν, 1946 ",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/06/1946.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei3#15",
+   "id": "1575954382711040454",
+   "title": "🧠 Gödel και Einstein: Περπατώντας μαζί στο Πρίνστον",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/07/godel-einstein.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Gödel"
+   ]
+  },
+  {
+   "src": "ei3#19",
+   "id": "2855070085275458904",
+   "title": "The Geometric Tool That Solved Einstein’s Relativity Problem",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/08/the-geometric-tool-that-solved.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Άρθρα"
+   ]
+  },
+  {
+   "src": "ei3#21",
+   "id": "5201937930607952163",
+   "title": "Η Ανακάλυψη της Κίνησης Brown",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2025/09/brown_17.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Επιστήμη"
+   ]
+  },
+  {
+   "src": "ei3#24",
+   "id": "6047811546610455099",
+   "title": "Το γραφείο του Andrew Wiles: Όταν ακόμη και το γραφείο του Einstein μοιάζει τακτικό",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/01/andrew-wiles-einstein.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  },
+  {
+   "src": "ei3#27",
+   "id": "3114874821902352886",
+   "title": "✉️ Το Άρθρο που Απορρίφθηκε - Πώς ο Satyendra Nath Bose και ο Einstein άλλαξαν τη φυσική",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2026/07/satyendra-nath-bose-einstein.html",
+   "labels": [
+    "Αϊνστάϊν",
+    "Φυσική"
+   ]
+  }
+ ],
+ "draft": [
+  {
+   "src": "ei2#2",
+   "why": "μία ερώτηση και σχέδιο που φαίνεται φτιαγμένο με ΤΝ, χωρίς άλλο περιεχόμενο",
+   "id": "5604510972397681048",
+   "title": "📘 Αν",
+   "status": "LIVE",
+   "url": "https://www.eisatopon.gr/2024/03/blog-post_995.html",
+   "labels": [
+    "Αϊνστάϊν"
+   ]
+  }
+ ]
+}
