@@ -1,6 +1,6 @@
 // quick.js <urls.json>: raw $/\( , mjx errors, broken images, overflow · 6 σελίδες μαζί, χωρίς διαφημίσεις/βίντεο, περιμένει ως 12 s να στηθούν οι τύποι
 const {chromium}=require('playwright');const fs=require('fs');const U=JSON.parse(fs.readFileSync(process.argv[2]));
-const BAD=/googlesyndication|doubleclick|google-analytics|googletagmanager|adservice|youtube|ytimg|desmos|geogebra|slideshare|facebook|fundingchoices/;
+const BAD=/googlesyndication|doubleclick|google-analytics|googletagmanager|adservice|youtube|ytimg|desmos\.com|geogebra\.org|slideshare|facebook|fundingchoices/;
 const look=()=>{const a=document.querySelector('.post-body')||document.body;const t=a.innerText;return{m:a.querySelectorAll('mjx-container').length,raw:(t.match(/\\\(|\\\[|\\frac|\\sqrt|\$[^$\n]{2,60}\$/g)||[]).slice(0,3),err:a.querySelectorAll('mjx-merror,[data-mjx-error]').length,img:[...a.querySelectorAll('article img')].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src.slice(0,80)),ov:document.documentElement.scrollWidth>905}};
 (async()=>{const b=await chromium.launch();let n=0,k=0;const w=async()=>{while(n<U.length){const u=U[n++];const p=await b.newPage({viewport:{width:900,height:1100}});try{await p.route(BAD,r=>r.abort());await p.goto(u+'?q='+Date.now(),{waitUntil:'domcontentloaded',timeout:30000});let r;
 for(let s=0;s<8;s++){await p.waitForTimeout(1500);r=await p.evaluate(look);if(s>0&&!r.raw.length&&!r.img.length)break}
