@@ -9,7 +9,7 @@ import glob
 DONE={x for g in glob.glob('batches/*/ids.txt') if not os.path.basename(os.path.dirname(g)).startswith(pre) for x in open(g).read().split()}
 D|=DONE|set(x['id'] if isinstance(x,dict) else x for g in glob.glob('batches/misc/*_dels.json') for x in (lambda d:d.get('delete',[]) if isinstance(d,dict) else d)(json.load(open(g))))
 bad={u:k for f in('links','imgs') for k,v in json.load(open(S+f'/scan/{f}_bad.json')).items() for u in v}
-T=sorted((i for i in ids if i in P and lab in P[i]['l'] and i not in D),key=lambda i:P[i]['t'].lower().strip('📘🧩📐🧮 '))
+T=sorted((i for i in ids if i in P and (lab=='*' or set(lab.split('|'))&set(P[i]['l'])) and 'eis-meta' not in P[i]['c'] and i not in D),key=lambda i:P[i]['t'].lower().strip('📘🧩📐🧮 '))
 m=-(-len(T)//n);print(len(T),'ανά',m)
 def geti(u):
     r=subprocess.run(['curl','-sL','--max-time','25','--max-filesize','20000000','-A','eisatopon-image-research/1.0','--',u.replace(' ','%20')],capture_output=True).stdout

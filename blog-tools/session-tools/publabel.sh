@@ -1,6 +1,6 @@
 # publabel.sh <b> <p> [επιπλέον ids προς διαγραφή…] : divfix, golive, διαγραφή διπλοτύπων/νεκρών, έλεγχος σελίδων
 b=$1; p=$2; shift 2
-python3 session-tools/divfix.py $b; bash session-tools/golive.sh $b
+python3 session-tools/divfix.py $b; bash session-tools/golive.sh $b | tee $S/gl_$b.txt; grep -q "bad \[\]" $S/gl_$b.txt || { echo "ΔΕΝ ΔΗΜΟΣΙΕΥΤΗΚΕ (token;)"; exit 1; }
 python3 session-tools/dupdel.py ${p}_dup.txt $p > $S/d_$p.txt
 for x in "$@"; do echo $x >> $S/d_$p.txt; python3 - $p $x <<'P'
 import json,sys,os
