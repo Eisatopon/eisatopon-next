@@ -1107,3 +1107,5 @@ Blog: eisatopon.gr, Blogger blog id 7136655045781905113. ΜΗΝ αγγίζεις
 ## Gauss 31, Αρχιμήδης 38 δημοσιευμένες. Τρέχουν frc1, spi1+vid1· έτοιμα art1, sei1, mig1, eik1.
 
 ## fractals 35, Σπιρτόξυλα 33, Video 29 δημοσιευμένες· related all30.
+
+## Αριθμητική 36 δημοσιευμένες. Τρέχουν sei1, mig1+eik1, ast1+mgo1+iqt1· έτοιμα int1, ans1.
