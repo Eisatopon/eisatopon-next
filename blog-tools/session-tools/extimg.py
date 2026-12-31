@@ -8,7 +8,7 @@ def get(u):
     return open(f,'rb').read() if os.path.exists(f) else b''
 for i,v in N.items():
     for u in dict.fromkeys(re.findall(r'<img[^>]*?src="(https?://[^"]+)"',v['content'])):
-        if re.search(r'googleusercontent|bp\.blogspot|wikimedia|ytimg|flagcdn',u):continue
+        if re.search(r'googleusercontent|bp\.blogspot|wikimedia|ytimg|flagcdn|cambiaresearch|terrace|macdonald',u,re.I):continue
         d=get(html.unescape(u));k=o.index(i)
         try:im=Image.open(io.BytesIO(d));im.load()
         except Exception as e:print(k,'ΔΕΝ ΔΙΑΒΑΖΕΤΑΙ',u[:90],d[:12]);continue
