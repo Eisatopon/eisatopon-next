@@ -3,13 +3,14 @@ import sys,json,os,re,html,subprocess,io,bl
 from concurrent.futures import ThreadPoolExecutor as E
 from PIL import Image,ImageDraw
 S=os.environ['S'];lab,pre,n=sys.argv[1],sys.argv[2],int(sys.argv[3])
-P={p['id']:p for p in json.load(open(S+'/q/all31.json'))};ids=json.load(open(S+'/scan/ids.json'))
+P={p['id']:p for p in json.load(open(S+'/q/all32.json'))};ids=json.load(open(S+'/scan/ids.json'))
 C=json.load(open('batches/misc/scan_cand.json'));D=set(C['delA'])
 import glob
 DONE={x for g in glob.glob('batches/*/ids.txt') if not os.path.basename(os.path.dirname(g)).startswith(pre) for x in open(g).read().split()}
 D|=DONE|set(x['id'] if isinstance(x,dict) else x for g in glob.glob('batches/misc/*_dels.json') for x in (lambda d:d.get('delete',[]) if isinstance(d,dict) else d)(json.load(open(g))))
 bad={u:k for f in('links','imgs') for k,v in json.load(open(S+f'/scan/{f}_bad.json')).items() for u in v}
 T=sorted((i for i in ids if i in P and 'Πνευματικοί Λόγοι' not in P[i]['l'] and (lab=='*' or set(lab.split('|'))&set(P[i]['l'])) and 'eis-meta' not in P[i]['c'] and i not in D),key=lambda i:P[i]['t'].lower().strip('📘🧩📐🧮 '))
+if lab[0]=='@':T=[i for i in json.load(open(lab[1:])) if 'Πνευματικοί Λόγοι' not in P.get(i,{'l':[]})['l']]  # λίστα ids από αρχείο
 m=-(-len(T)//n);print(len(T),'ανά',m)
 def geti(u):
     r=subprocess.run(['curl','-sL','--max-time','25','--max-filesize','20000000','-A','eisatopon-image-research/1.0','--',u.replace(' ','%20')],capture_output=True).stdout
