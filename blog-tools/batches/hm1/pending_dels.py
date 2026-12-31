@@ -1,0 +1,4 @@
+SKIP={}
+DRAFT={}
+DELS=dict(SKIP)
+EXTDEL={}
