@@ -3,7 +3,7 @@ import sys,json,os,re,html,subprocess,io,bl
 from concurrent.futures import ThreadPoolExecutor as E
 from PIL import Image,ImageDraw
 S=os.environ['S'];lab,pre,n=sys.argv[1],sys.argv[2],int(sys.argv[3])
-P={p['id']:p for p in json.load(open(S+'/q/all28.json'))};ids=json.load(open(S+'/scan/ids.json'))
+P={p['id']:p for p in json.load(open(S+'/q/all29.json'))};ids=json.load(open(S+'/scan/ids.json'))
 C=json.load(open('batches/misc/scan_cand.json'));D=set(C['delA'])
 import glob
 DONE={x for g in glob.glob('batches/*/ids.txt') if not os.path.basename(os.path.dirname(g)).startswith(pre) for x in open(g).read().split()}
