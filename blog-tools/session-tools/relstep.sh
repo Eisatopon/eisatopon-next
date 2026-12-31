@@ -5,7 +5,7 @@ python3 - $n $o <<'P'
 import json,sys,glob
 n,o=sys.argv[1:];S='/tmp/claude-0/s/436192197584/scratchpad/q/';g=set()
 for f in glob.glob('batches/misc/*_dels.json'):
-    d=json.load(open(f));g|={x['id'] for x in (d.get('delete',[]) if isinstance(d,dict) else d)}
+    d=json.load(open(f));g|={x if isinstance(x,str) else x['id'] for x in (d.get('delete',[]) if isinstance(d,dict) else d)}
 a=json.load(open(f'{S}all{n}.json'));b=[p for p in a if p['id'] not in g];q={p['id'] for p in json.load(open(f'{S}all{o}.json'))}
 print('ζωντανές',len(a),'χωρίς διαγραμμένες',len(b),'νέες',[(p['id'],p['t']) for p in b if p['id'] not in q]);json.dump(b,open(f'{S}all{n}.json','w'),ensure_ascii=False)
 P
@@ -19,7 +19,7 @@ from urllib.parse import urlparse
 n=sys.argv[1];S='/tmp/claude-0/s/436192197584/scratchpad/';t=''.join(open(f'{S}rel{n}/new/{f}').read() for f in os.listdir(f'{S}rel{n}/new'));u=set()
 live={urlparse(p['u']).path for p in json.load(open(f'{S}q/all{n}.json'))}
 for f in glob.glob('../batches/misc/*_dels.json'):
-    d=json.load(open(f));u|={urlparse(x['url']).path for x in (d.get('delete',[]) if isinstance(d,dict) else d) if x.get('url')}
+    d=json.load(open(f));u|={urlparse(x['url']).path for x in (d.get('delete',[]) if isinstance(d,dict) else d) if isinstance(x,dict) and x.get('url')}
 import re
 z=set(re.findall(r'/\d{4}/\d\d/[^"/]+?\.html',t));print('διαγραμμένες στη λίστα',len((u-live)&z),'από',len(u),'· διευθύνσεις',len(z))
 P
