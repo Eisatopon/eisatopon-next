@@ -1,2954 +1,837 @@
-# ar1 group A: posts 0–23
+# ar1 — Άρρητοι αριθμοί (48 αναρτήσεις)
 
-## DUP 2782845769834326635 ar1#0 6638531820813255909
-KEEP 2782845769834326635 (live, already checked: Euler leaves Berlin in 1766, the invitation, Lagrange's earlier refusal, 6 November 1766), DELETE ar1#0 (same story, nothing of its own; its French «quotation» is given as Frederick's exact words, but the biographies only report the content of the letter).
-
-## DUP ar1#21 7589216768815071899 ar1#20 3280183292878060366
-KEEP ar1#21 (names the paper and is better structured), DELETE ar1#20 (same experiment, same numbers, invented name «Τεστ Κοινωνικής Προσδοκίας»). ar1#21 takes over the clean picture of ar1#20 by an edit.
-
-
-## 1 — Monopoly
+## 0 — Γιατί το 1/√2 ισούται με άπειρη σειρά με δυνάμεις του π/4;
 OLD:
 ```
-οι μαθηματικοί Thomas Chenier
+</article>
 ```
 NEW:
 ```
-οι Thomas Chenier
+<div style="text-align: justify;">Ο τύπος της εικόνας:
+\[\frac{1}{\sqrt2}=\sum_{k=0}^{\infty}\frac{(-1)^k\left(\frac{\pi}{4}\right)^{2k}}{(2k)!}\]
+Είναι η σειρά Taylor του συνημιτόνου,
+\[\text{συν}\,x=\sum_{k=0}^{\infty}\frac{(-1)^k x^{2k}}{(2k)!},\]
+η οποία συγκλίνει για κάθε πραγματικό \(x\). Για \(x=\frac{\pi}{4}\) το αριστερό μέλος γίνεται \(\text{συν}\,\frac{\pi}{4}=\frac{1}{\sqrt2}\).</div>
+</article>
 ```
-Evidence: Chenier & Vanderford, Pi Mu Epsilon Journal 7(9), Fall 1983, full text https://pme-math.org/journal/issues/PMEJ.Vol.7.No.9.pdf : the paper is signed «Thomas Chenier and Cathy Vanderford, East Carolina University» and says «We were assigned a project to develop a computer program in Pascal»; nothing calls them mathematicians.
+Evidence: αριθμητικά: 20 όροι της σειράς δίνουν 1/√2 με σφάλμα κάτω από 10⁻¹²
 
+## 1 — Τα πρώτα 685 δεκαδικά ψηφία του άρρητου αριθμού e = 2,71828…
 OLD:
 ```
-πορτοκαλί, κόκκινων και κίτρινων ομάδων.</li>
+Τα 500 πρώτα ψηφία του άρρητου και υπερβατικού αριθμού e:
 ```
 NEW:
 ```
-πορτοκαλί, κόκκινων και κίτρινων ομάδων· άλλα ακίνητα αγοράζονται μόνο όταν υπάρχουν πάνω από 1.000 δολάρια.</li>
+Τα πρώτα 686 ψηφία του άρρητου και υπερβατικού αριθμού e (το 2 και 685 δεκαδικά):
 ```
-Evidence: Chenier & Vanderford, Pi Mu Epsilon Journal 7(9), Fall 1983, full text https://pme-math.org/journal/issues/PMEJ.Vol.7.No.9.pdf : «the purchase of other properties which can be developed when more than $1,000 is available»
+Evidence: mpmath: τα ψηφία της ανάρτησης είναι 686 και συμφωνούν όλα με τον e
 
+## 4 — Γιατί ο √2 είναι άρρητος; Απόδειξη με ανθυφαίρεση σε ορθογώνιο τρίγωνο
 OLD:
 ```
-στη συγκεκριμένη μελέτη. Σε 200 προσομοιωμένα παιχνίδια σημείωσε:
+<span style="background-color: #ffe599; color: #333333; font-family: 'Trebuchet MS', Trebuchet, sans-serif; font-size: 16px; line-height: 22px;">Πηγή
 ```
 NEW:
 ```
-στη συγκεκριμένη μελέτη. Πρώτα οι «δύο γωνίες» νίκησαν τις μαζικές αγορές με 54 νίκες, 27 ήττες και 19 ισοπαλίες σε 100 παιχνίδια. Έπειτα η ελεγχόμενη ανάπτυξη νίκησε τις «δύο γωνίες» με 57–34–9. Τέλος, σε 200 παιχνίδια απέναντι στην τροποποιημένη στρατηγική δύο γωνιών, η ελεγχόμενη ανάπτυξη σημείωσε:
+<div style="text-align: justify;"><b>Η απόδειξη με λόγια.</b> Έστω ορθογώνιο τρίγωνο \(AB\Gamma\) με κάθετες πλευρές \(AB=A\Gamma=1\), άρα \(B\Gamma=\sqrt2\). Αρκεί να δείξουμε ότι οι \(B\Gamma\) και \(A\Gamma\) είναι ασύμμετρες. Σύμφωνα με την Πρόταση Χ.2 των «Στοιχείων», αυτό συμβαίνει όταν οι διαδοχικές αφαιρέσεις (ανθυφαίρεση) δεν τελειώνουν ποτέ.<br />
+Παίρνουμε στη \(B\Gamma\) τμήμα \(B\Delta=A\Gamma\), οπότε \(\Delta\Gamma=\sqrt2-1\). Η κάθετη στη \(B\Gamma\) στο \(\Delta\) τέμνει την \(A\Gamma\) στο \(E\) και είναι \(\Delta E=EA=\Delta\Gamma\). Στην \(E\Gamma\) παίρνουμε \(EZ=\Delta\Gamma\) και βρίσκουμε
+\[\begin{aligned}\Gamma Z&=A\Gamma-2\,\Delta\Gamma\\&=1-2(\sqrt2-1)=(\sqrt2-1)^2.\end{aligned}\]
+Με τον ίδιο τρόπο
+\[\begin{aligned}\Gamma\Theta&=\Delta\Gamma-2\,\Gamma Z\\&=(\sqrt2-1)-2(\sqrt2-1)^2\\&=(\sqrt2-1)^3.\end{aligned}\]
+Κάθε υπόλοιπο είναι το προηγούμενο επί \(\sqrt2-1\), άρα δεν μηδενίζεται ποτέ. Η διαδικασία δεν τερματίζεται, οι \(A\Gamma\) και \(B\Gamma\) είναι ασύμμετρες και ο \(\sqrt2\) είναι άρρητος.<br />
+<b>Διόρθωση:</b> στη δεύτερη εικόνα το αποτέλεσμα για τη \(\Gamma\Theta\) είναι τυπωμένο \(2(\sqrt2-1)^3\)· το σωστό είναι \((\sqrt2-1)^3\), όπως γράφεται και στην τρίτη εικόνα.</div>
+<span style="background-color: #ffe599; color: #333333; font-family: 'Trebuchet MS', Trebuchet, sans-serif; font-size: 16px; line-height: 22px;">Πηγή
 ```
-Evidence: Chenier & Vanderford, Pi Mu Epsilon Journal 7(9), Fall 1983, full text https://pme-math.org/journal/issues/PMEJ.Vol.7.No.9.pdf : «a total of 54 wins, 27 losses, and 19 draws … 57-34-9 … In two one-hundred game series, the overall record was 88-79-33 in favor of the "Controlled Growth" plan». 88+79+33 = 200; 44%, 39.5%, 16.5%.
+Evidence: sympy: 1−2q=q² και q−2q²=q³ για q=√2−1· το κείμενο διαβάστηκε από τις τρεις εικόνες
 
+## 5 — Γιατί ο √2 είναι άρρητος; Απόδειξη με πίνακες, ιδιοτιμές και κλάσματα
 OLD:
 ```
-οι εταιρείες κοινής ωφέλειας και αρκετοί σιδηροδρομικοί σταθμοί.</p>
+<span style="background-color: #ffe599; color: #333333; font-family: 'Trebuchet MS', Trebuchet, sans-serif; font-size: 16px; line-height: 22px;">Πηγή
 ```
 NEW:
 ```
-οι εταιρείες κοινής ωφέλειας και οι σιδηροδρομικοί σταθμοί. Ο δείκτης τους ήταν απλός: πόσο συχνά σταματούν οι παίκτες στο ακίνητο, επί το βασικό ενοίκιο, διά την τιμή αγοράς.</p>
+<div style="text-align: justify;"><b>Η απόδειξη με λόγια.</b> Ξεκινάμε από την ακολουθία κλασμάτων
+\[\frac{\alpha_\nu}{\beta_\nu}:\quad \frac11,\ \frac32,\ \frac75,\ \frac{17}{12},\ \ldots\]
+με \(\alpha_{\nu+1}=\alpha_\nu+2\beta_\nu\) και \(\beta_{\nu+1}=\alpha_\nu+\beta_\nu\). Ο πίνακας της αναδρομής έχει ιδιοτιμές \(\lambda_1=1+\sqrt2\) και \(\lambda_2=1-\sqrt2\), με ιδιοδιανύσματα \((\sqrt2,1)\) και \((-\sqrt2,1)\). Αναλύοντας το \((1,1)\) ως προς αυτά παίρνουμε
+\[\begin{aligned}\alpha_\nu&=\sqrt2\left(\mu_1\lambda_1^{\nu-1}-\mu_2\lambda_2^{\nu-1}\right),\\ \beta_\nu&=\mu_1\lambda_1^{\nu-1}+\mu_2\lambda_2^{\nu-1},\end{aligned}\]
+όπου \(\mu_1=\frac{1+\sqrt2}{2\sqrt2}\) και \(\mu_2=\frac{\sqrt2-1}{2\sqrt2}\). Επειδή \(0\lt\left|\frac{\lambda_2}{\lambda_1}\right|\lt1\), ο λόγος \(\frac{\alpha_\nu}{\beta_\nu}\) τείνει στο \(\sqrt2\).<br />
+<b>Το τελευταίο βήμα.</b> Το όριο μόνο του δεν αποδεικνύει την αρρητότητα. Ισχύει όμως \(\alpha_\nu^2-2\beta_\nu^2=\pm1\) για κάθε \(\nu\), γιατί
+\[(\alpha+2\beta)^2-2(\alpha+\beta)^2=-(\alpha^2-2\beta^2).\]
+Επομένως
+\[0\lt\left|\alpha_\nu-\beta_\nu\sqrt2\right|=\frac{1}{\alpha_\nu+\beta_\nu\sqrt2}\lt\frac1{\beta_\nu}.\]
+Αν ήταν \(\sqrt2=\frac pq\) με θετικούς ακεραίους \(p,q\), τότε ο ακέραιος \(\left|q\alpha_\nu-p\beta_\nu\right|\) θα ήταν θετικός και μικρότερος από \(\frac{q}{\beta_\nu}\). Για \(\beta_\nu\gt q\) αυτό είναι αδύνατο.<br />
+<b>Διορθώσεις στις εικόνες:</b> ο τρίτος όρος της ακολουθίας είναι \(\frac75\), όχι \(\frac25\)· στο σύστημα για τα \(\mu_1,\mu_2\) η πρώτη εξίσωση είναι \(\sqrt2\mu_1-\sqrt2\mu_2=1\), όχι \(0\)· και στον τύπο του \((\alpha_\nu,\beta_\nu)\) το πρώτο διάνυσμα είναι \((\sqrt2,1)\).</div>
+<span style="background-color: #ffe599; color: #333333; font-family: 'Trebuchet MS', Trebuchet, sans-serif; font-size: 16px; line-height: 22px;">Πηγή
 ```
-Evidence: Chenier & Vanderford, Pi Mu Epsilon Journal 7(9), Fall 1983, full text https://pme-math.org/journal/issues/PMEJ.Vol.7.No.9.pdf : «multiplied each frequency by the basic rent of the property. We then divided the product by the cost of the property»; Water Works 123.76, Electric Co. 121, B&O 93, Reading 91, Pennsylvania 89, Short Line 70 (all four railroads in the top ten).
+Evidence: sympy: οι κλειστοί τύποι δίνουν 1/1, 3/2, 7/5, 17/12, √2μ₁−√2μ₂=1· α²−2β²=±1 για 29 όρους
 
-## 2 — Greenland and Monopoly
+## 6 — Γιατί ο √2 είναι άρρητος; Απόδειξη με διαδοχικά μικρότερα τετράγωνα
 OLD:
 ```
-<span style="font-size: 17px; font-style: italic;">AI εικόνα που ανέβασε ο πρόεδρος Τραμπ στον προσωπικό του λογαριασμό.</span></div>
+<span style="background-color: #ffe599; color: #333333; font-family: 'Trebuchet MS', Trebuchet, sans-serif; font-size: 16px; line-height: 22px;">Πηγή
+```
+NEW:
+```
+<div style="text-align: justify;"><b>Η απόδειξη με λόγια.</b> Έστω ότι ο \(\sqrt2\) είναι ρητός. Τότε η διαγώνιος \(A\Gamma\) και η πλευρά \(AB\) του τετραγώνου \(AB\Gamma\Delta\) έχουν κοινή μονάδα μέτρησης \(AE\), δηλαδή
+\[A\Gamma=\rho\cdot AE,\qquad AB=\lambda\cdot AE,\]
+με \(\rho\gt\lambda\) θετικούς ακεραίους. Πάνω στη \(\Gamma A\) παίρνουμε \(\Gamma Z=AB\) και φέρνουμε κάθετη στην \(A\Gamma\) στο \(Z\), που τέμνει την \(AB\) στο \(H\). Τότε
+\[AZ=A\Gamma-AB=(\rho-\lambda)\,AE=\mu\cdot AE.\]
+Τα τρίγωνα \(\Gamma ZH\) και \(\Gamma BH\) είναι ίσα, άρα \(HZ=HB\). Το \(AZH\) είναι ορθογώνιο και ισοσκελές, οπότε \(AZ=ZH=HB\) και
+\[AH=AB-HB=(\lambda-\mu)\,AE.\]
+Έτσι το τετράγωνο \(AZH\Theta\) έχει πλευρά \(AZ\) και διαγώνιο \(AH\) που είναι επίσης πολλαπλάσια του \(AE\), ενώ η πλευρά του είναι μικρότερη από το μισό της \(AB\). Επαναλαμβάνοντας την κατασκευή φτάνουμε σε τετράγωνο με διαγώνιο μικρότερη από \(AE\) και ταυτόχρονα θετικό πολλαπλάσιο του \(AE\), άτοπο. Άρα ο \(\sqrt2\) είναι άρρητος.<br />
+<b>Διόρθωση:</b> στην εικόνα γράφεται ότι η κάθετη τέμνει την \(AB\) στο σημείο «Ν»· πρόκειται για το \(H\) του σχήματος.</div>
+<span style="background-color: #ffe599; color: #333333; font-family: 'Trebuchet MS', Trebuchet, sans-serif; font-size: 16px; line-height: 22px;">Πηγή
+```
+Evidence: έλεγχος: AZ/AB=√2−1≈0,414<1/2 και AH/AZ=√2· το κείμενο διαβάστηκε από τις δύο εικόνες
+
+## 7 — Η γεωμετρική απόδειξη του Tennenbaum ότι ο √2 είναι άρρητος
+OLD:
+```
+<div style="text-align: justify;">Proofs are the bedrock of mathematics. It’s how we know that every rule and theorem we use holds true. Without the logical rigor of proofs, math would be a bunch of wishy-washy assumptions. Proofs come in all shapes and sizes. Some are long and arduous discernible by very few, others stand on such fundamental logic most anyone could reproduce them with a little motivation.<div style="text-align: center;"><img style="display:block;margin-left:auto;margin-right:auto;height:auto;width:auto;max-width:min(100%,560px);" src="https://miro.medium.com/v2/resize:fit:4320/1*VrM-4KAqHfNAC_Ma0XjOng.jpeg" alt="Prove Square Root 2 is Irrational"/></div></div><div style="text-align: justify;">One such classic proof of number theory and analysis is demonstrating that irrational numbers exist, most commonly that the square root of $2$ is irrational. Now there are many ways to prove this result, and I’ve talked about this before…but that was before I encountered Tennenbaum’s proof. 
+```
+NEW:
+```
+<div style="text-align: justify;">Ότι ο \(\sqrt2\) είναι άρρητος αποδεικνύεται με πολλούς τρόπους. Μία από τις πιο σύντομες αποδείξεις είναι γεωμετρική και αποδίδεται στον Αμερικανό μαθηματικό Stanley Tennenbaum, που τη βρήκε ως φοιτητής στις αρχές της δεκαετίας του 1950. Έγινε ευρύτερα γνωστή πολύ αργότερα, μέσα από το βιβλίο «Power» του 2006.</div>
+<div style="text-align: justify;">
+```
+Evidence: Wikipedia, «Stanley Tennenbaum» και «Square root of 2»: δεκαετία 1950, βιβλίο Power (2006)· το «1990’s» του αγγλικού κειμένου δεν επιβεβαιώνεται
+
+## 7 — Η γεωμετρική απόδειξη του Tennenbaum ότι ο √2 είναι άρρητος
+OLD:
+```
+A magnificently clever, yet straight-forward proof of irrationality. Using a basic understanding of geometry we can logically show that square root 2 is irrational. It’s quite a fun little proof!</div><div style="text-align: justify;"><br /></div><div style="text-align: justify;">Interestingly, this proof has been largely overlooked historically. Perhaps that’s because our problem is an ancient problem that’s been solved many times over, yet this proof wasn’t concocted until the mid-twentieth century by American mathematician Stanley Tennenbaum. The proof was overlooked until the 1990’s when a past student of Tennenbaum’s published it in a book on the power of mathematics. Finally, the proof began to be appreciated for its beauty and simplicity. Watch or read on!!</div><div style="text-align: justify;"><a href="https://medium.com/i-math/a-beautiful-geometric-proof-a8275c981e1b">Read more »</a></div>
+
 ```
 NEW:
 ```
 </div>
-<p style="font-size: 17px; font-style: italic; text-align: center;">Εικόνα φτιαγμένη με τεχνητή νοημοσύνη, που ανέβασε ο πρόεδρος Τραμπ στον λογαριασμό του στο Truth Social στις 20 Ιανουαρίου 2026.</p>
-```
-Evidence: The caption stood inside <div class="separator"> (layout rule). Date: «Trump shared an AI-generated image on Truth Social early on Tuesday, January 20, 2026»: https://townhall.com/news/dmitri-bolt/2026/01/20/trump-ai-image-n2669750 , https://www.thestandard.com.hk/world/article/322125/Trump-posts-image-of-himself-with-US-flag-on-Greenland
+<div style="text-align: center;"><svg viewBox="0 0 300 290" width="300" style="max-width:100%;height:auto;" role="img" aria-label="Τετράγωνο πλευράς a με δύο τετράγωνα πλευράς b σε απέναντι γωνίες, που επικαλύπτονται σε κεντρικό τετράγωνο πλευράς 2b − a"><rect x="40" y="16" width="238" height="238" fill="#ffffff" stroke="#263238" stroke-width="2"/><rect x="40" y="16" width="168" height="168" fill="#1e88e5" fill-opacity="0.35" stroke="#263238" stroke-width="1.5"/><rect x="110" y="86" width="168" height="168" fill="#1e88e5" fill-opacity="0.35" stroke="#263238" stroke-width="1.5"/><g font-family="Arial, sans-serif" font-size="15" fill="#263238" text-anchor="middle"><text x="159" y="140">2b − a</text><text x="243" y="56">a − b</text><text x="75" y="224">a − b</text><text x="159" y="276">a</text><text x="26" y="105">b</text></g></svg></div>
+<div style="text-align: justify;"><b>Απόδειξη.</b> Έστω ότι \(\sqrt2=\frac ab\) με θετικούς ακεραίους και με τον μικρότερο δυνατό \(a\). Τότε \(a^2=b^2+b^2\), δηλαδή ένα τετράγωνο πλευράς \(a\) έχει το ίδιο εμβαδόν με δύο τετράγωνα πλευράς \(b\).<br />
+Βάζουμε τα δύο μικρά τετράγωνα σε απέναντι γωνίες του μεγάλου. Επικαλύπτονται σε ένα κεντρικό τετράγωνο πλευράς \(2b-a\) και αφήνουν ακάλυπτα δύο γωνιακά τετράγωνα πλευράς \(a-b\). Αφού τα συνολικά εμβαδά είναι ίσα, ό,τι μετρήθηκε δύο φορές ισούται με ό,τι έμεινε ακάλυπτο:
+\[(2b-a)^2=2(a-b)^2.\]
+Οι αριθμοί \(2b-a\) και \(a-b\) είναι θετικοί ακέραιοι, γιατί \(b\lt a\lt2b\), και ισχύει \(\sqrt2=\frac{2b-a}{a-b}\) με \(2b-a\lt a\). Αυτό αντιφάσκει με την επιλογή του μικρότερου \(a\). Άρα ο \(\sqrt2\) είναι άρρητος.</div>
+<div style="text-align: justify;">Πηγή της αρχικής ανάρτησης (στα αγγλικά): <a href="https://medium.com/i-math/a-beautiful-geometric-proof-a8275c981e1b">A Beautiful Geometric Proof, Medium</a></div>
 
+```
+Evidence: sympy: αν a²=2b² τότε (2b−a)²−2(a−b)²=0· SVG με a=17, b=12 (238, 168, 98, 70 px)
+
+## 9 — Η √2 είναι άρρητη: Βίντεο απόδειξης με αφορμή την Taylor Swift
 OLD:
 ```
-width="640" alt="Όταν βλέπεις τον κόσμο σαν Monopoly…"/>
+</article>
 ```
 NEW:
 ```
-width="640" alt="Εικόνα AI: ο πρόεδρος Τραμπ υψώνει αμερικανική σημαία στη Γροιλανδία δίπλα σε πινακίδα «Greenland – US Territory – Est. 2026»"/>
+<div style="text-align: justify;">Το βίντεο είναι από το κανάλι Mr. Schuler στο YouTube, με αγγλικό τίτλο που σημαίνει «Η Taylor Swift ΑΠΟΔΕΙΚΝΥΕΙ ότι η τετραγωνική ρίζα του 2 είναι άρρητη». Το εξώφυλλο γράφει «Proof that √2 is Irrational» πάνω από γνωστές φωτογραφίες της τραγουδίστριας με μαθηματικά σύμβολα. Η πρόταση λέει ότι δεν υπάρχουν ακέραιοι \(p,q\) με \(\sqrt2=\frac pq\). Τη συνηθισμένη απόδειξη με άτοπο θα τη βρείτε γραμμένη <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-1.html">εδώ</a>.</div>
+</article>
 ```
-Evidence: Alt text describes what is seen.
+Evidence: YouTube oEmbed (τίτλος, κανάλι Mr. Schuler) και εξώφυλλο που άνοιξα· το βίντεο δεν το είδα
 
+## 12 — Γιατί 1/(√2 − 1) = √2 + 1; Ρητοποίηση με συζυγή παράσταση
 OLD:
 ```
-width="640" alt="Όταν βλέπεις τον κόσμο σαν Monopoly… - Εικόνα 2"/></a></p>
+</article>
 ```
 NEW:
 ```
-width="640" alt="Σατιρική εικόνα AI: το ίδιο τοπίο με τη σημαία της Δανίας"/></a></p><p style="font-size: 15px; font-style: italic; text-align: center;">Σατιρική παραλλαγή της πρώτης εικόνας, επίσης φτιαγμένη με τεχνητή νοημοσύνη: στη θέση της αμερικανικής σημαίας, η δανική.</p>
+<div style="text-align: justify;">Η ισότητα της εικόνας:
+\[\frac{1}{\sqrt2-1}=\sqrt2+1\]
+Πολλαπλασιάζουμε αριθμητή και παρονομαστή με τη συζυγή παράσταση \(\sqrt2+1\):
+\[\begin{aligned}\frac{1}{\sqrt2-1}&=\frac{\sqrt2+1}{(\sqrt2-1)(\sqrt2+1)}\\&=\frac{\sqrt2+1}{2-1}=\sqrt2+1.\end{aligned}\]
+Δηλαδή ο αντίστροφος του \(\sqrt2-1\) διαφέρει από αυτόν κατά \(2\) ακριβώς, παρότι και οι δύο αριθμοί είναι άρρητοι.</div>
+</article>
 ```
-Evidence: The picture shows recognisable living politicians in a scene that never happened, without a label; the caption says that it is AI-made satire.
+Evidence: (√2−1)(√2+1)=1 και (√2+1)−(√2−1)=2
 
+## 18 — Πόσες ημέρες έχει το έτος και πόσο σφάλμα κάνει το Γρηγοριανό ημερολόγιο;
 OLD:
 ```
-AI-generated image uploaded by President Trump on his personal account  
-(satirical in nature).
+Για κάθε περιστροφή γύρω απ' τον ήλιο η γη ολοκληρώνει ν περιστροφές γύρω από τον εαυτό της. O αριθμός ν είναι άρρητος και περίπου ίσος με 365,2422. Aυτό σημαίνει ότι ένα έτος δεν έχει 365 ούτε 366 ημέρες ,αλλά άρρητο πλήθος ημερών και επομένως δεν είναι δυνατόν να υπάρξει απόλυτα ακριβές ημερολόγιο.
 ```
 NEW:
 ```
-AI-generated image posted by President Trump on Truth Social on 20 January 2026.
+Όσο η Γη κάνει μία περιφορά γύρω από τον Ήλιο, από τη μία άνοιξη ως την επόμενη, περνούν κατά μέσο όρο περίπου 365,2422 ημέρες. Ο αριθμός αυτός προκύπτει από μετρήσεις και αλλάζει ελαφρά με τους αιώνες, οπότε δεν έχει νόημα να τον χαρακτηρίσουμε ρητό ή άρρητο. Το σημαντικό είναι ότι δεν είναι ακέραιος: το έτος δεν έχει ακριβώς 365 ούτε 366 ημέρες, και γι’ αυτό κάθε ημερολόγιο χρειάζεται δίσεκτα έτη.
 ```
-Evidence: Same sources; no source calls the post satire.
+Evidence: Wikipedia «Tropical year»: 365,24219 ημέρες το 2000, με αργή μεταβολή· μετρημένο μέγεθος δεν αποδεικνύεται άρρητο
 
-## 3 — Babel
+## 18 — Πόσες ημέρες έχει το έτος και πόσο σφάλμα κάνει το Γρηγοριανό ημερολόγιο;
 OLD:
 ```
-alt="Πύργος της Βαβέλ"
+Tο ημερολόγιο που χρησιμοποιεί ο δυτικός κόσμος -το Γρηγοριανό ημερολόγιο - προσεγγίζει τον άρρητο αριθμό ν με τον αριθμό 365,2425. Eπομένως το Γρηγοριανό ημερολόγιο κάνει κάθε χρόνο ένα σφάλμα περίπου 0,0003 ημερών, δηλαδή περίπου 26 δευτερολέπτων.
 ```
 NEW:
 ```
-alt="Ο Πύργος της Βαβέλ, πίνακας του Πίτερ Μπρέγκελ του πρεσβύτερου"
+Το Γρηγοριανό ημερολόγιο, που χρησιμοποιεί ο δυτικός κόσμος, έχει 97 δίσεκτα έτη σε κάθε 400 χρόνια. Το μέσο έτος του έχει 365 + 97/400 = 365,2425 ημέρες. Επομένως κάνει κάθε χρόνο σφάλμα περίπου 0,0003 ημερών, δηλαδή περίπου 27 δευτερολέπτων.
 ```
-Evidence: Alt text; the file name is «Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)».
+Evidence: (365,2425−365,24219)·86400=26,8 δευτερόλεπτα
 
+## 19 — Μικρό θεώρημα του Fermat: Η επιστολή του 1640 και οι αριθμοί Carmichael
 OLD:
 ```
-<div>Κάποτε ήταν πέτρα
+Ο $n$ διαιρεί το $α^n – α$ για όλους
 ```
 NEW:
 ```
-<p style="font-size: 15px; text-align: center;"><em>Πίτερ Μπρέγκελ ο πρεσβύτερος, «Ο Πύργος της Βαβέλ» (Βιέννη)</em></p><div>Κάποτε ήταν πέτρα
+Ένας σύνθετος $n$ διαιρεί το $α^n – α$ για όλους
 ```
-Evidence: Credit of the painting (file name of the picture).
+Evidence: Wikipedia «Carmichael number»: το κριτήριο αφορά σύνθετο n
 
+## 19 — Μικρό θεώρημα του Fermat: Η επιστολή του 1640 και οι αριθμοί Carmichael
 OLD:
 ```
-αλγόριθμους, οργή
+8.241 αριθμούς Carmichael μέχρι το $10^12$, 19279 μέχρι το $10^13$, 44706 μέχρι το $10^14$ και 105212 μέχρι το $10^15$
 ```
 NEW:
 ```
-αλγορίθμους, οργή
+8.241 αριθμούς Carmichael μέχρι το $10^{12}$, 19.279 μέχρι το $10^{13}$, 44.706 μέχρι το $10^{14}$ και 105.212 μέχρι το $10^{15}$
 ```
-Evidence: Spelling.
+Evidence: OEIS A055553: 8241, 19279, 44706, 105212· διορθώθηκαν οι εκθέτες
 
-## 4 — Eiffel tower and bones
+## 21 — Γιατί η √3 είναι άρρητος αριθμός; Απόδειξη με άτοπο βήμα προς βήμα
 OLD:
 ```
-Αυτό που ίσως δεν γνωρίζετε είναι ότι ο σχεδιασμός του 
-εμπνεύστηκε από κάτι πολύ πιο οικείο: <strong>τη δομή των οστών μας</strong>.
+Να αποδειχθεί ότι η τυετραγωνκή ρίζα $\sqrt{3}$​&nbsp;είναι άρρητος αριθμός, δηλαδή δεν μπορεί να εκφραστεί ως λόγος δύο ακεραίων <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi mathvariant="normal">/</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">a/b</annotation></semantics></math></span></span>.</p>
 ```
 NEW:
 ```
-Συχνά διαβάζουμε ότι ο σχεδιασμός του εμπνεύστηκε από 
-<strong>τη δομή των οστών μας</strong>. Τεκμηριωμένη απόδειξη γι’ αυτό δεν υπάρχει· υπάρχει όμως μια 
-πραγματική σύνδεση ανάμεσα στον πύργο και στα οστά, και είναι μαθηματική.
+Να αποδειχθεί ότι η τετραγωνική ρίζα \(\sqrt3\) είναι άρρητος αριθμός, δηλαδή δεν μπορεί να εκφραστεί ως λόγος δύο ακεραίων \(\frac ab\).</p>
 ```
-Evidence: The story is a later retelling: searches found no text of Eiffel or Koechlin that mentions bones; an IMechE article calls it «fairy stories» (https://www.imeche.org/news/news-article/fairy-stories-and-%27magical-thinking%27-obscure-origins-of-crystal-palace-and-eiffel-tower). The documented link is Culmann: https://pmc.ncbi.nlm.nih.gov/articles/PMC3183195/ : «His approach was later used in the design and engineering of the Eiffel Tower … apparently facilitated by Culmann’s student Maurice Koechlin».
+Evidence: ορθογραφία και κατάλοιπα LaTeX
 
+## 21 — Γιατί η √3 είναι άρρητος αριθμός; Απόδειξη με άτοπο βήμα προς βήμα
 OLD:
 ```
-Ο Πύργος του Άιφελ – ένα θαύμα μηχανικής εμπνευσμένο από τη φύση.
+<p data-end="385" data-start="331">Υποθέτουμε ότι <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>3</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist"></span></span></span></span></span></span></span> είναι ρητός αριθμός:</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>3</mn></msqrt><mo>=</mo><mfrac><mi>a</mi><mi>b</mi></mfrac><mo separator="true">,</mo></mrow></semantics></math></span></span></span><p data-end="497" data-start="414">όπου <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo separator="true">,</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a,b</annotation></semantics></math></span></span>&nbsp;είναι ακέραιοι χωρίς κοινό διαιρέτη (το κλάσμα είναι σε απλή μορφή).
 ```
 NEW:
 ```
-Ο Πύργος του Άιφελ στο Παρίσι.
+<p>Υποθέτουμε ότι ο \(\sqrt3\) είναι ρητός αριθμός:</p>
+\[\sqrt3=\frac ab,\]
+<p>όπου \(a,b\) είναι θετικοί ακέραιοι χωρίς κοινό διαιρέτη μεγαλύτερο του 1 (το κλάσμα είναι ανάγωγο).
 ```
-Evidence: Unsupported claim removed (see above).
+Evidence: ίδιο περιεχόμενο σε καθαρή LaTeX
 
+## 21 — Γιατί η √3 είναι άρρητος αριθμός; Απόδειξη με άτοπο βήμα προς βήμα
 OLD:
 ```
-Η Έμπνευση του Σχεδιασμού</h2>
-<p style="text-align: justify;">
-Ο 
+<p data-end="527" data-start="499">Αν υψώσουμε στο τετράγωνο:</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable width="100%"><mtr><mtd width="50%"></mtd><mtd><mrow><mn>3</mn><mo>=</mo><mfrac><msup><mi>a</mi><mn>2</mn></msup><msup><mi>b</mi><mn>2</mn></msup></mfrac><mspace width="1em"></mspace><mo>⇒</mo><mspace width="1em"></mspace><msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><mn>3</mn><msup><mi>b</mi><mn>2</mn></msup><mi mathvariant="normal">.</mi></mrow></mtd><mtd width="50%"></mtd><mtd><mtext>(1)</mtext></mtd></mtr></mtable><annotation encoding="application/x-tex">3=\frac{a^2}{b^2}\quad \Rightarrow \quad a^2=3b^2. \tag{1}</annotation></semantics></math></span></span></span><p data-end="751" data-start="596">Από την (1) προκύπτει ότι το <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">a^2</annotation></semantics></math></span></span>&nbsp;είναι πολλαπλάσιο του 3, άρα και το <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span></span>&nbsp;είναι πολλαπλάσιο του 3 (θεώρημα για τους πρώτους). Έστω <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>3</mn><mi>k</mi></mrow><annotation encoding="application/x-tex">a=3k</annotation></semantics></math></span></span>.<br data-end="744" data-start="741" />
+Τότε:</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>3</mn><mi>k</mi><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>=</mo><mn>3</mn><msup><mi>b</mi><mn>2</mn></msup><mspace width="1em"></mspace><mo>⇒</mo><mspace width="1em"></mspace><mn>9</mn><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><mn>3</mn><msup><mi>b</mi><mn>2</mn></msup><mspace width="1em"></mspace><mo>⇒</mo><mspace width="1em"></mspace><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><mn>3</mn><msup><mi>k</mi><mn>2</mn></msup><mi mathvariant="normal">.</mi></mrow></semantics></math></span></span></span><p data-end="883" data-start="840">Άρα και το <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span></span>&nbsp;είναι πολλαπλάσιο του 3.</p>
+<p data-end="1039" data-start="885">Συνεπώς τόσο το <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span></span>&nbsp;όσο και το <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span></span>&nbsp;έχουν κοινό παράγοντα το 3, σε αντίθεση με την αρχική μας υπόθεση ότι <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>a</mi><mi>b</mi></mfrac></mrow><annotation encoding="application/x-tex">\tfrac{a}{b}</annotation></semantics></math></span></span>&nbsp;είναι πλήρως απλοποιημένο.</p>
+<p data-end="1107" data-start="1041">Η αντίφαση αυτή δείχνει ότι η υπόθεση ήταν λανθασμένη. Επομένως:</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>3</mn></msqrt><mtext>&nbsp;είναι άρρητος αριθμός</mtext><mi mathvariant="normal">.</mi></mrow></semantics></math></span></span></span>
+
 ```
 NEW:
 ```
-Οστά και γερανοί: Ζυρίχη, 1866</h2>
-<p style="text-align: justify;">
-Ο 
-```
-Evidence: See the first edit.
+<p>Αν υψώσουμε στο τετράγωνο:</p>
+\[3=\frac{a^2}{b^2}\quad\Rightarrow\quad a^2=3b^2.\]
+<p style="text-align: justify;">Άρα το \(a^2\) είναι πολλαπλάσιο του 3. Επειδή ο 3 είναι πρώτος, και ο \(a\) είναι πολλαπλάσιο του 3. Έστω \(a=3k\). Τότε:</p>
+\[9k^2=3b^2\quad\Rightarrow\quad b^2=3k^2.\]
+<p style="text-align: justify;">Άρα και ο \(b\) είναι πολλαπλάσιο του 3. Οι \(a\) και \(b\) έχουν λοιπόν κοινό παράγοντα το 3, σε αντίθεση με την υπόθεση ότι το \(\frac ab\) είναι ανάγωγο.</p>
+<p style="text-align: justify;">Η αντίφαση δείχνει ότι η υπόθεση ήταν λανθασμένη. Επομένως ο \(\sqrt3\) είναι άρρητος αριθμός.</p>
 
+```
+Evidence: η απόδειξη ελέγχθηκε βήμα προς βήμα· αφαιρέθηκαν διπλά σύμβολα και αόρατοι χαρακτήρες
+
+## 22 — Τα δόντια του καρχαρία: Κατασκευή τετραγωνικών ριζών με κύκλους
 OLD:
 ```
- και η ομάδα του γνώριζαν ότι έπρεπε να κατασκευάσουν έναν 
-πύργο <strong>υψηλό, ελαφρύ αλλά και εξαιρετικά σταθερό</strong>.
+</article>
 ```
 NEW:
 ```
- και η ομάδα του έπρεπε να κατασκευάσουν έναν 
-πύργο <strong>υψηλό, ελαφρύ αλλά και εξαιρετικά σταθερό</strong>. Η μέθοδος που χρησιμοποίησαν έχει μια αναπάντεχη ιστορία.
+<div style="text-align: justify;"><b>Γιατί εμφανίζονται οι ρίζες.</b> Ο πρώτος κύκλος, με κέντρο \((0,0)\) και ακτίνα 1, περνά από το \((0,1)\) και τέμνει την ευθεία \(y=0\) στο \((1,0)\). Κάθε επόμενος κύκλος περνά από το τελευταίο σημείο και έχει κέντρο το άλλο από τα δύο κέντρα. Αν το τελευταίο σημείο έχει τετμημένη \(\sqrt n\), απέχει από το νέο κέντρο κατακόρυφα 1 και οριζόντια \(\sqrt n\), άρα η νέα ακτίνα είναι
+\[\sqrt{(\sqrt n)^2+1^2}=\sqrt{n+1}.\]
+Ο νέος κύκλος τέμνει την ευθεία που περνά από το κέντρο του στο σημείο με τετμημένη \(\sqrt{n+1}\). Έτσι οι ρίζες των αρτίων \(\sqrt2,\sqrt4,\sqrt6,\ldots\) βρίσκονται πάνω στη \(y=1\) και οι \(\sqrt1,\sqrt3,\sqrt5,\ldots\) πάνω στη \(y=0\).</div>
+</article>
 ```
-Evidence: Transition to the documented story.
+Evidence: αναλυτικά: ακτίνες 1, √2, √3, 2 με τομές (1,0), (√2,1), (√3,0), (2,1), όπως στην εικόνα
 
+## 23 — Δέκα αποδείξεις ότι ο √2 είναι άρρητος: Άρθρο της Μαθηματικής Επιθεώρησης
 OLD:
 ```
-Για να το πετύχουν, μελέτησαν τη φύση – και συγκεκριμένα τη δομή των ανθρώπινων 
-οστών. Το εξωτερικό
+Από το τεύχος 63 του περιοδικού Μαθηματική Επιθεώρηση.
 ```
 NEW:
 ```
-Το 1866 ο ανατόμος Georg Hermann von Meyer έδειξε στη Ζυρίχη τομές ανθρώπινων 
-οστών. Το εξωτερικό
+Το άρθρο του Χρήστου Δ. Στατερά, «Η πρώτη μεγάλη κρίση στην ιστορία των Μαθηματικών. Ο αριθμός √2 είναι άρρητος. Δέκα διαφορετικές αποδείξεις», είναι από το τεύχος 63 (2005) του περιοδικού Μαθηματική Επιθεώρηση. Ξεκινά με μια εισαγωγή για τους Πυθαγόρειους και τα ασύμμετρα μεγέθη και τελειώνει με βιβλιογραφία.<br />
+Αποδείξεις του άρθρου που θα βρείτε και σε ξεχωριστές αναρτήσεις: <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-1.html">με άρτιους και περιττούς</a>, <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-2.html">με πρώτους παράγοντες</a>, <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-4.html">με διαφορά τετραγώνων</a>, <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-5.html">με ρητές ρίζες πολυωνύμου</a>, <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-6.html">με τον ελάχιστο ακέραιο</a>, <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-7.html">με γραμμική άλγεβρα</a>, <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-8.html">με διαδοχικά τετράγωνα</a>, <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-9.html">με άπειρη κάθοδο</a> και <a href="https://www.eisatopon.gr/2012/01/o-sqrt2-10.html">με ανθυφαίρεση σε ορθογώνιο τρίγωνο</a>.
 ```
-Evidence: https://pmc.ncbi.nlm.nih.gov/articles/PMC3183195/ : «Culmann and von Meyer were both present at the gathering of the Society for Natural Science in Zurich in July 1866»
+Evidence: άνοιξα το PDF (12 σελίδες, σ. 115–126): συγγραφέας, τεύχος 63, 2005, δέκα αποδείξεις
 
+## 24 — Σπείρα του Θεόδωρου: Κατασκευή των ριζών και γιατί σταμάτησε στο √17
 OLD:
 ```
-δοκάρια που κατανέμουν ομοιόμορφα τις δυνάμεις.<p></p>
+— δάσκαλο του Πλάτωνα —
 ```
 NEW:
 ```
-δοκάρια, τις <em>δοκίδες</em>. Ο μηχανικός Karl Culmann, καθηγητής στη Ζυρίχη, παρατήρησε ότι οι δοκίδες μοιάζουν να 
-ακολουθούν τις γραμμές των κύριων τάσεων, όπως εκείνες που σχεδίαζε ο ίδιος για έναν γερανό.<p></p>
+— κατά την παράδοση δάσκαλο του Πλάτωνα —
 ```
-Evidence: https://pmc.ncbi.nlm.nih.gov/articles/PMC3183195/ : «Culmann suggested that the patterns appeared to be aligned along principal stress directions produced by functional loading»; «Culmann’s ‘crane’ … resembled an actual Fairbairn crane».
+Evidence: Wikipedia «Theodorus of Cyrene»: η μαθητεία του Πλάτωνα χαρακτηρίζεται αμφίβολη παράδοση
 
+## 24 — Σπείρα του Θεόδωρου: Κατασκευή των ριζών και γιατί σταμάτησε στο √17
 OLD:
 ```
-Αυτή η φυσική αρχιτεκτονική ενέπνευσε τον Eiffel να χρησιμοποιήσει 
-<strong>δικτυωτές σιδερένιες δοκούς</strong>, ώστε η κατασκευή να είναι ταυτόχρονα 
-<strong>ανθεκτική</strong> και <strong>ελαφριά</strong>. 
-Κάθε τμήμα του πύργου αποτελείται από μικρότερες, πανομοιότυπες δομές, 
-δημιουργώντας ένα σύστημα <em>δομικής αλληλοενίσχυσης</em>.
+<strong>Σημείωση:</strong> Η σπείρα συχνά αποδίδεται εσφαλμένα σε άλλους μαθηματικούς σε
+δημοφιλείς αναπαραγωγές — η σωστή απόδοση είναι στον <strong>Θεόδωρο τον Κυρηναίο</strong>, όχι
+σε άλλον αρχαίο Έλληνα μαθηματικό.
 ```
 NEW:
 ```
-Ο Culmann ήταν ο θεμελιωτής της <strong>γραφικής στατικής</strong>, και ένας από τους φοιτητές του, 
-ο Maurice Koechlin, σχεδίασε αργότερα τον πύργο ως μηχανικός του Eiffel. Αυτή είναι η τεκμηριωμένη σύνδεση: 
-όχι ότι ο πύργος αντέγραψε τα οστά, αλλά ότι η ίδια μέθοδος εξηγεί και τα δύο. Οι 
-<strong>δικτυωτές σιδερένιες δοκοί</strong> βάζουν υλικό εκεί όπου περνούν οι δυνάμεις, ώστε η κατασκευή να είναι ταυτόχρονα 
-<strong>ανθεκτική</strong> και <strong>ελαφριά</strong>.
+<strong>Σημείωση:</strong> Για την αρρητότητα των ριζών ως το 17 έχουμε τη μαρτυρία του πλατωνικού «Θεαίτητου». Το ότι ο Θεόδωρος χρησιμοποίησε αυτή τη σπείρα είναι εικασία. Μέχρι την υποτείνουσα \(\sqrt{17}\) οι γωνίες των τριγώνων στο κέντρο έχουν άθροισμα περίπου \(351{,}2^\circ\), ενώ με το επόμενο τρίγωνο ξεπερνούν τις \(360^\circ\).
 ```
-Evidence: Koechlin «between 1873 and 1877 studied civil engineering at the Polytechnikum Zürich under Carl Culmann»: https://en.wikipedia.org/w/index.php?title=Maurice_Koechlin&action=raw ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3183195/ : «Culmann’s main work, published in 1866 … “Graphical Statics”».
+Evidence: Σ τοξεφ(1/√k): 351,15° για k≤16, 364,78° για k≤17· Wikipedia για τον Θεαίτητο 147d
 
+## 28 — Πώς βρίσκουμε τα √2, √3 και √5 με δύο ίσους κύκλους σε πλέγμα;
 OLD:
 ```
-εξασφαλίζοντας τη βέλτιστη ισορροπία. 
-Αυτός ο συνδυασμός <strong>μαθηματικών υπολογισμών</strong> και 
-<strong>βιομιμητικής έμπνευσης</strong> κάνει τον Πύργο του Άιφελ 
-ένα μοναδικό παράδειγμα εφαρμογής των μαθηματικών στη μηχανική.
+</article>
 ```
 NEW:
 ```
-ώστε να βρίσκεται η δύναμη σε κάθε δοκό. 
-Ο ίδιος ο Eiffel εξήγησε το 1887 ότι το σχήμα το υπαγόρευσε ο <strong>άνεμος</strong>: η καμπυλότητα των τεσσάρων 
-ακμών είναι αυτή που έδωσαν οι <strong>μαθηματικοί υπολογισμοί</strong>.
+<div style="text-align: justify;"><b>Τι δείχνει το σχήμα.</b> Δύο κύκλοι ακτίνας 1, ο ένας με κέντρο πάνω στον άλλο, μέσα σε πλέγμα με βήμα 1.<br />
+• \(\sqrt1\): η ακτίνα, όσο και το βήμα του πλέγματος.<br />
+• \(\sqrt2\): η διαγώνιος τετραγώνου πλευράς 1.<br />
+• \(\sqrt3\): η κοινή χορδή των κύκλων. Απέχει \(\frac12\) από κάθε κέντρο, άρα έχει μήκος \(2\sqrt{1-\frac14}=\sqrt3\).<br />
+• \(\sqrt4\): η διάμετρος.<br />
+• \(\sqrt5\): η υποτείνουσα ορθογωνίου τριγώνου με κάθετες πλευρές 1 και 2.<br />
+Από τα πέντε μήκη, τα \(\sqrt1=1\) και \(\sqrt4=2\) είναι ρητά και τα υπόλοιπα άρρητα.</div>
+</article>
 ```
-Evidence: «What phenomenon did I have to give primary concern in designing the Tower? It was wind resistance. Well, I hold that the curvature of the monument’s four outer edges, which is as the mathematical calculations have dictated it should be …» (Eiffel, Le Temps, 14 February 1887) quoted in https://plus.maths.org/shaped-wind
+Evidence: συντεταγμένες από την εικόνα: κέντρα σε απόσταση 1, χορδή √3, τμήμα (1,2) μήκους √5
 
+## 31 — Άπειρες σειρές και άπειρα γινόμενα που δίνουν τη √2 και το 1/√2
 OLD:
 ```
-Όταν η Φύση Διδάσκει την Τεχνολογία</h2>
+<b>[1]</b>. $1 + \sum_{n=1}^{\infty} \dfrac{(-1)^{n-1}}{2^{2n}(2n-1)} \binom{2n}{n}=$&nbsp;<div style="text-align: right;">$= 1 + \dfrac{1}{2} - \dfrac{1}{2 \cdot 4} + \dfrac{1 \cdot 3}{2 \cdot 4 \cdot 6} - +\cdots = \sqrt{2}$</div><div style="text-align: left;"><b>[2]</b>. $1 + \sum_{n=1}^{\infty} \dfrac{(-1)^{n}}{2^{2n}} \binom{2n}{n} = $</div><div style="text-align: right;">$=1 - \dfrac{1}{2} + \dfrac{1 \cdot 3}{2 \cdot 4} - \dfrac{1 \cdot 3 \cdot 5}{2 \cdot 4 \cdot 6} + -\cdots = \dfrac{1}{\sqrt{2}}$</div>
 ```
 NEW:
 ```
-Μια μέθοδος, δύο κατασκευές</h2>
+<div><b>[1]</b>
+\[\begin{aligned}&1+\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{2^{2n}(2n-1)}\binom{2n}{n}\\&=1+\frac12-\frac{1}{2\cdot4}+\frac{1\cdot3}{2\cdot4\cdot6}-\cdots=\sqrt2\end{aligned}\]
+<b>[2]</b>
+\[\begin{aligned}&1+\sum_{n=1}^{\infty}\frac{(-1)^{n}}{2^{2n}}\binom{2n}{n}\\&=1-\frac12+\frac{1\cdot3}{2\cdot4}-\frac{1\cdot3\cdot5}{2\cdot4\cdot6}+\cdots=\frac{1}{\sqrt2}\end{aligned}\]</div>
 ```
-Evidence: Heading follows the corrected content.
+Evidence: αριθμητικά, 20.000 όροι: [1] → √2 και [2] → 1/√2· σπάσιμο γραμμών για οθόνη 390 px
 
+## 31 — Άπειρες σειρές και άπειρα γινόμενα που δίνουν τη √2 και το 1/√2
 OLD:
 ```
-Η έμπνευση από τα οστά μας δείχνει πώς η <strong>φύση</strong> μπορεί να 
-καθοδηγεί την <strong>τεχνολογία</strong>, προσφέροντας λύσεις που είναι 
-ταυτόχρονα ανθεκτικές, κομψές και αποτελεσματικές.
+<div style="text-align: left;"><b>[3]</b>. $\prod_{n=1}^{\infty} \left( 1 + \dfrac{(-1)^{n+1}}{2n-1} \right) =$</div><div style="text-align: right;">$= \left( 1 + \dfrac{1}{1} \right) \left( 1 - \dfrac{1}{3} \right) \left( 1 + \dfrac{1}{5} \right) \left( 1 - \dfrac{1}{7} \right) \cdots = \sqrt{2}$</div><div style="text-align: left;"><b>[4]</b>. $\prod_{n=1}^{\infty} \left( 1 - \dfrac{1}{4(2n-1)^2} \right) =$</div><div style="text-align: right;">$= \dfrac{1 \cdot 3}{2 \cdot 2} \cdot \dfrac{5 \cdot 7}{6 \cdot 6} \cdot \dfrac{9 \cdot 11}{10 \cdot 10} \cdot \dfrac{13 \cdot 15}{14 \cdot 14} \cdots = \dfrac{1}{\sqrt{2}}$</div>
+
 ```
 NEW:
 ```
-Η σύγκρισή του με τα οστά παραμένει χρήσιμη: και στις δύο περιπτώσεις 
-το υλικό μπαίνει κυρίως εκεί όπου περνούν οι φορτίσεις, και γι’ αυτό λίγο υλικό αντέχει πολύ.
-```
-Evidence: Same correction.
+<div><b>[3]</b>
+\[\begin{aligned}&\prod_{n=1}^{\infty}\left(1+\frac{(-1)^{n+1}}{2n-1}\right)\\&=\left(1+\frac11\right)\left(1-\frac13\right)\cdots=\sqrt2\end{aligned}\]
+<b>[4]</b>
+\[\begin{aligned}&\prod_{n=1}^{\infty}\left(1-\frac{1}{4(2n-1)^2}\right)\\&=\frac{1\cdot3}{2\cdot2}\cdot\frac{5\cdot7}{6\cdot6}\cdots=\frac{1}{\sqrt2}\end{aligned}\]</div>
+<div style="text-align: justify;"><b>Από πού προκύπτουν.</b> Οι [1] και [2] είναι οι διωνυμικές σειρές των \((1+x)^{1/2}\) και \((1+x)^{-1/2}\) για \(x=1\). Ο [4] είναι το γινόμενο του συνημιτόνου
+\[\text{συν}\,\frac{\pi x}{2}=\prod_{n=1}^{\infty}\left(1-\frac{x^2}{(2n-1)^2}\right)\]
+για \(x=\frac12\), αφού \(\text{συν}\,\frac{\pi}{4}=\frac1{\sqrt2}\). Στον [3], κάθε ζεύγος διαδοχικών παραγόντων είναι ο αντίστροφος του αντίστοιχου παράγοντα του [4]:
+\[\begin{aligned}&\left(1+\frac1{4k-3}\right)\left(1-\frac1{4k-1}\right)\\&=\frac{(4k-2)^2}{(4k-3)(4k-1)}.\end{aligned}\]</div>
 
+```
+Evidence: γινόμενα με 200.000 παράγοντες: διαφορά 3·10⁻⁶ και 2·10⁻⁷ από √2 και 1/√2· ταυτότητα ζευγών αλγεβρικά
+
+## 32 — Είναι η ρίζα τάξης √2 του 2 ίση με τη δύναμη √2^√2; Έλεγχος με εκθέτες
 OLD:
 ```
-alt="Η Έμπνευση του Σχεδιασμού"
+</article>
 ```
 NEW:
 ```
-alt="Προσωπογραφία του Gustave Eiffel"
+<div style="text-align: justify;">Είναι σωστή η ισότητα της εικόνας;
+\[\sqrt[\sqrt2]{2}=\sqrt2^{\,\sqrt2}\]</div>
+<details><summary>Απάντηση</summary>
+<div style="text-align: justify;">Ναι, είναι αληθινή. Γράφουμε και τα δύο μέλη ως δυνάμεις του 2:
+\[\begin{aligned}\sqrt[\sqrt2]{2}&=2^{\frac{1}{\sqrt2}}=2^{\frac{\sqrt2}{2}},\\ \sqrt2^{\,\sqrt2}&=\left(2^{\frac12}\right)^{\sqrt2}=2^{\frac{\sqrt2}{2}}.\end{aligned}\]
+Η κοινή τιμή είναι περίπου \(1{,}6325\).</div></details>
+</article>
 ```
-Evidence: The picture is a portrait of Eiffel.
+Evidence: mpmath: και τα δύο μέλη 1,632526919…
 
-## 5 — Tower of Pisa
+## 33 — Γεωμετρική απόδειξη του Tom Apostol ότι ο √2 είναι άρρητος αριθμός
 OLD:
 ```
-Λόγω του προβλήματος, οι εργασίες κατασκευής διακόπηκαν για περίπου έναν αιώνα, κάτι που επέτρεψε στο έδαφος να σταθεροποιηθεί.
-```
-NEW:
-```
-Οι εργασίες διακόπηκαν για σχεδόν έναν αιώνα, επειδή η Πίζα πολεμούσε σχεδόν συνεχώς με γειτονικές πόλεις, όπως η Γένοβα, η Λούκα και η Φλωρεντία. Η διακοπή αυτή έδωσε χρόνο στο έδαφος να σταθεροποιηθεί.
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Leaning_Tower_of_Pisa&action=raw : «Construction was subsequently halted for the better part of a century, as the Republic of Pisa was almost continually engaged in battles with Genoa, Lucca, and Florence. This allowed time for the underlying soil to settle.»
-
-OLD:
-```
-αφήνοντας να πέσουν από διαφορετικά ύψη δύο σφαίρες και αποδεικνύοντας
-```
-NEW:
-```
-αφήνοντας να πέσουν από το ίδιο ύψος δύο σφαίρες διαφορετικής μάζας και αποδεικνύοντας
-```
-Evidence: The legend is about two spheres of different mass dropped together from the same height (also in the blog post 8872166023524198228 «σφαίρες διαφορετικών μαζών»); from different heights the times differ, t = √(2h/g).
-
-OLD:
-```
-αρχιτεκτονικά θαύματα της εποχής και έγινε διάσημος σε όλη την Ευρώπη.
-```
-NEW:
-```
-αρχιτεκτονικά έργα της εποχής.
-```
-Evidence: «famous all over Europe» in 1372: no source found.
-
-OLD:
-```
-όταν η κλίση είχε φτάσει στις 5,5 μοίρες σε ανησυχητικά επίπεδα.
-```
-NEW:
-```
-όταν η κλίση έφτασε σε ανησυχητικά επίπεδα: 5,5 μοίρες το 1990.
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Leaning_Tower_of_Pisa&action=raw : «By 1990, the tilt had reached 5.5 degrees». Broken syntax.
-
-OLD:
-```
-Οι ειδικοί αφαίρεσαν τόνους χώματος από τη βόρεια πλευρά, χρησιμοποιώντας αντίβαρα και συστήματα υποστήριξης. Τελικά, η κλίση μειώθηκε στις 3,97 μοίρες, εξασφαλίζοντας τη σταθερότητα του πύργου για τα επόμενα 300 χρόνια, σύμφωνα με τους επιστήμονες.
-```
-NEW:
-```
-Οι ειδικοί έβαλαν στη βόρεια πλευρά αντίβαρα από μόλυβδο, 870 τόνους, και ύστερα αφαίρεσαν από εκεί περίπου 70 τόνους χώματος. Η κλίση μειώθηκε στις 3,97 μοίρες, που σε ύψος περίπου 56 μέτρων σημαίνει ότι η κορυφή προεξέχει περίπου 3,9 μέτρα: 56,28 · εφ 3,97° ≈ 3,9. Ο πύργος άνοιξε ξανά στις 15 Δεκεμβρίου 2001 και οι μηχανικοί εκτίμησαν ότι θα μείνει σταθερός για τουλάχιστον 200 ως 300 χρόνια.
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Leaning_Tower_of_Pisa&action=raw : «870 tonnes of lead counterweights were added»; «70 metric ton of soil were removed»; «reopened to the public on 15 December 2001, and was declared stable for at least another 300 years»; 2008: «stable for at least 200 years»; tan(3.97°)·(55.86+56.70)/2 = 3.906 (computed).
-
-OLD:
-```
-προσελκύοντας πάνω από 5 εκατομμύρια επισκέπτες κάθε χρόνο
-```
-NEW:
-```
-με εκατομμύρια επισκέπτες κάθε χρόνο
-```
-Evidence: The figure «over 5 million» rests only on a private ticket-tour site (leaningtowerpisa.com) cited by Wikipedia; softened.
-
-OLD:
-```
-alt="Η Αρχή μιας Αναπάντεχης Κλίσης"
-```
-NEW:
-```
-alt="Ο Κεκλιμένος Πύργος της Πίζας: φωτογραφία και τομή με τα ύψη των ορόφων σε μέτρα"
-```
-Evidence: Alt text describes what is seen.
-
-## 6 — Percentage error
-OLD:
-```
-\[
-\text{Ποσοστό σφάλματος}
-=
-\frac{|\text{μετρούμενη τιμή} - \text{πραγματική τιμή}|}
-{\text{πραγματική τιμή}}
-\times 100\%
-\]
-</div>
-```
-NEW:
-```
-\[
-\begin{aligned}
-&\text{Ποσοστό σφάλματος}=\\
-&\quad\frac{|\text{μετρούμενη τιμή} - \text{πραγματική τιμή}|}
-{|\text{πραγματική τιμή}|}\cdot 100\%
-\end{aligned}
-\]
-</div>
-
 <p>
-Η πραγματική τιμή πρέπει να είναι διαφορετική από το 0. Η απόλυτη τιμή στον παρονομαστή χρειάζεται όταν η πραγματική τιμή είναι αρνητική, π.χ. μια θερμοκρασία −5 °C.
+Τώρα έρχεται η όμορφη γεωμετρική ιδέα. Με την κατασκευή των κατάλληλων τόξων, όπως φαίνεται στο σχήμα, μέσα από το αρχικό τρίγωνο προκύπτει <strong>ένα νέο, μικρότερο ισοσκελές ορθογώνιο τρίγωνο</strong>.
+</p>
+```
+NEW:
+```
+<p>
+Στο σχήμα είναι \(AB=BC=n\) και \(AC=m\). Με κέντρο το \(A\) γράφουμε τα τόξα \(BD\) και \(CE\), οπότε \(AD=AB=n\) και \(AE=AC=m\). Τα τρίγωνα \(ABC\) και \(ADE\) είναι ίσα, γιατί έχουν δύο πλευρές ίσες και κοινή τη γωνία \(A\). Άρα η γωνία στο \(D\) είναι ορθή και οι γωνίες στα \(E\) και \(C\) είναι \(45^\circ\).
 </p>
 
-```
-Evidence: For a true value −5 and a measured −4 the old formula gives 1/(−5)·100% = −20%, a negative «error»; with |·| it is 20%. For 0 the quotient is undefined. The formula was 541 px wide on a 390 px phone; it is now on two lines.
-
-OLD:
-```
+<p>
+Το τρίγωνο \(EBF\) είναι ορθογώνιο και ισοσκελές, άρα \(BF=BE=m-n\). Όμοια, στο ορθογώνιο ισοσκελές τρίγωνο \(FDC\) είναι \(DF=DC=m-n\), και η υποτείνουσά του είναι
+</p>
+<div style="margin: 18px 0px; text-align: center;">
 \[
-\text{Percentage error}
-=
-\frac{|\text{measured value} - \text{true value}|}
-{\text{true value}}
-\times 100\%
+\begin{aligned}FC&=BC-BF\\&=n-(m-n)=2n-m.\end{aligned}
 \]
 </div>
+<p>
+Έτσι προκύπτει <strong>ένα νέο, μικρότερο ισοσκελές ορθογώνιο τρίγωνο</strong>, με κάθετες πλευρές \(m-n\) και υποτείνουσα \(2n-m\).
+</p>
+```
+Evidence: sympy: (2n−m)²−2(m−n)²=0 όταν m²=2n²· τα μήκη συμφωνούν με το σχήμα
+
+## 34 — Μπορούμε να κατασκευάσουμε το √7; Τι ισχύει με τους κύβους και τι όχι
+OLD:
+```
+√1, √2, √3, √5, √6, √8, √10, √13, √14
 ```
 NEW:
 ```
-\[
-\begin{aligned}
-&\text{Percentage error}=\\
-&\quad\frac{|\text{measured value} - \text{true value}|}
-{|\text{true value}|}\cdot 100\%
-\end{aligned}
-\]
-</div>
+√1, √2, √3, √4, √5, √6, √8, √9, √10, √11, √12, √13, √14
+```
+Evidence: οι ετικέτες που διάβασα στην εικόνα
 
+## 34 — Μπορούμε να κατασκευάσουμε το √7; Τι ισχύει με τους κύβους και τι όχι
+OLD:
+```
 <p>
-The true value must not be 0. The absolute value in the denominator matters when the true value is negative, e.g. a temperature of −5 °C.
+Δεν υπάρχει καμία «απαγόρευση» για το √7.
 </p>
 
-```
-Evidence: Same correction in the English version. The formula was 541 px wide on a 390 px phone; it is now on two lines.
-
-OLD:
-```
-\text{Ποσοστό σφάλματος}
-=
-\frac{|47 - 50|}{50} \times 100\%
-=
-6\%
-```
-NEW:
-```
-\begin{aligned}
-&\text{Ποσοστό σφάλματος}=\\
-&\quad\frac{|47 - 50|}{|50|}\cdot 100\% = 6\%
-\end{aligned}
-```
-Evidence: Two lines for the phone; 3/50 = 6%.
-
-OLD:
-```
-\text{Percentage error}
-=
-\frac{|47 - 50|}{50} \times 100\%
-=
-6\%
-```
-NEW:
-```
-\begin{aligned}
-&\text{Percentage error}=\\
-&\quad\frac{|47 - 50|}{|50|}\cdot 100\% = 6\%
-\end{aligned}
-```
-Evidence: Two lines for the phone.
-
-OLD:
-```
 <p>
-Εδώ ακριβώς εμφανίζεται
-```
-NEW:
-```
-<p>
-Εδώ εμφανίζεται
-```
-Evidence: Wording.
+Απλώς η συγκεκριμένη κατασκευή:
+</p>
 
-OLD:
-```
-(percentage error)</strong>.
-```
-NEW:
-```
-(percentage error)</strong>, ή αλλιώς του εκατοστιαίου σχετικού σφάλματος.
-```
-Evidence: The Greek school term, for search.
-
-OLD:
-```
-alt="Illustration explaining percentage error in measurements"
-```
-NEW:
-```
-alt="Χάρακας, μετροταινία και διάγραμμα με τον τίτλο Percentage Error"
-```
-Evidence: Greek alt text.
-
-## 7 — Indeterminate coefficients
-OLD:
-```
-<div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkf4AGb4WtzKbOGnuZ6AaKrYn1o7vEhKajMS8V4WAh1YbAo6qBOZOA0tadYHQlE8cnTxBgubR3Wo9xolD9ohPKWAuOQgHMPu-eydIhyphenhyphenDiB-MuqLdOYsckXeW5aZS5ysWV8WuB5AFvY-nszE0yh7lFuNxoPQW3VQ3sfTItuycEV3yTFWBLWYNWQOGOOdBA/s1280/image%20(10).jpg" style="margin-left: 1em; margin-right: 1em;"><img alt="Illustration of the Method of Indeterminate Coefficients for a finite sum on a math blackboard." border="0" data-original-height="720" data-original-width="1280" height="360" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkf4AGb4WtzKbOGnuZ6AaKrYn1o7vEhKajMS8V4WAh1YbAo6qBOZOA0tadYHQlE8cnTxBgubR3Wo9xolD9ohPKWAuOQgHMPu-eydIhyphenhyphenDiB-MuqLdOYsckXeW5aZS5ysWV8WuB5AFvY-nszE0yh7lFuNxoPQW3VQ3sfTItuycEV3yTFWBLWYNWQOGOOdBA/w640-h360/image%20(10).jpg" width="640" /></a></div>
-```
-NEW:
-```
-
-```
-Evidence: The picture (AI blackboard) states a false chain: «Σ k(k+1) = √(k²+k + ·√) (k²)+(·k) = n(n+1)(n+2)/3», with an upper limit k instead of n. Computed with sympy: Σ k(k+1) = n(n+1)(n+2)/3. Remove the picture.
-
-OLD:
-```
-$<span class="katex-display">\sum_{k=1}^{n} f(k)$</span>
-```
-NEW:
-```
-$\sum_{k=1}^{n} f(k)$
-```
-Evidence: The opening $ stood outside the <span> and the closing $ inside it, so MathJax could not pair them and printed raw LaTeX.
-
-OLD:
-```
-$<span class="katex-display">S(n)=\sum_{k=1}^{n} k(k+1)$</span></h3>
-```
-NEW:
-```
-$S(n)=\sum_{k=1}^{n} k(k+1)$</h3>
-```
-Evidence: The opening $ stood outside the <span> and the closing $ inside it, so MathJax could not pair them and printed raw LaTeX.
-
-OLD:
-```
-$<span class="katex-display">A_0, A_1, A_2, A_3$</span>
-```
-NEW:
-```
-$A_0, A_1, A_2, A_3$
-```
-Evidence: The opening $ stood outside the <span> and the closing $ inside it, so MathJax could not pair them and printed raw LaTeX.
-
-OLD:
-```
-Για να βρούμε το $<span class="katex-display">A_0$</span>
-```
-NEW:
-```
-Για να βρούμε το $A_0$
-```
-Evidence: The opening $ stood outside the <span> and the closing $ inside it, so MathJax could not pair them and printed raw LaTeX.
-
-OLD:
-```
-$<span class="katex-display">S(n+1)-S(n)$</span>
-```
-NEW:
-```
-$S(n+1)-S(n)$
-```
-Evidence: The opening $ stood outside the <span> and the closing $ inside it, so MathJax could not pair them and printed raw LaTeX.
-
-OLD:
-```
-$<span class="katex-display">f(n+1)$</span>
-```
-NEW:
-```
-$f(n+1)$
-```
-Evidence: The opening $ stood outside the <span> and the closing $ inside it, so MathJax could not pair them and printed raw LaTeX.
-
-OLD:
-```
-<span class="katex-display">A_0, A_1, A_2, A_3</span> are
-```
-NEW:
-```
-$A_0, A_1, A_2, A_3$ are
-```
-Evidence: Raw LaTeX without delimiters.
-
-OLD:
-```
-To find <span class="katex-display">A_0</span>
-```
-NEW:
-```
-To find $A_0$
-```
-Evidence: Raw LaTeX without delimiters.
-
-OLD:
-```
-4\boxed{S(n)
-```
-NEW:
-```
-$\boxed{S(n)
-```
-Evidence: «4» typed instead of «$»: the box was not rendered.
-
-OLD:
-```
-<li>Αν η διαφορά δύο πολυωνύμων είναι βαθμού 2, τότε το καθένα τους είναι το πολύ βαθμού 3.</li>
-```
-NEW:
-```
-<li>Αν ένα πολυώνυμο P(n) έχει βαθμό m ≥ 1, τότε η διαφορά P(n+1) − P(n) έχει βαθμό ακριβώς m − 1.</li>
-```
-Evidence: False as stated: n⁵+n² and n⁵ differ by a polynomial of degree 2. What is used is that the difference S(n+1)−S(n) of one polynomial has degree exactly one less than the polynomial.
-
-OLD:
-```
-<li>Συνεπώς, το
-```
-NEW:
-```
-<li>Εδώ η διαφορά έχει βαθμό 2. Συνεπώς, το
-```
-Evidence: Follows the corrected step.
-
-OLD:
-```
-<li>If the difference of two polynomials has degree 2, then each of them has degree at most 3.</li>
-```
-NEW:
-```
-<li>If a polynomial P(n) has degree m ≥ 1, then the difference P(n+1) − P(n) has degree exactly m − 1.</li>
-```
-Evidence: False as stated: n⁵+n² and n⁵ differ by a polynomial of degree 2. What is used is that the difference S(n+1)−S(n) of one polynomial has degree exactly one less than the polynomial.
-
-OLD:
-```
-<li>Hence 
-```
-NEW:
-```
-<li>Here the difference has degree 2. Hence 
-```
-Evidence: Follows the corrected step.
-
-OLD:
-```
-το άθροισμα συνήθως είναι πολυώνυμο
-```
-NEW:
-```
-το άθροισμα είναι πάντα πολυώνυμο
-```
-Evidence: Always, not «usually» (Faulhaber): the difference operator maps polynomials of degree m+1 onto those of degree m.
-
-OLD:
-```
-the sum is usually a polynomial
-```
-NEW:
-```
-the sum is always a polynomial
-```
-Evidence: Same.
-
-OLD:
-```
-🧰 Ασκήσεις με απάντηση
-```
-NEW:
-```
-🧰 Ασκήσεις
-```
-Evidence: The exercises give no answers next to them; answers added below.
-
-OLD:
-```
-🧰 Exercises with answer
-```
-NEW:
-```
-🧰 Exercises
-```
-Evidence: Same.
-
-OLD:
-```
-εφαρμόστε ξανά τη μέθοδο των απροσδιόριστων συντελεστών.
-  </p>
-
-```
-NEW:
-```
-εφαρμόστε ξανά τη μέθοδο των απροσδιόριστων συντελεστών.
-  </p>
-  <details>
-  <summary>Οι συντελεστές</summary>
-  <p>Άσκηση 1: $A_0=0,\ A_1=\frac{1}{6},\ A_2=\frac{1}{2},\ A_3=\frac{1}{3}.$</p>
-  <p>Άσκηση 2: $A_0=A_1=A_3=0,\ A_2=-1,\ A_4=2.$</p>
-  </details>
-
-```
-Evidence: sympy: Σk² = n³/3 + n²/2 + n/6; Σ(2k−1)³ = 2n⁴ − n².
-
-OLD:
-```
-apply again the Method of Indeterminate Coefficients.
-  </p>
-
-```
-NEW:
-```
-apply again the Method of Indeterminate Coefficients.
-  </p>
-  <details>
-  <summary>The coefficients</summary>
-  <p>Exercise 1: $A_0=0,\ A_1=\frac{1}{6},\ A_2=\frac{1}{2},\ A_3=\frac{1}{3}.$</p>
-  <p>Exercise 2: $A_0=A_1=A_3=0,\ A_2=-1,\ A_4=2.$</p>
-  </details>
-
-```
-Evidence: sympy: Σk² = n³/3 + n²/2 + n/6; Σ(2k−1)³ = 2n⁴ − n².
-
-OLD:
-```
-">$S(n)=\sum_{k=1}^{n} k(k+1) = 1\cdot 2 + 2\cdot 3 + \cdots + n(n+1).$
-```
-NEW:
-```
-">$S(n)=\sum_{k=1}^{n} k(k+1)$ $= 1\cdot 2 + 2\cdot 3 + \cdots + n(n+1).$
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split.
-
-OLD:
-```
-">$S(n+1) = \sum_{k=1}^{n+1} k(k+1) = S(n) + (n+1)(n+2).$
-```
-NEW:
-```
-">$S(n+1) = \sum_{k=1}^{n+1} k(k+1)$ $= S(n) + (n+1)(n+2).$
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split.
-
-OLD:
-```
-">$S(n+1) = A_0 + A_1 (n+1) + A_2 (n+1)^2 + A_3 (n+1)^3.$
-```
-NEW:
-```
-">$S(n+1) = A_0 + A_1 (n+1)$ $+ A_2 (n+1)^2 + A_3 (n+1)^3.$
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split.
-
-OLD:
-```
-">$S(n+1) - S(n) \equiv A_1 + A_2(2n+1) + A_3(3n^2+3n+1).$
-```
-NEW:
-```
-">$S(n+1) - S(n) \equiv A_1 + A_2(2n+1)$ $+ A_3(3n^2+3n+1).$
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split.
-
-OLD:
-```
-
-      $S(n)=\sum_{k=1}^{n} k(k+1) = 1\cdot 2 + 2\cdot 3 + \cdots + n(n+1).$
-```
-NEW:
-```
-
-      $S(n)=\sum_{k=1}^{n} k(k+1)$ $= 1\cdot 2 + 2\cdot 3 + \cdots + n(n+1).$
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split.
-
-OLD:
-```
-
-      $S(n+1) = \sum_{k=1}^{n+1} k(k+1) = S(n) + (n+1)(n+2).$
-```
-NEW:
-```
-
-      $S(n+1) = \sum_{k=1}^{n+1} k(k+1)$ $= S(n) + (n+1)(n+2).$
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split.
-
-OLD:
-```
-
-      $S(n+1) = A_0 + A_1 (n+1) + A_2 (n+1)^2 + A_3 (n+1)^3.$
-```
-NEW:
-```
-
-      $S(n+1) = A_0 + A_1 (n+1)$ $+ A_2 (n+1)^2 + A_3 (n+1)^3.$
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split.
-
-OLD:
-```
-
-      $S(n+1) - S(n) \equiv A_1 + A_2(2n+1) + A_3(3n^2+3n+1).$
-```
-NEW:
-```
-
-      $S(n+1) - S(n) \equiv A_1 + A_2(2n+1)$ $+ A_3(3n^2+3n+1).$
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split.
-
-OLD:
-```
-<p><span class="katex-display">$\begin{cases}
-    n^2:\quad 1 = 3A_3 \Rightarrow A_3 = \frac{1}{3},\\[4pt]
-    n:\quad 3 = 2A_2 + 3A_3 = 2A_2 + 1 \Rightarrow A_2 = 1,\\[4pt]
-    1:\quad 2 = A_1 + A_2 + A_3 = A_1 + 1 + \frac{1}{3} \Rightarrow A_1 = \frac{2}{3}.
-    \end{cases}$</span></p>
-```
-NEW:
-```
 <ul>
-    <li>Συντελεστές του $n^2$: $1 = 3A_3$, άρα $A_3 = \frac{1}{3}$.</li>
-    <li>Συντελεστές του $n$: $3 = 2A_2 + 3A_3 = 2A_2 + 1$, άρα $A_2 = 1$.</li>
-    <li>Σταθεροί όροι: $2 = A_1 + A_2 + A_3$ $= A_1 + 1 + \frac{1}{3}$, άρα $A_1 = \frac{2}{3}$.</li>
-  </ul>
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split. The brace also suggested that n², n and 1 were unknowns of the system.
-
-OLD:
-```
-<p>
-    <span class="katex-display">
-   $ \begin{cases}
-    n^2:\quad 1 = 3A_3 \Rightarrow A_3 = \frac{1}{3},\\[4pt]
-    n:\quad 3 = 2A_2 + 3A_3 = 2A_2 + 1 \Rightarrow A_2 = 1,\\[4pt]
-    1:\quad 2 = A_1 + A_2 + A_3 = A_1 + 1 + \frac{1}{3} \Rightarrow A_1 = \frac{2}{3}.
-    \end{cases}$
-    </span>
-  </p>
-```
-NEW:
-```
-<ul>
-    <li>Coefficients of $n^2$: $1 = 3A_3$, so $A_3 = \frac{1}{3}$.</li>
-    <li>Coefficients of $n$: $3 = 2A_2 + 3A_3 = 2A_2 + 1$, so $A_2 = 1$.</li>
-    <li>Constant terms: $2 = A_1 + A_2 + A_3$ $= A_1 + 1 + \frac{1}{3}$, so $A_1 = \frac{2}{3}$.</li>
-  </ul>
-```
-Evidence: Longer than the 390 px of a phone (rendered 465–511 px in Chromium); inline math does not wrap, so it is split. The brace also suggested that n², n and 1 were unknowns of the system.
-
-## 8 — Runge phenomenon
-OLD:
-```
-(lang === 'gr')
-```
-NEW:
-```
-(lang === 'el')
-```
-Evidence: The Greek button calls setLang('el') but the script compared with 'gr': a click on «Ελληνικά» hid both versions.
-
-OLD:
-```
-<p><em>Πηγή έμπνευσης: Big Internet Math-Off 2018 (The Aperiodical)</em></p>
-```
-NEW:
-```
-<p><em>Πηγή: Matthew Scroggs, <a href="https://www.mscroggs.co.uk/blog/57">Runge’s Phenomenon</a>, γραμμένο για το Big Internet Math-Off 2018 (The Aperiodical)</em></p>
-```
-Evidence: https://www.mscroggs.co.uk/blog/57 : «This is a post I wrote for round 2 of The Aperiodical’s Big Internet Math-Off 2018. As I went out in round 1 …»; the two animations come from there.
-
-OLD:
-```
-<p><em>Inspired by a post for the Big Internet Math-Off 2018 (The Aperiodical)</em></p>
-```
-NEW:
-```
-<p><em>Source: Matthew Scroggs, <a href="https://www.mscroggs.co.uk/blog/57">Runge’s Phenomenon</a>, written for the Big Internet Math-Off 2018 (The Aperiodical)</em></p>
-```
-Evidence: Same.
-
-OLD:
-```
-ο οποίος το περιέγραψε στις αρχές του 20ού αιώνα.
-```
-NEW:
-```
-ο οποίος το περιέγραψε το 1901. Το κλασικό παράδειγμα είναι η f(x) = 1/(1 + 25x²): είναι η διακεκομμένη καμπύλη στις κινούμενες εικόνες.
-```
-Evidence: Reference of 1901 in https://en.wikipedia.org/w/index.php?title=Runge%27s_phenomenon&action=raw . The dashed curve read in the GIF: 1 at 0, about 0.14 at ±0.5, about 0.04 at ±1; computed 1/7.25 = 0.138, 1/26 = 0.038.
-
-OLD:
-```
-who first described it in the early 20th century.
-```
-NEW:
-```
-who described it in 1901. The classical example is f(x) = 1/(1 + 25x²), the dashed curve in the animation.
-```
-Evidence: Same.
-
-OLD:
-```
-(όπως στον πρώτο γύρο του Big Internet Math-Off 2018)
-```
-NEW:
-```
-(όπως ο αγώνας Scroggs–Parker στον πρώτο γύρο του Big Internet Math-Off 2018, 6–8 Ιουλίου)
-```
-Evidence: https://www.mscroggs.co.uk/blog/57 : «Scroggs vs Parker, 6-8 July 2018 … 16 uniform points (left) and 16 Chebyshev points (right)»
-
-OLD:
-```
-alt="The Runge Phenomenon: Polynomial Interpolation and Approximation Error"
-```
-NEW:
-```
-alt="Κινούμενη εικόνα: παρεμβολή της 1/(1+25x²) σε όλο και περισσότερα ισαπέχοντα σημεία, με ταλαντώσεις στα άκρα"
-```
-Evidence: All 29 frames checked.
-
-OLD:
-```
-alt="Πώς μπορούμε να το αποφύγουμε; Τα σημεία Chebyshev"
-```
-NEW:
-```
-alt="Κινούμενη εικόνα: παρεμβολή της 1/(1+25x²) σε όλο και περισσότερα σημεία Chebyshev, χωρίς ταλαντώσεις στα άκρα"
-```
-Evidence: All 29 frames checked.
-
-## 9 — Invariants and coinvariants
-OLD:
-```
-<div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5abdW7kmyUBGyne-KINvOI3SDohWkJUBFOb3pmRQltBsPW6zi850vLR9neTGA0sAVumS7HMxOKOQLb0CFrMXrrIZqSmeanTv82PGAEo8fCbuuG_hM-UOXTH_xbmST5AB6JpXyMh37jklLc8tdsAOvilu6FpnhsiW1rShbTZ69KyMWIgXj8aaPYg_h-50/s1536/dbc9e4c8-d3f0-441e-a269-25152b095c47.png" style="margin-left: 1em; margin-right: 1em;"><img alt="Writing Polynomials in Terms of Invariants and Coinvariants" border="0" data-original-height="1024" data-original-width="1536" height="426" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5abdW7kmyUBGyne-KINvOI3SDohWkJUBFOb3pmRQltBsPW6zi850vLR9neTGA0sAVumS7HMxOKOQLb0CFrMXrrIZqSmeanTv82PGAEo8fCbuuG_hM-UOXTH_xbmST5AB6JpXyMh37jklLc8tdsAOvilu6FpnhsiW1rShbTZ69KyMWIgXj8aaPYg_h-50/w640-h426/dbc9e4c8-d3f0-441e-a269-25152b095c47.png" width="640" /></a></div><br />
-```
-NEW:
-```
-
-```
-Evidence: The AI picture is wrong: «f(x₁,…,x) = S + Δ·T» holds only for n = 2 (for n = 3 six basis polynomials are needed, rank computed 6), and Δ is shown as a sum «Σ(x_i(x)(x−x_j)» instead of the product ∏(x_i−x_j); «symmetric invariants −3x²+2x₂²+…» is not symmetric.
-
-OLD:
-```
-<h2>Γράφοντας πολυώνυμα με όρους invariants και coinvariants</h2>
-```
-NEW:
-```
-<h2>Γράφοντας πολυώνυμα με αναλλοίωτα (invariants) και συναναλλοίωτα (coinvariants)</h2>
-```
-Evidence: Greek terms at the first mention.
-
-OLD:
-```
-<h2>Προς περισσότερες μεταβλητές: invariants και coinvariants</h2>
-```
-NEW:
-```
-<h2>Προς περισσότερες μεταβλητές: αναλλοίωτα και συναναλλοίωτα</h2>
-```
-Evidence: Greek heading.
-
-OLD:
-```
-<li>Ένα <strong>invariant</strong> για
-```
-NEW:
-```
-<li>Ένα <strong>αναλλοίωτο (invariant)</strong> για
-```
-Evidence: Greek term.
-
-OLD:
-```
-υποδακτύλιο <strong>ℂ[x₁,…,xₙ]^{Sₙ}</strong>
-```
-NEW:
-```
-υποδακτύλιο <strong>ℂ[x₁,…,xₙ]<sup>Sₙ</sup></strong>
-```
-Evidence: «^{Sₙ}» was printed raw as text; changed to a real superscript.
-
-OLD:
-```
-<strong>ℂ[x₁,…,xₙ] ≅ ℂ[x₁,…,xₙ]^{Sₙ} ⊗ ℂ[Sₙ]</strong>
-```
-NEW:
-```
-<strong>ℂ[x₁,…,xₙ] ≅ ℂ[x₁,…,xₙ]<sup>Sₙ</sup> ⊗ ℂ[Sₙ]</strong>
-```
-Evidence: «^{Sₙ}» was printed raw as text; changed to a real superscript.
-
-OLD:
-```
-subring <strong>ℂ[x₁,…,xₙ]^{Sₙ}</strong>
-```
-NEW:
-```
-subring <strong>ℂ[x₁,…,xₙ]<sup>Sₙ</sup></strong>
-```
-Evidence: «^{Sₙ}» was printed raw as text; changed to a real superscript.
-
-OLD:
-```
-ring <strong>ℂ[x₁,…,xₙ]^G</strong>
-```
-NEW:
-```
-ring <strong>ℂ[x₁,…,xₙ]<sup>G</sup></strong>
-```
-Evidence: «^{Sₙ}» was printed raw as text; changed to a real superscript.
-
-OLD:
-```
-<strong>ℂ[x₁,…,xₙ] ≅ ℂ[x₁,…,xₙ]^{Sₙ} ⊗ Rₙ</strong>
-```
-NEW:
-```
-<strong>ℂ[x₁,…,xₙ] ≅ ℂ[x₁,…,xₙ]<sup>Sₙ</sup> ⊗ Rₙ</strong>
-```
-Evidence: «^{Sₙ}» was printed raw as text; changed to a real superscript.
-
-OLD:
-```
-<strong>∂^{α₁+⋯+αₙ}Δ / (∂x₁^{α₁}⋯∂xₙ^{αₙ})</strong>
-</p>
-
-<p>με τους εκθέτες αᵢ σε κατάλληλο σύνολο (που κωδικοποιείται από τους <strong>Carlitz codes</strong>), παίρνουμε
-```
-NEW:
-```
-<strong>∂<sup>α₁+⋯+αₙ</sup>Δ / (∂x₁<sup>α₁</sup>⋯∂xₙ<sup>αₙ</sup>)</strong>
-</p>
-
-<p>με εκθέτες 0 ≤ αᵢ ≤ i − 1 (οι λεγόμενοι <strong>κώδικες Carlitz</strong>), παίρνουμε
-```
-Evidence: Raw exponents; condition stated. https://www.mathematicalgemstones.com/gemstones/sapphire/writing-polynomials-in-terms-of-invariants-and-coinvariants/ : «in which a_i ≤ i−1 for all i, then there are exactly n! of them». Computed: rank 6 for n = 3, rank 24 for n = 4.
-
-OLD:
-```
-<strong>∂^{α₁+⋯+αₙ}Δ / (∂x₁^{α₁}⋯∂xₙ^{αₙ})</strong>
-</p>
-
-<p>for various
-```
-NEW:
-```
-<strong>∂<sup>α₁+⋯+αₙ</sup>Δ / (∂x₁<sup>α₁</sup>⋯∂xₙ<sup>αₙ</sup>)</strong>
-</p>
-
-<p>for various
-```
-Evidence: «^{Sₙ}» was printed raw as text; changed to a real superscript.
-
-OLD:
-```
-(π.χ. τα power sums p₁, p₂, … χωρίς τη σταθερά)
-```
-NEW:
-```
-(π.χ. τα αθροίσματα δυνάμεων p₁, p₂, …)
-```
-Evidence: The power sums p₁, p₂, … have no constant term anyway.
-
-OLD:
-```
-(for instance, the power sums p₁, p₂, … without their constant parts)
-```
-NEW:
-```
-(for instance, the power sums p₁, p₂, …)
-```
-Evidence: Same.
-
-OLD:
-```
-Κάθε μονοώνυμο xᵃyᵇ μηδενίζεται modulo I εκτός από τα πολύ απλά, και στο τέλος μένει ότι ο
-```
-NEW:
-```
-Modulo I έχουμε y = −x και x² = −xy = 0, άρα κάθε μονοώνυμο βαθμού 2 και πάνω μηδενίζεται. Μένουν οι σταθερές και τα πολλαπλάσια του x, και επειδή x − y = 2x, ο
-```
-Evidence: «εκτός από τα πολύ απλά» said nothing. σ₁ = x+y ≡ 0 gives y ≡ −x; σ₂ = xy ≡ 0 gives x² ≡ 0.
-
-OLD:
-```
-One checks that every monomial is zero modulo I except for the classes of <strong>1</strong> and <strong>(x − y)</strong>.
-```
-NEW:
-```
-Modulo I we have y = −x and x² = −xy = 0, so every monomial of degree 2 or more vanishes; what remains is spanned by <strong>1</strong> and x, and x − y = 2x.
-```
-Evidence: x − y is not a monomial, and the monomials x, y are not zero modulo I.
-
-OLD:
-```
-είναι ένας <strong>ελεύθερος</strong> (free) module πάνω στον δακτύλιο των invariants.
-```
-NEW:
-```
-είναι <strong>ελεύθερο πρότυπο</strong> (free module) πάνω στον δακτύλιο των αναλλοίωτων.
-```
-Evidence: Greek term.
-
-OLD:
-```
-<p>ως modules πάνω στο δακτύλιο
-```
-NEW:
-```
-<p>ως πρότυπα πάνω στον δακτύλιο
-```
-Evidence: Greek term.
-
-OLD:
-```
-αντισυμμετρικό πολυώνυμο μέγιστου βαθμού στο ring των coinvariants. Μπορεί
-```
-NEW:
-```
-αντισυμμετρικό και έχει τον μέγιστο βαθμό, n(n − 1)/2, που εμφανίζεται στον δακτύλιο των coinvariants. Μπορεί
-```
-Evidence: Greek term and the degree (number of factors x_i − x_j).
-
-OLD:
-```
-<ul>
-  <li>το ίδιο το Δ,</li>
-  <li>μερικές από τις πρώτης και δεύτερης τάξης παραγώγους του ως προς x, y, z,</li>
+<li>παράγει μόνο ορισμένες ρίζες</li>
+<li>δεν καλύπτει όλες τις δυνατές γεωμετρικές περιπτώσεις</li>
 </ul>
 
-<p>και να διαλέξουμε έξι πολυώνυμα που είναι γραμμικά ανεξάρτητα. Αυτά τα έξι πολυώνυμα παίζουν τον ρόλο της βάσης των coinvariants, όπως τα <strong>1</strong> και <strong>(x − y)</strong> στην περίπτωση δύο μεταβλητών.</p>
-
-
-```
-NEW:
-```
-<p>το ίδιο το Δ και μερικές παραγώγους του πρώτης, δεύτερης και τρίτης τάξης:</p>
-<table cellpadding="5" style="border-collapse: collapse; margin: 0 auto;" border="1">
-<tbody><tr><th>Παράγωγος</th><th>Πολυώνυμο</th></tr>
-<tr><td>Δ</td><td>(x − y)(x − z)(y − z)</td></tr>
-<tr><td>∂Δ/∂z</td><td>−(x − y)(x + y − 2z)</td></tr>
-<tr><td>∂Δ/∂y</td><td>(x − z)(x − 2y + z)</td></tr>
-<tr><td>∂²Δ/∂z²</td><td>2(x − y)</td></tr>
-<tr><td>∂²Δ/∂y∂z</td><td>2(y − z)</td></tr>
-<tr><td>∂³Δ/∂y∂z²</td><td>−2</td></tr>
-</tbody></table>
-<p>Τα έξι πολυώνυμα είναι γραμμικά ανεξάρτητα. Παίζουν τον ρόλο της βάσης των coinvariants, όπως τα <strong>1</strong> και <strong>(x − y)</strong> στην περίπτωση δύο μεταβλητών.</p>
-
-
-```
-Evidence: sympy: the six derivatives with α₁ = 0, α₂ ≤ 1, α₃ ≤ 2 as listed, rank 6. With Δ and derivatives of order 1 and 2 only (the old text) at most 1+2+2 = 5 independent polynomials exist: the constant, a third-order derivative, was missing.
-
-OLD:
-```
-By taking Δ together with carefully chosen first and second order partial derivatives with respect to x, y, z, we can select six polynomials that are linearly independent and span R₃.</p>
-```
-NEW:
-```
-Δ together with the following partial derivatives of order one, two and three gives six linearly independent polynomials that span R₃.</p>
-<table cellpadding="5" style="border-collapse: collapse; margin: 0 auto;" border="1">
-<tbody><tr><th>Derivative</th><th>Polynomial</th></tr>
-<tr><td>Δ</td><td>(x − y)(x − z)(y − z)</td></tr>
-<tr><td>∂Δ/∂z</td><td>−(x − y)(x + y − 2z)</td></tr>
-<tr><td>∂Δ/∂y</td><td>(x − z)(x − 2y + z)</td></tr>
-<tr><td>∂²Δ/∂z²</td><td>2(x − y)</td></tr>
-<tr><td>∂²Δ/∂y∂z</td><td>2(y − z)</td></tr>
-<tr><td>∂³Δ/∂y∂z²</td><td>−2</td></tr>
-</tbody></table>
-
-```
-Evidence: sympy: the six derivatives with α₁ = 0, α₂ ≤ 1, α₃ ≤ 2 as listed, rank 6. With Δ and derivatives of order 1 and 2 only (the old text) at most 1+2+2 = 5 independent polynomials exist: the constant, a third-order derivative, was missing.
-
-OLD:
-```
-<strong>χώρος των harmonics</strong>
-```
-NEW:
-```
-<strong>χώρος των αρμονικών πολυωνύμων (harmonics)</strong>
-```
-Evidence: Greek term.
-
-OLD:
-```
-<h2>Harmonics και ορθογωνιότητα</h2>
-```
-NEW:
-```
-<h2>Αρμονικά πολυώνυμα και ορθογωνιότητα</h2>
-```
-Evidence: Greek heading.
-
-OLD:
-```
-– μια όμορφη σύζευξη άλγεβρας, αναπαραστάσεων και συνδυαστικής.</p>
-```
-NEW:
-```
-– μια όμορφη σύζευξη άλγεβρας, αναπαραστάσεων και συνδυαστικής.</p>
-
-<p>Πηγή: Maria Gillespie, <a href="https://www.mathematicalgemstones.com/gemstones/sapphire/writing-polynomials-in-terms-of-invariants-and-coinvariants/">Writing polynomials in terms of invariants and coinvariants</a> (Mathematical Gemstones).</p>
-```
-Evidence: https://www.mathematicalgemstones.com/gemstones/sapphire/writing-polynomials-in-terms-of-invariants-and-coinvariants/ : the article follows this post (title, structure, notation, Carlitz codes) and did not name it.
-
-OLD:
-```
-a beautiful meeting point of algebra, invariant theory, and combinatorics.</p>
-```
-NEW:
-```
-a beautiful meeting point of algebra, invariant theory, and combinatorics.</p>
-
-<p>Source: Maria Gillespie, <a href="https://www.mathematicalgemstones.com/gemstones/sapphire/writing-polynomials-in-terms-of-invariants-and-coinvariants/">Writing polynomials in terms of invariants and coinvariants</a> (Mathematical Gemstones).</p>
-```
-Evidence: Same.
-
-## 10 — Generalization and abstraction
-OLD:
-```
-1 + 3 + 5 + … + (2n − 1) = n²
-</div>
-
-<h3>Επιστροφή στο συγκεκριμένο</h3>
-```
-NEW:
-```
-1 + 3 + 5 + … + (2n − 1) = n²
-</div>
-
 <p>
-Τα παραδείγματα όμως δεν αποτελούν απόδειξη. Εδώ η απόδειξη είναι σύντομη:
-n² − (n − 1)² = 2n − 1, άρα κάθε νέος περιττός αριθμός μάς πηγαίνει ακριβώς
-από το ένα τετράγωνο στο επόμενο.
+👉 Πρόκειται για ένα όμορφο μοτίβο — όχι για μαθηματικό περιορισμό.
 </p>
-
-<h3>Επιστροφή στο συγκεκριμένο</h3>
-```
-Evidence: The text let three examples count as the general result. n² − (n−1)² = 2n − 1 (sympy).
-
-OLD:
-```
-1 + 3 + 5 + … + (2n − 1) = n²
-</div>
-
-<h3>Returning to the specific</h3>
 ```
 NEW:
 ```
-1 + 3 + 5 + … + (2n − 1) = n²
-</div>
-
 <p>
-Examples are not a proof, though. Here the proof is short:
-n² − (n − 1)² = 2n − 1, so each new odd number takes us exactly
-from one square to the next.
-</p>
-
-<h3>Returning to the specific</h3>
-```
-Evidence: Same.
-
-OLD:
-```
-alt="Mathematical patterns illustrating abstraction and generalization."
-```
-NEW:
-```
-alt="Αφηρημένη σύνθεση με αριθμούς, τετράγωνα και κύκλους"
-```
-Evidence: Greek alt text of what is seen.
-
-## 11 — Titius–Bode
-OLD:
-```
-<script>
-window.MathJax = { tex: {inlineMath: [['$','$'], ['\\(','\\)']]} };
-</script>
-<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-
-
-```
-NEW:
-```
-
-
-```
-Evidence: A second MathJax loaded over the one of the theme (and overwrote its settings).
-
-OLD:
-```
-δημιουργούν άπειρη αριθμητική ακολουθία.  
-Αν προσθέσουμε 4 σε κάθε όρο, παίρνουμε νέα ακολουθία:
-
-
-```
-NEW:
-```
-σχηματίζουν μια ακολουθία όπου, από το 3 και πέρα, κάθε όρος είναι διπλάσιος από τον προηγούμενο.  
-Αν προσθέσουμε 4 σε κάθε όρο, παίρνουμε νέα ακολουθία:
-
-
-```
-Evidence: 0, 3, 6, 12, 24 … is not an arithmetic progression (differences 3, 3, 6, 12): it doubles from 3 on.
-
-OLD:
-```
-$$0,\ 3,\ 6,\ 12,\ 24,\ 48,\ 96,\ 192,\ 384,\ldots = a_n$$
-```
-NEW:
-```
-$$a_n:\ 0,3,6,12,24,48,96,192,384,\ldots$$
-```
-Evidence: A sequence is not «equal to» its general term.
-
-OLD:
-```
-$$b_n = a_n + 4 = 4,\ 7,\ 10,\ 16,\ 28,\ 52,\ 100,\ 196,\ 388,\ldots$$
-```
-NEW:
-```
-$$b_n = a_n + 4$$
-$$b_n:\ 4,7,10,16,28,52,100,196,388,\ldots$$
-```
-Evidence: Same. Rendered 446 px wide in Chromium: spaces removed and split for the phone.
-
-OLD:
-```
-$$c_n = \frac{b_n}{10} = 0.4,\ 0.7,\ 1.0,\ 1.6,\ 2.8,\ 5.2,\ 10.0,\ 19.6,\ 38.8,\ldots$$
-```
-NEW:
-```
-$$c_n = \frac{b_n}{10}$$
-$$\begin{aligned}c_n:\ &0.4,\ 0.7,\ 1.0,\ 1.6,\ 2.8,\\ &5.2,\ 10.0,\ 19.6,\ 38.8,\ldots\end{aligned}$$
-```
-Evidence: Same. Rendered 446 px wide in Chromium: spaces removed and split for the phone.
-
-OLD:
-```
-$$0.4,\ 0.7,\ 1.0,\ 1.6,\ 2.8,\ 5.2,\ 10.0,\ 19.6,\ 38.8,\ldots$$
-```
-NEW:
-```
-$$\begin{aligned}&0.4,\ 0.7,\ 1.0,\ 1.6,\ 2.8,\\ &5.2,\ 10.0,\ 19.6,\ 38.8,\ldots\end{aligned}$$
-```
-Evidence: Rendered 446 px wide in Chromium: spaces removed and split for the phone.
-
-OLD:
-```
-Αυτός είναι ο **κανόνας
-```
-NEW:
-```
-Αυτός είναι ο κανόνας
-```
-Evidence: Raw markdown asterisks.
-
-OLD:
-```
-**, διατυπωμένος τον 18ο αιώνα.
-
-Ο γενικός τύπος:
-
-$$d = 0.4 + 0.3\cdot 2^n,\quad n=0,1,2,4,8,16,32,64,128$$
-
-Οι τιμές ταιριάζουν εντυπωσιακά με τις πραγματικές πλανητικές αποστάσεις —  
-ακόμη και την ύπαρξη της ζώνης αστεροειδών ανάμεσα Άρη–Δία.
-
-
-```
-NEW:
-```
-. Τον διατύπωσε ο Johann Daniel Titius το 1766 και τον έκανε γνωστό ο Johann Elert Bode το 1772.
-
-Ο γενικός τύπος, για όλους τους πλανήτες μετά τον Ερμή (d = 0.4):
-
-$$d = 0.4 + 0.3\cdot 2^{m},\quad m=0,1,2,3,\ldots$$
-
-Σύγκριση με τις πραγματικές μέσες αποστάσεις, σε αστρονομικές μονάδες:
-
-<table border="1" cellpadding="5" style="border-collapse: collapse; margin: 16px auto;">
-<tbody><tr><th>Σώμα</th><th>Κανόνας</th><th>Πραγματική</th></tr>
-<tr><td>Ερμής</td><td>0,4</td><td>0,39</td></tr>
-<tr><td>Αφροδίτη</td><td>0,7</td><td>0,72</td></tr>
-<tr><td>Γη</td><td>1,0</td><td>1,00</td></tr>
-<tr><td>Άρης</td><td>1,6</td><td>1,52</td></tr>
-<tr><td>Δήμητρα (ζώνη αστεροειδών)</td><td>2,8</td><td>2,77</td></tr>
-<tr><td>Δίας</td><td>5,2</td><td>5,20</td></tr>
-<tr><td>Κρόνος</td><td>10,0</td><td>9,54</td></tr>
-<tr><td>Ουρανός</td><td>19,6</td><td>19,19</td></tr>
-<tr><td>Ποσειδώνας</td><td>38,8</td><td>30,07</td></tr>
-</tbody></table>
-
-Όταν διατυπώθηκε ο κανόνας, ο Ουρανός και οι αστεροειδείς δεν ήταν γνωστοί. Ο Ουρανός ανακαλύφθηκε το 1781 πολύ κοντά στην προβλεπόμενη θέση, και το 1801 βρέθηκε η Δήμητρα στο κενό ανάμεσα στον Άρη και τον Δία. Ο Ποσειδώνας όμως (1846) δεν ταιριάζει, και σήμερα ο κανόνας θεωρείται εμπειρική σύμπτωση χωρίς φυσική απόδειξη.
-
-
-```
-Evidence: The old formula took n = 0,1,2,4,8,…,128, that is d = 5.2 for n = 4 and d = 77.2 for n = 8: wrong exponents (0.3·n was mixed with 0.3·2ⁿ). Computed d = 0.4 + 0.3·2ⁿ⁻¹ against the semi-major axes: 0.387, 0.723, 1, 1.524, 2.77, 5.203, 9.537, 19.19, 30.07, 39.48 AU: errors +3.4, −3.2, 0, +5.0, +1.1, −0.1, +4.9, +2.1, +29.0, +95.5 %. https://en.wikipedia.org/w/index.php?title=Titius%E2%80%93Bode_law&action=raw : «In his 1766 translation of Bonnet’s work, J. D. Titius added two of his own paragraphs»; «In 1772, J. E. Bode …»; «the discovery of Uranus in 1781, which happens to fit into the series nearly exactly»; «in 1846 Neptune was discovered in a location that does not conform to the law».
-
-OLD:
-```
-✓ Η ακολουθία $0,3,6,12,\ldots$ οδηγεί σε πλανητικές αποστάσεις.
-```
-NEW:
-```
-✓ Από την ακολουθία $0,3,6,12,\ldots$ προκύπτουν κατά προσέγγιση οι αποστάσεις.
-```
-Evidence: Precision.
-
-OLD:
-```
-<code>d = 0.4 + 0.3·2ⁿ</code>
-```
-NEW:
-```
-<code>d = 0.4 + 0.3·2ᵐ</code>, m = 0, 1, 2, …
-```
-Evidence: Same exponent as in the formula.
-
-OLD:
-```
-✓ Ισχύει σχεδόν για όλους τους πλανήτες (εξαίρεση: Ποσειδώνας &amp; Πλούτωνας).
-```
-NEW:
-```
-✓ Απόκλιση ως 5% από τον Ερμή ως τον Ουρανό· 29% στον Ποσειδώνα.
-```
-Evidence: Computed d = 0.4 + 0.3·2ⁿ⁻¹ against the semi-major axes: 0.387, 0.723, 1, 1.524, 2.77, 5.203, 9.537, 19.19, 30.07, 39.48 AU: errors +3.4, −3.2, 0, +5.0, +1.1, −0.1, +4.9, +2.1, +29.0, +95.5 %. Pluto is no longer a planet.
-
-OLD:
-```
-<h2>Ο κανόνας Titius–Bode: Μαθηματική πρόβλεψη αποστάσεων πλανητών</h2>
-```
-NEW:
-```
-<h2>Ο κανόνας Titius–Bode για τις αποστάσεις των πλανητών</h2>
-```
-Evidence: It is an empirical rule.
-
-OLD:
-```
-Formula:
-$$d = 0.4 + 0.3\cdot2^n,\quad n = 0,1,2,4,8,\ldots$$
-
-The rule predicts nearly all planetary orbits, including the <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=asteroid+belt&amp;bbid=7136655045781905113&amp;bpid=419444420586353971" target="_blank">asteroid belt</a>.
-
-
-```
-NEW:
-```
-Formula for every planet after Mercury (d = 0.4):
-$$d = 0.4 + 0.3\cdot2^{m},\quad m = 0,1,2,3,\ldots$$
-
-Comparison with the true mean distances (AU):
-
-<table border="1" cellpadding="5" style="border-collapse: collapse; margin: 16px auto;">
-<tbody><tr><th>Body</th><th>Rule</th><th>True</th></tr>
-<tr><td>Mercury</td><td>0.4</td><td>0.39</td></tr>
-<tr><td>Venus</td><td>0.7</td><td>0.72</td></tr>
-<tr><td>Earth</td><td>1.0</td><td>1.00</td></tr>
-<tr><td>Mars</td><td>1.6</td><td>1.52</td></tr>
-<tr><td>Ceres (asteroid belt)</td><td>2.8</td><td>2.77</td></tr>
-<tr><td>Jupiter</td><td>5.2</td><td>5.20</td></tr>
-<tr><td>Saturn</td><td>10.0</td><td>9.54</td></tr>
-<tr><td>Uranus</td><td>19.6</td><td>19.19</td></tr>
-<tr><td>Neptune</td><td>38.8</td><td>30.07</td></tr>
-</tbody></table>
-
-Johann Daniel Titius stated the rule in 1766 and Johann Elert Bode made it known in 1772. Uranus (1781) and Ceres (1801) were found close to the predicted places; Neptune (1846) does not fit. Today the rule is regarded as an empirical coincidence without a physical proof.
-
-
-```
-Evidence: Same corrections in the English version.
-
-OLD:
-```
-✓ Empirical but strikingly accurate orbital spacing
-```
-NEW:
-```
-✓ Empirical rule: errors up to 5% from Mercury to Uranus
-```
-Evidence: Computed d = 0.4 + 0.3·2ⁿ⁻¹ against the semi-major axes: 0.387, 0.723, 1, 1.524, 2.77, 5.203, 9.537, 19.19, 30.07, 39.48 AU: errors +3.4, −3.2, 0, +5.0, +1.1, −0.1, +4.9, +2.1, +29.0, +95.5 %.
-
-OLD:
-```
-✓ Failed only for Neptune &amp; Pluto
-```
-NEW:
-```
-✓ It fails for Neptune (29% off)
-```
-Evidence: Computed d = 0.4 + 0.3·2ⁿ⁻¹ against the semi-major axes: 0.387, 0.723, 1, 1.524, 2.77, 5.203, 9.537, 19.19, 30.07, 39.48 AU: errors +3.4, −3.2, 0, +5.0, +1.1, −0.1, +4.9, +2.1, +29.0, +95.5 %.
-
-OLD:
-```
-<h2>The Titius–Bode Law: A Mathematical Pattern in Planetary Orbits</h2>
-```
-NEW:
-```
-<h2>The Titius–Bode Rule for the Distances of the Planets</h2>
-```
-Evidence: It is an empirical rule, not a law.
-
-OLD:
-```
-alt="Solar system diagram illustrating Titius-Bode distances."
-```
-NEW:
-```
-alt="Καλλιτεχνική απεικόνιση πλανητών γύρω από τον Ήλιο, χωρίς κλίμακα"
-```
-Evidence: The picture is decorative and shows no distances.
-
-## 12 — Norbert Wiener
-OLD:
-```
-Όταν ο Norbert Wiener συνάντησε για πρώτη φορά τον μαθηματικό 
-<strong>John Littlewood</strong>, τον χαιρέτησε με το γνωστό του πνεύμα:
-```
-NEW:
-```
-Σύμφωνα με ένα γνωστό ανέκδοτο, όταν ο Norbert Wiener συνάντησε για πρώτη φορά τον μαθηματικό 
-<strong>John Littlewood</strong>, του είπε:
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=John_Edensor_Littlewood&action=raw : «Edmund Landau supposed that Littlewood was a pseudonym that Hardy used for his lesser work … A similar story was told about Norbert Wiener, who vehemently denied it in his autobiography» (Boas, Amer. Math. Monthly 96, 1989, 167–169).
-
-OLD:
-```
-</blockquote>
-
-<p>
-Γεννημένος στις
-```
-NEW:
-```
-</blockquote>
-
-<p>
-Η ιστορία είναι μάλλον φτιαχτή: παρόμοια λέγεται και για τον Edmund Landau, και ο Wiener τη διέψευσε έντονα στην αυτοβιογραφία του.
+Με κανόνα και διαβήτη το √7 κατασκευάζεται κανονικά. Ως απόσταση ανάμεσα σε δύο κορυφές ενός πλέγματος μοναδιαίων κύβων, όμως, δεν εμφανίζεται ποτέ, όσους κύβους κι αν προσθέσουμε.
 </p>
 
 <p>
-Γεννημένος στις
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=John_Edensor_Littlewood&action=raw : «Edmund Landau supposed that Littlewood was a pseudonym that Hardy used for his lesser work … A similar story was told about Norbert Wiener, who vehemently denied it in his autobiography» (Boas, Amer. Math. Monthly 96, 1989, 167–169).
-
-OLD:
-```
-φιλόσοφος και μετέπειτα θεμελιωτής της
-```
-NEW:
-```
-φιλόσοφος και θεμελιωτής της
-```
-Evidence: Wording.
-
-OLD:
-```
-της επιστήμης που ενώνει 
-τη μηχανική, τη βιολογία, την τεχνητή νοημοσύνη και τα πληροφοριακά συστήματα.
-```
-NEW:
-```
-της επιστήμης του ελέγχου και της επικοινωνίας 
-στα ζώα και στις μηχανές.
-```
-Evidence: Title of his book of 1948: «Cybernetics: Or Control and Communication in the Animal and the Machine» (also in the live post 424949162418134262).
-
-OLD:
-```
-<h3>Το «Wiener sausage» – μαθηματικό όνομα, βαθιά θεωρία</h3>
-```
-NEW:
-```
-<h3>Το «λουκάνικο του Wiener» (Wiener sausage): αστείο όνομα, βαθιά θεωρία</h3>
-```
-Evidence: Greek name; the joke of the name was lost.
-
-OLD:
-```
-σε απόσταση <em>r</em> από την τροχιά
-```
-NEW:
-```
-σε απόσταση το πολύ <em>r</em> από την τροχιά
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Wiener_sausage&action=raw : «taking all points within a fixed distance of Brownian motion».
-
-OLD:
-```
-όμως πρόκειται για βασική έννοια στην 
-θερμική διάχυση, τη φυσική των τυχαίων κινήσεων και τη γεωμετρία του χάους.
+Ο λόγος είναι ότι κάθε τέτοια απόσταση έχει τη μορφή \(\sqrt{x^2+y^2+z^2}\) με ακεραίους \(x,y,z\). Τα τετράγωνα που δεν ξεπερνούν το 7 είναι τα 0, 1 και 4. Με ένα 4 φτάνουμε το πολύ στο \(4+1+1=6\), με δύο 4 έχουμε ήδη 8, και χωρίς 4 φτάνουμε το πολύ στο 3. Άρα το 7 δεν γράφεται ως άθροισμα τριών τετραγώνων.
 </p>
-
-<p><em>Gif source:</em>  
-<a href="http://tinyurl.com/3ts69vkr" target="_blank">http://tinyurl.com/3ts69vkr</a>
 ```
-NEW:
-```
-όμως πρόκειται για χρήσιμη έννοια στη 
-διάδοση της θερμότητας, στη φυσική των τυχαίων κινήσεων και στη γεωμετρία των τυχαίων διαδρομών. Στην κινούμενη εικόνα φαίνεται μια κίνηση Brown: ένα μεγάλο σωματίδιο δέχεται τυχαία χτυπήματα από πολλά μικρά.
-</p>
+Evidence: script: τα αθροίσματα τριών τετραγώνων ως το 14 είναι όλα εκτός από το 7· το «όχι μαθηματικός περιορισμός» ήταν λάθος
 
-<p><em>Πηγή της προσομοίωσης:</em> <a href="https://commons.wikimedia.org/wiki/File:Brownian_motion_large.gif">Lookang, Wikimedia Commons</a>
-```
-Evidence: Brownian motion is not chaos. The shortened link (tinyurl) leads to Commons, File:Brownian_motion_large.gif: «simulation of Brownian motion of a big particle (dust particle) that collides with a large set of smaller particles (molecules of a gas)», author Lookang; replaced by the direct link. 12 of the 182 frames sampled.
-
+## 34 — Μπορούμε να κατασκευάσουμε το √7; Τι ισχύει με τους κύβους και τι όχι
 OLD:
 ```
-and the geometry of probability.
-</p>
-
-<p><em>Gif source:</em>  
-<a href="http://tinyurl.com/3ts69vkr" target="_blank">http://tinyurl.com/3ts69vkr</a>
-```
-NEW:
-```
-and the geometry of random paths. The animation shows Brownian motion: a large particle is hit at random by many small ones.
-</p>
-
-<p><em>Source of the simulation:</em> <a href="https://commons.wikimedia.org/wiki/File:Brownian_motion_large.gif">Lookang, Wikimedia Commons</a>
-```
-Evidence: Same.
-
-OLD:
-```
-When Norbert Wiener first met the mathematician 
-<strong>John Littlewood</strong>, he greeted him with characteristic sharp brilliance:
-```
-NEW:
-```
-According to a well-known anecdote, when Norbert Wiener first met the mathematician 
-<strong>John Littlewood</strong>, he said:
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=John_Edensor_Littlewood&action=raw : «Edmund Landau supposed that Littlewood was a pseudonym that Hardy used for his lesser work … A similar story was told about Norbert Wiener, who vehemently denied it in his autobiography» (Boas, Amer. Math. Monthly 96, 1989, 167–169).
-
-OLD:
-```
-</blockquote>
+<div style="background: rgb(240, 247, 255); border-left: 6px solid rgb(30, 136, 229); border-radius: 12px; margin: 30px 0px; padding: 20px;">
+<h2>🚀 EisatoponAI</h2>
 
 <p>
-Born on
-```
-NEW:
-```
-</blockquote>
-
-<p>
-The story is probably invented: a similar one is told about Edmund Landau, and Wiener vehemently denied it in his autobiography.
+Αν σου αρέσουν τέτοια μαθηματικά insights:
 </p>
 
-<p>
-Born on
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=John_Edensor_Littlewood&action=raw : «Edmund Landau supposed that Littlewood was a pseudonym that Hardy used for his lesser work … A similar story was told about Norbert Wiener, who vehemently denied it in his autobiography» (Boas, Amer. Math. Monthly 96, 1989, 167–169).
-
-OLD:
-```
-and pioneer of what would later evolve into <strong>computer science</strong>.
-```
-NEW:
-```
-and the founder of <strong>cybernetics</strong>, the study of control and communication in animals and machines.
-```
-Evidence: Cybernetics did not «evolve into computer science»; made equal to the Greek version.
-
-OLD:
-```
-alt="Norbert Wiener – Genius of Cybernetics & the Mathematics of Noise"
-```
-NEW:
-```
-alt="Ο Norbert Wiener δίπλα σε προσομοίωση κίνησης Brown"
-```
-Evidence: Alt text describes what is seen.
-
-## 13 — US presidents
-OLD:
-```
-<p style="text-align: justify;"><strong></strong></p><div class="separator" style="clear: both; text-align: center;"><strong><a href="https://blogger.googleusercontent.com/img/a/AVvXsEjFwBc5BOsmAO0pCD62Q_BhVo9wTAAB2DoBW9kcjVonQE3j48qkZmuFW0OlZKSDVuY3OZOeBnwVH6ILvDEuLOEyF54-VpA3dwIg8IxBiJFSyaTFGZFawsEGkf2X4v-Qlneb5GcDNN9e7GNwCbiUT-mUti5WrvjhLvpzt5EFVJBqw9bLjZiwDLeH27Doogn1" style="margin-left: 1em; margin-right: 1em;"><img style="display:block;margin-left:auto;margin-right:auto;height:auto;width:320px;max-width:100%;" alt="Mathematical Minds Behind the Oval Office: How U.S. Presidents Shaped History" data-original-height="32" data-original-width="320" src="https://blogger.googleusercontent.com/img/a/AVvXsEjFwBc5BOsmAO0pCD62Q_BhVo9wTAAB2DoBW9kcjVonQE3j48qkZmuFW0OlZKSDVuY3OZOeBnwVH6ILvDEuLOEyF54-VpA3dwIg8IxBiJFSyaTFGZFawsEGkf2X4v-Qlneb5GcDNN9e7GNwCbiUT-mUti5WrvjhLvpzt5EFVJBqw9bLjZiwDLeH27Doogn1" /></a></strong></div><div style="text-align: justify;"><b>Introduction:</b></div><div style="text-align: justify;">The history of the United States is marked by visionary leaders who shaped the nation's trajectory. While their political achievements are well-documented, many U.S. Presidents also had a surprising affinity for mathematics.</div><div class="separator" style="clear: both; text-align: center;"><img style="display:block;margin-left:auto;margin-right:auto;height:auto;width:680px;max-width:100%;" border="0" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu2p8dcHdyhpe3YUgEQ5pP_pxznCydLtX8OIaGOhV8sZpB5aMjKhE7GbYcHy1EGtodxbv4lPOKdD5QY_iwGG0fVh-w5mnh1o9UuRaeNSXiqeb8NBj7E-i_5mCOySMrikHDGZz3tjwvqRCii8wsHHptqCFJOmGHul_FogjOPt8jVaTUudWf4CEFW3oF7183/s1600/image1_0%20(3).jpg" alt="Mathematical Minds Behind the Oval Office: How U.S. Presidents Shaped History - Εικόνα 2"/></div><div style="text-align: justify;">Whether in the form of mathematical contributions or the application of mathematical principles to governance, these leaders demonstrate how intellectual curiosity in various fields can influence national leadership. This article explores the hidden mathematical minds behind the Oval Office and how their engagement with numbers helped shape their presidencies.</div><a name='more'></a><p></p><p style="text-align: justify;"><strong>Presidents with Mathematical Achievements:</strong></p><p></p><div style="text-align: justify;"><strong>James Garfield (1881):</strong></div><div style="text-align: justify;">James Garfield, the 20th President, was not only a skilled politician but also an accomplished mathematician. Before entering politics, he taught mathematics and even devised a novel proof of the Pythagorean Theorem. His proof, which utilized a trapezoid-based approach, was groundbreaking in its simplicity and clarity. Garfield's contribution to mathematics is a rare example of a sitting president advancing mathematical theory and applying his mathematical thinking to governance.</div><p></p><p></p><div style="text-align: justify;"><strong>Thomas Jefferson (1801-1809):</strong></div><div style="text-align: justify;">Thomas Jefferson, the third President of the United States, was known for his vast intellectual pursuits, including his deep knowledge of mathematics. He applied his skills in surveying, architecture, and boundary demarcation, most famously in the design of his Monticello estate. Jefferson’s mathematical background influenced his vision for America’s growth and scientific development, promoting education in both technical fields and the arts.</div><p></p><p></p><div style="text-align: justify;"><strong>Herbert Hoover (1929-1933):</strong></div><div style="text-align: justify;">Before becoming the 31st President, Herbert Hoover studied geology at Stanford University, a field that requires a strong foundation in mathematics. His work as a mining engineer involved statistical analysis and data interpretation—skills that would later inform his leadership during the Great Depression. Hoover's scientific and technical training shaped his pragmatic approach to problem-solving in the White House.</div><p></p><p style="text-align: justify;"><strong>Presidents Who Faced Challenges with Mathematics:</strong></p><p></p><div style="text-align: justify;"><strong>Ulysses S. Grant (1869-1877):</strong></div><div style="text-align: justify;">While Ulysses S. Grant was an exemplary military leader, he reportedly struggled with mathematics during his time at West Point. This reminder that even the most accomplished individuals face personal challenges highlights the human side of presidential figures, illustrating that mathematical proficiency isn't always a prerequisite for greatness in leadership.</div><p></p><p style="text-align: justify;"><strong>The Role of Mathematics in Governance:</strong></p><p></p><div style="text-align: justify;"><strong>George Washington (1789-1797):</strong></div><div style="text-align: justify;">As the first President of the United States, George Washington utilized his knowledge of geometry and surveying to navigate military strategy during the Revolutionary War and help define the nation’s borders. His understanding of mathematical principles proved essential in early American governance, contributing to the success of the U.S. military and the nation’s territorial expansion.</div><p></p><p></p><div style="text-align: justify;"><strong>Franklin D. Roosevelt (1933-1945):</strong></div><div style="text-align: justify;">During the Great Depression, President Franklin D. Roosevelt relied heavily on statistical analysis to implement his New Deal programs. Economic models and data were central to shaping policies aimed at national recovery, showcasing the power of mathematics in steering a nation through one of its most challenging economic periods.</div><p></p><p style="text-align: justify;"><strong>Mathematics in Modern Leadership:</strong>
-In today's world, mathematical models are essential for shaping policy decisions, from economic forecasting to healthcare reform. Modern presidents use data analysis and mathematical reasoning to tackle complex issues, including climate change, healthcare, and global economic challenges.</p><p style="text-align: justify;"><strong>Mathematical Mistakes in Public Speech:</strong></p><p style="text-align: justify;">Even presidents who excelled in other fields occasionally made mathematical missteps in public speeches. For example, President Barack Obama once mistakenly referred to "57 states," a slip that sparked both humor and criticism. These moments serve as a reminder that even the most articulate leaders can stumble when handling complex numerical information in public.</p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6_821jObwOTTmBrQ4beQgZ1YYRNuBU5uXlbkNTeefWrwULe2pXWa9hDc0NakVUlli-V9wtHdYn5tba_cPygbQcvWjSymxsqRGXqYEd55oONRg1_hGSDTl4A0UApLk4po7LVPTYJfPFYJgunLx0KiUya2n-BPQ-GB_TWHMrzU6MFO8tqbX_Ys3H6ZWkNW9/s1472/Leonardo_Phoenix_10_Create_a_vibrant_whimsical_illustration_fe_0.jpg" style="margin-left: 1em; margin-right: 1em;"><img style="display:block;margin-left:auto;margin-right:auto;height:auto;width:680px;max-width:100%;" border="0" data-original-height="832" data-original-width="1472" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6_821jObwOTTmBrQ4beQgZ1YYRNuBU5uXlbkNTeefWrwULe2pXWa9hDc0NakVUlli-V9wtHdYn5tba_cPygbQcvWjSymxsqRGXqYEd55oONRg1_hGSDTl4A0UApLk4po7LVPTYJfPFYJgunLx0KiUya2n-BPQ-GB_TWHMrzU6MFO8tqbX_Ys3H6ZWkNW9/s1600/Leonardo_Phoenix_10_Create_a_vibrant_whimsical_illustration_fe_0.jpg" alt="Mathematical Minds Behind the Oval Office: How U.S. Presidents Shaped History - Εικόνα 3"/></a></div><p></p><p style="text-align: justify;"><strong>Conclusion:</strong></p><p style="text-align: justify;">The influence of mathematics on the U.S. presidency is both profound and diverse. Whether through direct contributions to mathematical theory, the application of math in governance, or the practical use of statistics in policymaking, mathematics has shaped the leadership of the United States in unexpected ways. The intellectual curiosity and mathematical thinking of past presidents have not only enriched their leadership but have also contributed to shaping the nation’s future. Today, as the world becomes more data-driven, the importance of mathematics in leadership remains as crucial as ever.</p><div style="text-align: center;"><a href="https://youtu.be/WfCNs8OpSz4">Listen to the audio on YouTube!</a></div>
-```
-NEW:
-```
-<p>Λίγοι πρόεδροι των Ηνωμένων Πολιτειών είχαν επιστημονικές σπουδές, αλλά αρκετοί είχαν στενή σχέση με τα μαθηματικά: ο ένας δημοσίευσε απόδειξη του Πυθαγορείου θεωρήματος, άλλοι εργάστηκαν ως τοπογράφοι ή μηχανικοί.</p>
-
-<h3>James Garfield (1881)</h3>
-<p>Ο 20ός πρόεδρος είχε διδάξει σε σχολείο πριν μπει στην πολιτική. Το 1876, ως μέλος του Κογκρέσου και πέντε χρόνια πριν γίνει πρόεδρος, δημοσίευσε στο <em>New England Journal of Education</em> μια δική του απόδειξη του Πυθαγορείου θεωρήματος με ένα τραπέζιο.</p>
-<a name='more'></a>
-<svg role="img" aria-label="Τραπέζιο με βάσεις a και b και ύψος a + b, χωρισμένο σε τρία ορθογώνια τρίγωνα" viewBox="0 0 280 190" style="display:block;margin:16px auto;width:100%;max-width:320px;height:auto;" xmlns="http://www.w3.org/2000/svg">
-<polygon points="25,160 25,70 165,160" fill="#bbdefb" stroke="#263238" stroke-width="2"></polygon>
-<polygon points="165,160 255,160 255,20" fill="#bbdefb" stroke="#263238" stroke-width="2"></polygon>
-<polygon points="25,70 165,160 255,20" fill="#ffe0b2" stroke="#263238" stroke-width="2"></polygon>
-<g font-family="Arial, sans-serif" font-size="16" font-style="italic" fill="#263238"><text x="9" y="120">a</text><text x="90" y="179">b</text><text x="206" y="179">a</text><text x="261" y="95">b</text><text x="95" y="107">c</text><text x="200" y="88">c</text></g>
-</svg>
-<p>Το εμβαδόν του τραπεζίου με βάσεις a, b και ύψος a + b υπολογίζεται με δύο τρόπους: από τον τύπο του τραπεζίου και ως άθροισμα τριών ορθογωνίων τριγώνων.</p>
-<div>\[\frac{(a+b)^2}{2}=2\cdot\frac{ab}{2}+\frac{c^2}{2}\]</div>
-<p>Με τις πράξεις μένει a² + b² = c².</p>
-
-<h3>Thomas Jefferson (1801–1809)</h3>
-<p>Ο τρίτος πρόεδρος σπούδασε μαθηματικά και φιλοσοφία στο College of William &amp; Mary με καθηγητή τον William Small. Ήταν γιος τοπογράφου, άσκησε για λίγο και ο ίδιος το επάγγελμα και σχεδίασε την κατοικία του, το Monticello.</p>
-
-<h3>Herbert Hoover (1929–1933)</h3>
-<p>Πριν γίνει ο 31ος πρόεδρος, ο Hoover πήρε πτυχίο γεωλογίας από το Στάνφορντ το 1895 και εργάστηκε ως μηχανικός ορυχείων.</p>
-
-<h3>Ulysses S. Grant (1869–1877)</h3>
-<p>Στη στρατιωτική ακαδημία του West Point ο Grant δεν ήταν υποδειγματικός φοιτητής, στα μαθηματικά όμως τα πήγαινε καλά. Στα απομνημονεύματά του γράφει: «Τα μαθηματικά μού ήταν πολύ εύκολα». Στα γαλλικά, αντίθετα, η θέση του ήταν πολύ χαμηλή. Σκεφτόταν μάλιστα να γίνει καθηγητής μαθηματικών.</p>
-
-<h3>George Washington (1789–1797)</h3>
-<p>Ο πρώτος πρόεδρος ξεκίνησε ως τοπογράφος: το 1749, σε ηλικία 17 ετών, ορκίστηκε τοπογράφος της κομητείας Culpeper στη Βιρτζίνια. Η δουλειά απαιτούσε γεωμετρία και τριγωνομετρία στην πράξη.</p>
-
-<h3>Franklin D. Roosevelt (1933–1945)</h3>
-<p>Τον Ιούλιο του 1933, μέσα στη Μεγάλη Ύφεση, ο Roosevelt ίδρυσε με διάταγμα το Κεντρικό Στατιστικό Συμβούλιο (Central Statistical Board), για να συντονίζει τις στατιστικές υπηρεσίες του κράτους την ώρα που εφαρμοζόταν το New Deal.</p>
-
-<h3>Ένα αριθμητικό ολίσθημα</h3>
-<p>Τον Μάιο του 2008, ως υποψήφιος ακόμη, ο Barack Obama είπε σε ομιλία στο Beaverton του Όρεγκον ότι είχε επισκεφθεί «57 πολιτείες» και του έμενε μία. Οι ΗΠΑ έχουν 50. Ήταν γλωσσικό ολίσθημα στη διάρκεια μιας κουραστικής εκστρατείας και ο ίδιος αστειεύτηκε αργότερα για τις αριθμητικές του ικανότητες.</p>
-
-<p><a href="https://youtu.be/WfCNs8OpSz4">Ηχητική παρουσίαση στο YouTube (στα αγγλικά)</a></p>
-```
-Evidence: English-only post (4,700 characters) translated and corrected; the three pictures removed (see IMG 13), a drawing of the trapezium added. Garfield: https://en.wikipedia.org/w/index.php?title=James_A._Garfield&action=raw «In 1876, Garfield developed a trapezoid proof of the Pythagorean theorem, which was published in the New England Journal of Education», found «in mathematical amusements and discussions with other members of congress», so NOT as a sitting president. Jefferson: https://en.wikipedia.org/w/index.php?title=Thomas_Jefferson&action=raw «he studied mathematics and philosophy with William Small»; father «a planter and surveyor». Hoover: https://hoover.archives.gov/exhibits/years-adventure-1874-1914 «After graduating from Stanford University in 1895 with a degree in geology»; statistical work «during the Depression» unsupported, removed. Grant: the old claim («struggled with mathematics at West Point») is the opposite of the truth: Personal Memoirs, ch. II, https://standardebooks.org/ebooks/ulysses-s-grant/personal-memoirs-of-ulysses-s-grant/text/chapter-2 «Mathematics was very easy to me, so that when January came, I passed the examination, taking a good standing in that branch. In French … my standing was very low»; «secure a detail for a few years as assistant professor of mathematics». Washington: https://en.wikipedia.org/w/index.php?title=George_Washington&action=raw «appointed him surveyor of Culpeper County, Virginia. Washington took his oath of office on July 20, 1749»; born 22 February 1732, so 17. Roosevelt: Executive Order 6225, 27 July 1933, https://www.presidency.ucsb.edu/documents/executive-order-6225-central-statistical-board . Obama: 9 May 2008, Beaverton, as a candidate, https://www.politifact.com/article/2011/nov/30/perry-recaps-obamas-57-states-remark/ . Trapezium identity: (a+b)²/2 − ab = (a²+b²)/2.
-
-## 14 — Tennis
-OLD:
-```
-(lang === 'gr')
-```
-NEW:
-```
-(lang === 'el')
-```
-Evidence: The Greek button calls setLang('el') but the script compared with 'gr': a click on «Ελληνικά» hid both versions.
-
-OLD:
-```
-δύο σετ με 7–6 και το τελευταίο με 6–4.
-```
-NEW:
-```
-δύο σετ με 7–6 και το τελευταίο με 6–4. Κάθε game που χάνει, το χάνει με 0–4 πόντους· κάθε game που κερδίζει, το κερδίζει με 4–2 και το tie break με 7–5. Έτσι παίρνει 31 + 31 + 24 = 86 από τους 244 πόντους, δηλαδή 35,2%.
-```
-Evidence: Computed: a lost game costs 0–4, a won game 4–2. 6–4 set: 24–28; 7–6 set (tie break 7–5): 31–41; 0–6 set: 0–24. Best of 5: 31+31+24 = 86 of 244 = 35.25%; best of 3: 31+24 = 55 of 148 = 37.16%. The old text did not say how the games are won, without which 35% does not follow.
-
-OLD:
-```
-<strong>37%</strong>.
-</p>
-
-<p>
-Αυτό δείχνει
-```
-NEW:
-```
-<strong>37%</strong>: ένα χαμένο σετ 0–6, ένα 7–6 και ένα 6–4 δίνουν 55 από τους 148 πόντους.
-</p>
-
-<p>
-Αυτό δείχνει
-```
-Evidence: Computed: a lost game costs 0–4, a won game 4–2. 6–4 set: 24–28; 7–6 set (tie break 7–5): 31–41; 0–6 set: 0–24. Best of 5: 31+31+24 = 86 of 244 = 35.25%; best of 3: 31+24 = 55 of 148 = 37.16%.
-
-OLD:
-```
-two sets 7–6 and a final set 6–4.
-```
-NEW:
-```
-two sets 7–6 and a final set 6–4. Every lost game is lost 0–4 in points, every won game is won 4–2, and the tie breaks are won 7–5. That gives 31 + 31 + 24 = 86 of 244 points, or 35.2%.
-```
-Evidence: Computed: a lost game costs 0–4, a won game 4–2. 6–4 set: 24–28; 7–6 set (tie break 7–5): 31–41; 0–6 set: 0–24. Best of 5: 31+31+24 = 86 of 244 = 35.25%; best of 3: 31+24 = 55 of 148 = 37.16%.
-
-OLD:
-```
-<strong>37%</strong>.
-</p>
-
-<h2>Serve
-```
-NEW:
-```
-<strong>37%</strong>: sets of 0–6, 7–6 and 6–4 give 55 of 148 points.
-</p>
-
-<h2>Serve
-```
-Evidence: Computed: a lost game costs 0–4, a won game 4–2. 6–4 set: 24–28; 7–6 set (tie break 7–5): 31–41; 0–6 set: 0–24. Best of 5: 31+31+24 = 86 of 244 = 35.25%; best of 3: 31+24 = 55 of 148 = 37.16%.
-
-OLD:
-```
-πρέπει να φτάσει τα έξι games με διαφορά δύο.
-```
-NEW:
-```
-πρέπει να φτάσει τουλάχιστον τα έξι games με διαφορά δύο (6–4 ή 7–5, για παράδειγμα).
-```
-Evidence: 7–5 is also a set score.
-
-OLD:
-```
-Ωστόσο, αυτά τα ποσοστά μπορεί να οδηγήσουν σε εσφαλμένα συμπεράσματα.
-```
-NEW:
-```
-Ωστόσο, αυτά τα ποσοστά μπορεί να οδηγήσουν σε εσφαλμένα συμπεράσματα. Ένα υποθετικό παράδειγμα:
-```
-Evidence: The numbers are a constructed example (20/20 = 100%, 67/73 = 91.8%, 45/80 = 56.3%, 13/27 = 48.1%, totals 65/100 and 80/100: all correct).
-
-OLD:
-```
-but they can be misleading.
-```
-NEW:
-```
-but they can be misleading. A hypothetical example:
-```
-Evidence: Same.
-
-OLD:
-```
-alt="Tennis scoring and mathematical paradoxes such as minimal points and Simpson’s paradox."
-```
-NEW:
-```
-alt="Ρακέτα και μπαλάκι του τένις"
-```
-Evidence: Alt text describes what is seen.
-
-## 15 — Basketball statistics
-OLD:
-```
-Σύμφωνα με ανάλυση χιλιάδων αγώνων στο NBA και την EuroLeague, ορισμένα στατιστικά είναι πιο συχνά παρόντα στις νίκες απ’ ό,τι στις ήττες.
-```
-NEW:
-```
-Ορισμένα στατιστικά ξεχωρίζουν τους νικητές από τους ηττημένους πολύ πιο καθαρά από άλλα.
-```
-Evidence: No such analysis is named and most of its numbers are wrong (see the next edit).
-
-OLD:
-```
-Ας τα δούμε με βάση <strong>πραγματικά δεδομένα</strong>.
-```
-NEW:
-```
-Ας τα δούμε με τους μέσους όρους από <strong>και τους 5.829 αγώνες κανονικής περιόδου του NBA</strong> των σεζόν 2019-20 ως 2023-24.
-```
-Evidence: Computed from the box scores of all 5,829 NBA regular-season games of 2019-20 … 2023-24 (https://github.com/NocturneBear/NBA-Data-2010-2024, regular_season_totals_2010_2024.csv; script ar1A_nba.py): games 5829.
-
-OLD:
-```
-<h3 style="color: #1565c0; text-align: justify;">1. Ποσοστά Ευστοχίας – Το απόλυτο μέτρο αποτελεσματικότητας</h3>
-  <ul style="line-height: 1.6; list-style-type: none; padding-left: 20px;">
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>FG% (Field Goal %)</strong>: Νικητές NBA: <strong>50.6%</strong>, Ηττημένοι NBA: 44.9%<span><a name='more'></a></span></li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>3P% (Τρίποντα)</strong>: Νικητές NBA: <strong>38.2%</strong>, Ηττημένοι NBA: 32.8%</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>FT% (Βολές)</strong>: Νικητές NBA: 77.3%, Ηττημένοι NBA: 75.1%</li>
-  </ul>
-  <p style="text-align: justify;"><em>Συμπέρασμα:</em> Η διαφορά 5-6 ποσοστιαίων μονάδων στην ευστοχία δείχνει πόσο καθοριστικό είναι το <strong>πώς σκοράρεις</strong> και όχι μόνο το πόσο συχνά.</p>
-
-  <h3 style="color: #1565c0; text-align: justify;">2. Ριμπάουντ – Η βάση για έλεγχο του αγώνα</h3>
-  <ul style="line-height: 1.6; list-style-type: none; padding-left: 20px;">
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>Συνολικά ριμπάουντ</strong>: Νικητές NBA: 44.7, Νικητές EuroLeague: 33.1</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>Αμυντικά ριμπάουντ</strong>: Νικητές NBA: 33.9, Νικητές EuroLeague: 24.6</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>Επιθετικά ριμπάουντ</strong>: Νικητές NBA: 10.8, Νικητές EuroLeague: 8.5</li>
-  </ul>
-  <p style="text-align: justify;"><em>Σημείωση:</em> Οι ομάδες που κερδίζουν τη μάχη των ριμπάουντ κερδίζουν το παιχνίδι στο <strong>72%</strong> των περιπτώσεων (NBA, 2019-2024).</p>
-
-  <h3 style="color: #1565c0; text-align: justify;">3. Turnovers και Κλεψίματα – Παιχνίδι κατοχών</h3>
-  <ul style="line-height: 1.6; list-style-type: none; padding-left: 20px;">
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>Λάθη (Turnovers)</strong>: Νικητές NBA: 12.1, Ηττημένοι NBA: 14.8</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>Κλεψίματα (Steals)</strong>: Νικητές NBA: 7.9, Ηττημένοι NBA: 6.2</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>Πόντοι από λάθη (Points off TOs)</strong>: Νικητές NBA: <strong>18.4</strong>, Ηττημένοι NBA: 13.7</li>
-  </ul>
-  <p style="text-align: justify;"><em>Συμπέρασμα:</em> Οι νικητές κάνουν λιγότερα λάθη και τιμωρούν τα λάθη των αντιπάλων με πόντους.</p>
-
-  <h3 style="color: #1565c0; text-align: justify;">4. Ασίστ – Ομαδικότητα και ροή</h3>
-  <ul style="line-height: 1.6; list-style-type: none; padding-left: 20px;">
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>Ασίστ (Assists)</strong>: Νικητές NBA: <strong>27.6</strong>, Νικητές EuroLeague: 18.5</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 <strong>Ασίστ προς λάθη (AST/TO)</strong>: NBA: 2.3, EuroLeague: 1.9</li>
-  </ul>
-  <p style="text-align: justify;">Οι ομάδες με περισσότερες ασίστ έχουν <strong>70% πιθανότητα να κερδίσουν</strong>, ειδικά όταν συνδυάζεται με υψηλή ευστοχία.</p>
-
-  <h3 style="color: #1565c0; text-align: justify;">5. Offensive Rating – Η πραγματική αποδοτικότητα</h3>
-  <p style="text-align: justify;"><strong>Offensive Rating (Πόντοι ανά 100 κατοχές)</strong></p>
-  <ul style="line-height: 1.6; list-style-type: none; padding-left: 20px;">
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 Νικητές NBA: <strong>118.6</strong></li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 Ηττημένοι NBA: 107.2</li>
-  </ul>
-  <p style="text-align: justify;">Δεν έχει σημασία πόσο γρήγορα παίζεις, αλλά <strong>πόσο αποτελεσματικά εκμεταλλεύεσαι κάθε κατοχή</strong>.</p>
-
-  <h3 style="color: #1565c0; text-align: justify;">Παράδειγμα από NBA Finals 2024 (Game 5)</h3>
-  <p style="text-align: justify;"><strong>Boston Celtics vs Dallas Mavericks</strong></p>
-  <ul style="line-height: 1.6; list-style-type: none; padding-left: 20px;">
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 Τελικό σκορ: Boston 106 – Dallas 88</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 FG%: Boston <strong>47.5%</strong>, Dallas 40.0%</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 Turnovers: Boston 8, Dallas 13</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 Ριμπάουντ: Boston <strong>51</strong>, Dallas 35</li>
-    <li style="margin-bottom: 6px; text-align: justify;">🏀 Ασίστ: Boston 26, Dallas 17</li>
-  </ul>
-  <p style="text-align: justify;">Η Boston κυριάρχησε σε όλα τα κρίσιμα στατιστικά: ευστοχία, λάθη, ριμπάουντ και ομαδικότητα.</p>
-
-  <h3 style="color: #0d47a1; text-align: justify;">Τελική Ανακεφαλαίωση</h3>
-  <ol style="line-height: 1.7;">
-    <li style="text-align: justify;"><strong>FG% πάνω από 48%</strong></li>
-    <li style="text-align: justify;"><strong>Περισσότερα ριμπάουντ από τον αντίπαλο</strong></li>
-    <li style="text-align: justify;"><strong>Λιγότερα από 12 λάθη</strong></li>
-    <li style="text-align: justify;"><strong>Πάνω από 25 ασίστ</strong></li>
-    <li style="text-align: justify;"><strong>Offensive Rating πάνω από 115</strong></li>
-  </ol>
-  <p style="text-align: justify;">Οι πιο επιτυχημένες ομάδες συνδυάζουν αποδοτικότητα, έλεγχο κατοχών και συλλογικότητα.</p>
-```
-NEW:
-```
-<h3>1. Ευστοχία: η μεγαλύτερη διαφορά</h3>
-  <ul>
-    <li><strong>Σουτ εντός παιδιάς (FG%)</strong>: νικητές 49,3%, ηττημένοι 44,3%<span><a name='more'></a></span></li>
-    <li><strong>Τρίποντα (3P%)</strong>: νικητές 39,2%, ηττημένοι 33,0%</li>
-    <li><strong>Βολές (FT%)</strong>: νικητές 78,9%, ηττημένοι 76,7%</li>
-  </ul>
-  <p>Η ομάδα με το καλύτερο ποσοστό εντός παιδιάς κέρδισε το <strong>80,5%</strong> των αγώνων. Κανένα άλλο από τα απλά στατιστικά δεν ξεχωρίζει τόσο καλά τον νικητή.</p>
-
-  <h3>2. Ριμπάουντ: μετρούν τα αμυντικά</h3>
-  <ul>
-    <li><strong>Συνολικά</strong>: νικητές 46,1, ηττημένοι 42,1</li>
-    <li><strong>Αμυντικά</strong>: νικητές 35,9, ηττημένοι 31,8</li>
-    <li><strong>Επιθετικά</strong>: νικητές 10,2, ηττημένοι 10,3</li>
-  </ul>
-  <p>Η ομάδα με τα περισσότερα ριμπάουντ κέρδισε στο 69,3% των αγώνων. Στα επιθετικά όμως ο νικητής δεν έχει προβάδισμα: όποιος αστοχεί συχνά έχει και περισσότερες ευκαιρίες για επιθετικό ριμπάουντ. Για τον ίδιο λόγο τα πολλά αμυντικά ριμπάουντ είναι εν μέρει <em>αποτέλεσμα</em> των άστοχων σουτ του αντιπάλου και όχι ανεξάρτητη αιτία της νίκης.</p>
-
-  <h3>3. Λάθη και κλεψίματα: μικρότερη διαφορά απ’ όσο νομίζουμε</h3>
-  <ul>
-    <li><strong>Λάθη (turnovers)</strong>: νικητές 13,7, ηττημένοι 14,2</li>
-    <li><strong>Κλεψίματα (steals)</strong>: νικητές 7,9, ηττημένοι 7,2</li>
-  </ul>
-  <p>Η ομάδα με τα λιγότερα λάθη κέρδισε μόνο στο 54,6% των αγώνων.</p>
-
-  <h3>4. Ασίστ</h3>
-  <ul>
-    <li><strong>Ασίστ</strong>: νικητές 26,7, ηττημένοι 23,7</li>
-    <li><strong>Ασίστ προς λάθη</strong>: νικητές 1,95, ηττημένοι 1,67</li>
-  </ul>
-  <p>Η ομάδα με τις περισσότερες ασίστ κέρδισε στο 69,6% των αγώνων. Και εδώ χρειάζεται προσοχή: ασίστ γράφεται μόνο όταν μπει το καλάθι, άρα η ευστοχία ανεβάζει και τις ασίστ.</p>
-
-  <h3>5. Πόντοι ανά 100 κατοχές (offensive rating)</h3>
-  <p>Οι κατοχές εκτιμώνται από τα απλά στατιστικά με τον τύπο:</p>
-  <div>\[\begin{aligned}\text{κατοχές}\approx{}&\text{σουτ}-\text{επιθ. ριμπάουντ}\\&+\text{λάθη}+0{,}44\cdot\text{βολές}\end{aligned}\]</div>
-  <ul>
-    <li>Νικητές: <strong>116,5</strong> πόντοι ανά 100 κατοχές</li>
-    <li>Ηττημένοι: 104,4 πόντοι ανά 100 κατοχές</li>
-  </ul>
-  <p>Οι δύο ομάδες ενός αγώνα έχουν σχεδόν ίδιο αριθμό κατοχών, αφού η μπάλα αλλάζει χέρια εναλλάξ. Γι’ αυτό κρίνει το <strong>πόσο αποτελεσματικά αξιοποιείται κάθε κατοχή</strong>, όχι ο ρυθμός.</p>
-
-  <h3>Παράδειγμα: τελικοί NBA 2024, 5ος αγώνας</h3>
-  <p><strong>Boston Celtics – Dallas Mavericks 106–88</strong> (17 Ιουνίου 2024)</p>
-  <ul>
-    <li><strong>FG%</strong>: Boston 42,7% (38/89), Dallas 44,9% (35/78)</li>
-    <li><strong>Επιθετικά ριμπάουντ</strong>: Boston 15, Dallas 7</li>
-    <li><strong>Συνολικά ριμπάουντ</strong>: Boston 51, Dallas 35</li>
-    <li><strong>Λάθη</strong>: Boston 9, Dallas 13</li>
-    <li><strong>Ασίστ</strong>: Boston 25, Dallas 18</li>
-    <li><strong>Βολές</strong>: Boston 17/20, Dallas 7/13</li>
-  </ul>
-  <p>Ο αγώνας δείχνει ότι οι μέσοι όροι δεν είναι νόμος: το Dallas σούταρε με καλύτερο ποσοστό. Η Boston όμως, με τα επιθετικά ριμπάουντ και τα λιγότερα λάθη, πήρε 11 σουτ παραπάνω και κέρδισε με 18 πόντους.</p>
-
-  <h3>Τι κρατάμε</h3>
-  <p>Η ευστοχία ξεχωρίζει τον νικητή καλύτερα από κάθε άλλο απλό στατιστικό, και ακολουθούν τα αμυντικά ριμπάουντ, τα τρίποντα και οι ασίστ. Τα νούμερα αυτά περιγράφουν τι <em>συνοδεύει</em> τις νίκες· δεν αποδεικνύουν από μόνα τους τι τις προκαλεί.</p>
-  <p style="font-size: 14px;">Οι μέσοι όροι υπολογίστηκαν από τα στατιστικά αγώνων του <a href="https://github.com/NocturneBear/NBA-Data-2010-2024">NBA Data 2010–2024</a>. Στα ποσοστά νικών δεν μετρούν οι αγώνες όπου οι δύο ομάδες ήταν ίσες στο αντίστοιχο στατιστικό.</p>
-```
-Evidence: Computed from the box scores of all 5,829 NBA regular-season games of 2019-20 … 2023-24 (https://github.com/NocturneBear/NBA-Data-2010-2024, regular_season_totals_2010_2024.csv; script ar1A_nba.py): FG 49.29/44.26, 3P 39.15/33.03, FT 78.93/76.68, REB 46.07/42.10, DREB 35.88/31.77, OREB 10.19/10.33, TOV 13.70/14.21, STL 7.855/7.182, AST 26.72/23.68, AST/TOV 1.950/1.666, rating 116.52/104.42; better side wins: FG% 80.5, DREB 76.2, 3P% 71.9, AST 69.6, REB 69.3, FT% 56.6, TOV 54.6 % (ties excluded). The old text had other values (50.6/44.9, TOV 12.1/14.8, rating 118.6/107.2 …), unsourced «72%» and «70%», EuroLeague figures without source, and wrong box-score data. Game 5: https://www.basketball-reference.com/boxscores/202406170BOS.html and the ESPN summary (event 401656363): BOS 38-89, 15 OREB, 51 REB, 25 AST, 9 TO, 17-20 FT; DAL 35-78, 7, 35, 18, 13, 7-13. The old text gave Boston 47.5% and Dallas 40.0%, the reverse of what happened.
-
-OLD:
-```
-🏀 Ποια Στατιστικά Δεδομένα Κερδίζουν Έναν Αγώνα Μπάσκετ;</h2>
-```
-NEW:
-```
-Τι ξεχωρίζει τον νικητή ενός αγώνα μπάσκετ;</h2>
-```
-Evidence: No emoji; repeats the title otherwise.
-
-OLD:
-```
-alt="🏀 Ποια Στατιστικά Δεδομένα Κερδίζουν Έναν Αγώνα Μπάσκετ;"
-```
-NEW:
-```
-alt="Ο Γιάννης Αντετοκούνμπο με τη φανέλα των Milwaukee Bucks"
-```
-Evidence: Alt text: number 34 of the Bucks, his face and jersey.
-
-## 16 — Lottery
-OLD:
-```
-ένα από τα δημοφιλέστερα λαχεία στις ΗΠΑ:
-```
-NEW:
-```
-ένα από τα δημοφιλέστερα λαχεία στις ΗΠΑ, με τους κανόνες που ισχύουν από τον Απρίλιο του 2025:
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Mega_Millions&action=raw : «The existing Mega Millions format began in April 2025. Plays are $5 per game.»
-
-OLD:
-```
-$2,00
-```
-NEW:
-```
-5 δολάρια
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Mega_Millions&action=raw : «The existing Mega Millions format began in April 2025. Plays are $5 per game.» The text (31 May 2025) had the old price.
-
-OLD:
-```
-1 αριθμός από 1-25 (Mega Ball)
-```
-NEW:
-```
-1 αριθμός από 1-24 (Mega Ball)
-```
-Evidence: https://www.megamillions.com/How-to-Play.aspx : jackpot 1 in 290,472,336 = C(70,5)·24 (computed).
-
-OLD:
-```
-1 στις 302.575.350</li>
-```
-NEW:
-```
-1 στις 290.472.336</li>
-```
-Evidence: https://www.megamillions.com/How-to-Play.aspx : «Jackpot … 1 in 290,472,336»; computed C(70,5)·24 = 290472336. 302,575,350 = C(70,5)·25 was the odds until April 2025.
-
-OLD:
-```
-× 25 για το Mega Ball = 302.575.350
-```
-NEW:
-```
-× 24 για το Mega Ball = 290.472.336
-```
-Evidence: Same.
-
-OLD:
-```
-Είναι πιο πιθανό να σε χτυπήσει κεραυνός (1 στις 700.000) παρά να κερδίσεις το τζάκποτ!
-```
-NEW:
-```
-η πιθανότητα να σε χτυπήσει κεραυνός μέσα σε έναν χρόνο στις ΗΠΑ εκτιμάται σε 1 στις 1.222.000. Είναι περίπου 240 φορές μεγαλύτερη από την πιθανότητα να πιάσει το τζάκποτ ένα δελτίο. Η σύγκριση με τον αστεροειδή, που βλέπετε στην εικόνα, κυκλοφορεί πολύ αλλά δεν είναι δίκαιη: η γνωστή εκτίμηση «1 στις 700.000» του αστρονόμου Alan Harris αφορά ολόκληρη τη ζωή ενός ανθρώπου και όχι μία κλήρωση.
-```
-Evidence: US National Weather Service, https://www.weather.gov/safety/lightning-odds : «Odds of being struck in a given year … 1/1,222,000». 290472336/1222000 = 237.7. Harris: «any person’s lifetime odds … about 1 in 700,000», https://slate.com/technology/2008/10/death-by-meteorite.html . The title and the picture spoke of an asteroid, the text never did.
-
-OLD:
-```
-Σύμφωνα με στατιστικά της αμερικανικής κυβέρνησης:
-```
-NEW:
-```
-Σύμφωνα με στοιχεία της αμερικανικής κυβέρνησης για το 2024:
-```
-Evidence: See next edit.
-
-OLD:
-```
-1,3 θάνατοι ανά 100 εκατομμύρια μίλια οδήγησης.
-```
-NEW:
-```
-1,19 θάνατοι από τροχαία ανά 100 εκατομμύρια μίλια οδήγησης.
-```
-Evidence: NHTSA: «1.19, a 5.6 percent decrease from 1.26 in 2023» (https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813791 , found by WebSearch); same value in https://www.iihs.org/topics/fatality-statistics/detail/yearly-snapshot (series ends …1.34, 1.26, 1.19 for 2024).
-
-OLD:
-```
-Πιθανότητα θανάτου 2,6 στις 100.000.000.
-```
-NEW:
-```
-κατά μέσο όρο 2,4 θάνατοι ανά 100.000.000 τέτοιες διαδρομές.
-```
-Evidence: 2·1.19 = 2.38 per 100 million.
-
-OLD:
-```
-Είναι περίπου 7 φορές πιο πιθανό να πεθάνεις σε τροχαίο πηγαίνοντας να αγοράσεις λαχείο παρά να κερδίσεις το τζάκποτ!
-```
-NEW:
-```
-Με αυτούς τους μέσους όρους, ένα θανατηφόρο τροχαίο σε μια τέτοια διαδρομή είναι περίπου 7 φορές πιο πιθανό από το να κερδίσει το τζάκποτ ένα δελτίο.
-```
-Evidence: 2.38e-8 · 290472336 = 6.91. The rate counts all deaths (pedestrians too), so it is an average, not the driver’s personal risk.
-
-OLD:
-```
-$20.800 (100 λαχεία × $2 × 104 εβδομάδες)
-```
-NEW:
-```
-52.000 δολάρια (100 λαχεία × 5 δολάρια × 104 κληρώσεις)
-```
-Evidence: 100·5·104 = 52000; 104 draws, not weeks.
-
-OLD:
-```
-Θα χρειαστείς πάνω από 1.400 χρόνια για να έχεις μόλις 10% πιθανότητα να κερδίσεις το τζάκποτ!
-```
-NEW:
-```
-Θα χρειαστείς πάνω από 2.900 χρόνια για να έχεις 10% πιθανότητα να κερδίσεις το τζάκποτ.
-```
-Evidence: ln 0.9 / ln(1 − 1/290472336) / 10400 = 2942.7 years. (Even with the old odds the figure was 3065, not 1400.)
-
-OLD:
-```
-Μόνο το 50-60% των εσόδων από τα λαχεία πηγαίνει σε έπαθλα. Αλλά ας δούμε την πραγματική απόδοση:
-```
-NEW:
-```
-Στο Mega Millions το 50% των εσόδων επιστρέφει στους παίκτες ως έπαθλα. Τι σημαίνει αυτό για κάθε δολάριο;
-```
-Evidence: https://www.megamillions.com/FAQs.aspx : «50% of Mega Millions® sales are paid back to players in prizes».
-
-OLD:
-```
-Η απόδοση πέφτει στα 30-40 σεντς ανά δολάριο, καθώς τα μεγάλα έπαθλα είναι εξαιρετικά απίθανα.
-```
-NEW:
-```
-Η απόδοση πέφτει στα 22 περίπου σεντς ανά δολάριο. Όλα τα υπόλοιπα βρίσκονται στο τζάκποτ, που σχεδόν κανείς δεν θα δει.
-```
-Evidence: Computed from the official prize table (https://www.megamillions.com/How-to-Play.aspx : ): base prizes 1,000,000 / 10,000 / 500 / 200 / 10 / 10 / 7 / 5 with their odds give $0.3728, times the mean multiplier 3.0007 = $1.119 per $5 ticket = 22.4 cents per dollar.
-
-OLD:
-```
-Αναμενόμενη απώλεια: $500-700
-```
-NEW:
-```
-Αναμενόμενη απώλεια: περίπου 500 δολάρια αν μετρήσουμε και το τζάκποτ, περίπου 780 δολάρια χωρίς αυτό
-```
-Evidence: 1000·0.5 = 500; 1000·(1 − 0.2238) = 776.
-
-OLD:
-```
-Πιθανό κέρδος: $300-500 (και πάλι, αν είσαι τυχερός)
-```
-NEW:
-```
-Αναμενόμενη επιστροφή χωρίς το τζάκποτ: περίπου 220 δολάρια, και αυτή μόνο ως μέσος όρος πολλών παικτών
-```
-Evidence: 1000·0.2238 = 224.
-
-OLD:
-```
-Μόνο ένα μικρό μέρος των εσόδων πηγαίνει σε φιλανθρωπίες.
-```
-NEW:
-```
-Στις ΗΠΑ περίπου το 25% των εσόδων των λαχείων χρηματοδοτεί κρατικά προγράμματα. Μια απευθείας δωρεά πηγαίνει ολόκληρη εκεί που θέλεις.
-```
-Evidence: https://www.megamillions.com/FAQs.aspx : «approximately 25% of all lottery revenue supports important state programs».
-
-OLD:
-```
-Τα λαχεία λειτουργούν ουσιαστικά ως <strong>"φόρος στους φτωχούς"</strong>, καθώς:</p><ul>
-<li style="text-align: justify;">Άνθρωποι με χαμηλότερα εισοδήματα παίζουν περισσότερο συχνά</li>
-<li style="text-align: justify;">Ξοδεύουν μεγαλύτερο ποσοστό του εισοδήματός τους σε λαχεία</li>
-<li style="text-align: justify;">Είναι ακριβώς αυτοί που έχουν τη μεγαλύτερη ανάγκη να διατηρήσουν τα χρήματά τους</li>
-<li style="text-align: justify;">Η "ελπίδα" που πουλούν τα λαχεία εκμεταλλεύεται την απελπισία της οικονομικής δυσκολίας</li>
-
-```
-NEW:
-```
-Τα λαχεία χαρακτηρίζονται συχνά <strong>«φόρος στους φτωχούς»</strong>:</p><ul>
-<li>Στις ΗΠΑ τα νοικοκυριά με εισόδημα κάτω από 50.000 δολάρια ξοδεύουν, σύμφωνα με μια εκτίμηση, 30% περισσότερα σε λαχεία από τα νοικοκυριά με εισόδημα πάνω από 100.000 δολάρια.</li>
-<li>Άρα δίνουν και πολύ μεγαλύτερο ποσοστό του εισοδήματός τους.</li>
-<li>Η συμμετοχή όμως είναι εθελοντική, γι’ αυτό ο χαρακτηρισμός «φόρος» είναι σχήμα λόγου.</li>
-
-```
-Evidence: https://knowledge.wharton.upenn.edu/article/why-do-people-play-the-lottery/ : households with incomes below $50,000 spend an estimated 30% more on tickets than households above $100,000 (Lockwood et al.). «Play more often» and the rest were unsourced.
-
-OLD:
-```
-Μετά από 10 χρόνια</strong>: ~$2.600
-```
-NEW:
-```
-Μετά από 10 χρόνια</strong>: ~15.900 δολάρια
-```
-Evidence: The old values are those of ONE deposit of $1,000 (1000·1.1¹⁰ = 2594, 1.1²⁰ → 6727, 1.1³⁰ → 17449). With $1,000 at the end of every year: 15937, 57275, 164494 (computed).
-
-OLD:
-```
-Μετά από 20 χρόνια</strong>: ~$6.700
-```
-NEW:
-```
-Μετά από 20 χρόνια</strong>: ~57.300 δολάρια
-```
-Evidence: Same.
-
-OLD:
-```
-Μετά από 30 χρόνια</strong>: ~$17.400
-```
-NEW:
-```
-Μετά από 30 χρόνια</strong>: ~164.500 δολάρια
-```
-Evidence: Same.
-
-OLD:
-```
-Σε λαχεία, μετά από 30 χρόνια, πιθανότατα θα έχεις χάσει το μεγαλύτερο μέρος των $30.000, με πιθανά κέρδη μόλις $9.000-15.000.
-```
-NEW:
-```
-Τα ποσά είναι πριν από πληθωρισμό, φόρους και προμήθειες, και οι αποδόσεις του παρελθόντος δεν εγγυώνται το μέλλον. Στα λαχεία, από τα 30.000 δολάρια των 30 ετών θα είχαν επιστρέψει κατά μέσο όρο περίπου 6.700 δολάρια, αν δεν πιάσεις το τζάκποτ. Οι αριθμοί είναι παράδειγμα υπολογισμού και όχι επενδυτική συμβουλή.
-```
-Evidence: 30000·0.2238 = 6714.
-
-OLD:
-```
-είναι μια σχεδόν εγγυημένη απώλεια χρημάτων που μεταμφιέζεται ως "ευκαιρία"
-```
-NEW:
-```
-για σχεδόν όλους τους παίκτες καταλήγουν σε απώλεια
-```
-Evidence: Overstated and polemical wording softened.
-
-OLD:
-```
-"Είναι μόνο λίγα ευρώ"
-```
-NEW:
-```
-«Είναι μόνο λίγα χρήματα»
-```
-Evidence: The example is in dollars; Greek quotation marks.
-
-OLD:
-```
-alt="Τα Μαθηματικά που Λίγοι Σκέφτονται"
-```
-NEW:
-```
-alt="Κολάζ με δελτία Τζόκερ και Lotto, χαρτονομίσματα ευρώ και έναν αστεροειδή"
-```
-Evidence: Alt text describes what is seen.
-
-OLD:
-```
-Αν ξοδεύεις $1.000 το χρόνο
-```
-NEW:
-```
-Αν ξοδεύεις 1.000 δολάρια τον χρόνο
-```
-Evidence: The theme treats $…$ as math delimiters (inlineMath [["$","$"]] in the live page), so two dollar signs in one block swallow the text between them; amounts are written «δολάρια».
-
-OLD:
-```
-Αν αντί να ξοδεύεις $1.000 το χρόνο
-```
-NEW:
-```
-Αν αντί να ξοδεύεις 1.000 δολάρια τον χρόνο
-```
-Evidence: The theme treats $…$ as math delimiters (inlineMath [["$","$"]] in the live page), so two dollar signs in one block swallow the text between them; amounts are written «δολάρια».
-
-## 17 — Gambler’s ruin
-OLD:
-```
-Στα περισσότερα παιχνίδια τύχης, η πιθανότητα να χάσεις είναι ίση ή μεγαλύτερη από την πιθανότητα να κερδίσεις. Αυτό σημαίνει ότι:
-```
-NEW:
-```
-Στα παιχνίδια του καζίνο ο παίκτης χάνει κατά μέσο όρο, επειδή οι αποδόσεις είναι λίγο μικρότερες από τις δίκαιες. Στην ευρωπαϊκή ρουλέτα, για παράδειγμα, το κόκκινο κερδίζει με πιθανότητα 18/37 και χάνει με 19/37. Αυτό σημαίνει ότι:
-```
-Evidence: What matters is the expected value, not the probability of losing alone. European wheel: 18 red of 37 pockets.
-
-OLD:
-```
-Αν παίζεις χωρίς χρονικό ή χρηματικό όριο, η πιθανότητα να χάσεις όλα σου τα χρήματα τείνει στο <strong data-end="1494" data-start="1486">100%</strong>. Οι μακροπρόθεσμοι νικητές είναι ελάχιστοι και αποτελούν στατιστικές εξαιρέσεις.
-```
-NEW:
-```
-Αν σε κάθε γύρο ποντάρεις 1 € σε ένα δίκαιο ή άδικο για σένα παιχνίδι και δεν σταματάς ποτέ, απέναντι σε αντίπαλο με απεριόριστα χρήματα, η πιθανότητα να χρεοκοπήσεις κάποτε είναι <strong>100%</strong>.</p>
-<p>Τι γίνεται αν βάλεις στόχο; Αν ξεκινάς με k ευρώ και σταματάς όταν φτάσεις τα N, σε δίκαιο παιχνίδι τα καταφέρνεις με πιθανότητα k/N. Σε παιχνίδι όπου κερδίζεις τον γύρο με πιθανότητα p και χάνεις με q = 1 − p (p ≠ q):</p>
-<div>\[P=\frac{r^{k}-1}{r^{N}-1},\qquad r=\frac{q}{p}\]</div>
-<p>Στο κόκκινο της ρουλέτας r = 19/18. Με 10 € η πιθανότητα να τα διπλασιάσεις πριν χρεοκοπήσεις είναι 36,8%. Με 100 €, πάλι ποντάροντας από 1 €, πέφτει στο 0,45%: όσο περισσότερο παίζεις, τόσο πιο σίγουρα επικρατεί το πλεονέκτημα του καζίνο.
-```
-Evidence: Gambler’s ruin, solved with sympy/python: P(reach N before 0 | start k) = (r^k − 1)/(r^N − 1), r = q/p = 19/18; k=10, N=20: 1/(1+r^10) = 0.3680; k=100, N=200: 0.004466. Fair game: k/N = 1/2. The old text claimed the theorem without its conditions (it is false for a favourable game: the ruin probability is then (q/p)^k < 1) and gave no formula.
-
-OLD:
-```
-δεν είναι μια μαθηματική εξίσωση — είναι ένα βέβαιο γεγονός!
-```
-NEW:
-```
-δεν είναι ηθικό δίδαγμα αλλά μαθηματικό θεώρημα: χωρίς πλεονέκτημα και χωρίς τέλος, το παιχνίδι οδηγεί στη χρεοκοπία.
-```
-Evidence: It is a theorem; the old sentence said the opposite.
-
-OLD:
-```
-— είναι χαμένα χρήματα με
-```
-NEW:
-```
-— είναι παιχνίδι με
-```
-Evidence: Wording.
-
-OLD:
-```
-Η κατάληξη είναι προβλέψιμη
-```
-NEW:
-```
-Για όποιον δεν σταματά, η κατάληξη είναι προβλέψιμη
-```
-Evidence: Condition of the theorem.
-
-OLD:
-```
-Οι διαφημίσεις τον παρουσιάζουν
-```
-NEW:
-```
-Οι διαφημίσεις παρουσιάζουν τον τζόγο
-```
-Evidence: The text began with a pronoun without a noun.
-
-OLD:
-```
-Και υπάρχει μια μαθηματική θεωρία που το αποδεικνύει: η
-```
-NEW:
-```
-Και υπάρχει ένα μαθηματικό πρόβλημα (gambler’s ruin) που δείχνει πού οδηγεί αυτό: η
-```
-Evidence: Precision and the international name.
-
-OLD:
-```
-alt="🎲 Η Καταστροφή του Τζογαδόρου: Γιατί στο τέλος το καζίνο πάντα κερδίζει"
-```
-NEW:
-```
-alt="Δύο κόκκινα ζάρια πάνω από μια ρουλέτα"
-```
-Evidence: Alt text.
-
-## 18 — Martingale
-OLD:
-```
-μια στρατηγική στοιχηματισμού που εισήγαγε ο Γάλλος μαθηματικός Paul Pierre Lévy τον 18ο αιώνα.
-```
-NEW:
-```
-μια στρατηγική στοιχηματισμού που ήταν δημοφιλής στη Γαλλία του 18ου αιώνα. Από αυτήν πήραν το όνομά τους και τα martingales της θεωρίας πιθανοτήτων, μια έννοια που εισήγαγε ο Paul Lévy το 1934.
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Martingale_(probability_theory)&action=raw : «Originally, martingale referred to a class of betting strategies that was popular in 18th-century France»; «The concept of the martingale in probability theory was introduced by Paul Lévy in 1934, though he did not formally name it». Lévy lived 1886–1971.
-
-OLD:
-```
-αν χάσετε 1€ και 2€ αλλά κερδίσετε 4€, έχετε:
-```
-NEW:
-```
-αν χάσετε 1€ και 2€ αλλά κερδίσετε στο στοίχημα των 4€, έχετε:
-```
-Evidence: Precision.
-
-OLD:
-```
-τα ποντάρισμα γίνονται τεράστια. Για 10 συνεχόμενες ήττες, θα χρειαστείτε 1.024 φορές το αρχικό στοίχημα!
-```
-NEW:
-```
-τα πονταρίσματα γίνονται τεράστια. Μετά από 10 συνεχόμενες ήττες έχετε χάσει 1.023 φορές το αρχικό στοίχημα και πρέπει να ποντάρετε άλλες 1.024. Συνολικά χρειάζεστε κεφάλαιο 2.047 φορές το αρχικό στοίχημα, για να κερδίσετε 1.
-```
-Evidence: 1+2+…+512 = 1023; next stake 1024; sum 2047.
-
-OLD:
-```
-Το κείμενο δείχνει με παράδειγμα ότι η αναμενόμενη αξία είναι μηδέν:
-```
-NEW:
-```
-Ας πούμε ότι στρίβουμε ένα δίκαιο νόμισμα και το κεφάλαιό μας φτάνει για τρία στοιχήματα: 1€, 2€ και 4€.
-```
-Evidence: Leftover of a summary («the text shows»); the example was not explained.
-
-OLD:
-```
-Αναμενόμενη αξία: 0€</li>
+<ul>
+<li>Γρίφοι και παράδοξα</li>
+<li>Γεωμετρικές κατασκευές</li>
+<li>Ολυμπιακά προβλήματα</li>
 </ul>
-<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5" level="3" style="text-align: justify;">
+
+<p><strong>🌐 www.eisatopon.gr</strong></p>
+<p style="color: #1e88e5; font-weight: bold;">Your Daily Experience of Math Adventures</p>
+</div>
 ```
 NEW:
 ```
-Αναμενόμενη αξία: 0,875 · 1 − 0,125 · 7 = 0€</li>
+
+```
+Evidence: αφαίρεση διαφημιστικού κατάλοιπου
+
+## 35 — Ο αριθμός e είναι άρρητος: Σύντομη απόδειξη με το φράγμα 11/12
+OLD:
+```
+</article>
+```
+NEW:
+```
+<div style="text-align: justify;"><b>Η απόδειξη της εικόνας.</b> Έστω ότι \(e=\frac mn\) με \(m,n\) θετικούς ακεραίους. Επειδή \(1+\frac1{1!}+\cdots+\frac1{k!}\to e\), ο αριθμός
+\[A=n!\left(\frac mn-1-\frac1{1!}-\cdots-\frac1{n!}\right)\]
+είναι θετικός. Είναι και ακέραιος, γιατί το \(n!\) απλοποιεί όλους τους παρονομαστές. Επιπλέον είναι το όριο της ακολουθίας
+\[\begin{aligned}g_k={}&\frac1{n+1}+\frac1{(n+1)(n+2)}\\&+\cdots+\frac1{(n+1)\cdots(n+k)}.\end{aligned}\]
+Αφού \(n\ge1\), για \(k\ge3\) ισχύει
+\[\begin{aligned}g_k&\lt\frac12+\frac1{2\cdot3}+\frac1{2^3}+\cdots+\frac1{2^k}\\&\lt\frac12+\frac16+\frac14=\frac{11}{12}.\end{aligned}\]
+Άρα \(0\lt A\le\frac{11}{12}\), αδύνατο για ακέραιο. Επομένως ο \(e\) είναι άρρητος.</div>
+</article>
+```
+Evidence: κλάσματα: 1/2+1/6+1/4=11/12· για n=1, 2, 3 το άθροισμα είναι 0,718, 0,437, 0,310
+
+## 36 — Πώς προσεγγίζουμε άρρητους αριθμούς με κλάσματα; Το π, το 22/7 και το 355/113
+OLD:
+```
+χωρίς να χάσουμε ακρίβεια
+```
+NEW:
+```
+χωρίς να χάσουμε πολλή ακρίβεια
+```
+Evidence: η προσέγγιση με άλλο κλάσμα έχει πάντα σφάλμα
+
+## 36 — Πώς προσεγγίζουμε άρρητους αριθμούς με κλάσματα; Το π, το 22/7 και το 355/113
+OLD:
+```
+</article>
+```
+NEW:
+```
+<div style="text-align: justify;">Στον ιμάντα της εικόνας φαίνονται και τα κλάσματα 99/70 ≈ 1,41429, που προσεγγίζει τη √2, και 19/7 ≈ 2,71429, που προσεγγίζει τον e. Προσοχή: στην εικόνα ο e είναι γραμμένος 2,718281822…, ενώ το σωστό είναι 2,718281828…</div>
+</article>
+```
+Evidence: mpmath: 99/70−√2=7·10⁻⁵, 19/7−e=−0,004, e=2,718281828…
+
+## 37 — Τα πρώτα 638 δεκαδικά ψηφία της τετραγωνικής ρίζας του 2
+OLD:
+```
+<span class="Apple-style-span" style="font-family: sans-serif;">Για περισσότερα ψηφία, κάντε κλικ&nbsp;<a href="http://xn--2-tbo.net/">εδώ</a>.</span>
+```
+NEW:
+```
+<span class="Apple-style-span" style="font-family: sans-serif;">Παραπάνω βλέπετε τα πρώτα 638 δεκαδικά ψηφία του √2. Επειδή ο √2 είναι άρρητος, τα ψηφία δεν τελειώνουν και δεν γίνονται ποτέ περιοδικά.</span>
+```
+Evidence: mpmath: και τα 639 ψηφία συμφωνούν με τον √2· ο σύνδεσμος είναι νεκρός
+
+## 38 — Τετραγωνικές ρίζες ως μήκη σε τρεις κύβους: Από το √1 ως το √11
+OLD:
+```
+</article>
+```
+NEW:
+```
+<div style="text-align: justify;">Τρεις μοναδιαίοι κύβοι στη σειρά. Η απόσταση της κάτω μπροστινής κορυφής από την κορυφή με συντεταγμένες \((x,y,z)\) είναι \(\sqrt{x^2+y^2+z^2}\), όπου \(x\le3\) και \(y,z\le1\). Έτσι εμφανίζονται οι \(\sqrt1,\sqrt2,\sqrt3,\sqrt4,\sqrt5,\sqrt6,\sqrt9,\sqrt{10},\sqrt{11}\). Για παράδειγμα, \(\sqrt{11}=\sqrt{3^2+1^2+1^2}\).<br />
+Το \(\sqrt8=\sqrt{2^2+2^2}\) θα εμφανιστεί αν βάλουμε κύβους και σε δεύτερη σειρά. Το \(\sqrt7\) όχι, όσους κύβους κι αν προσθέσουμε, γιατί το 7 δεν είναι άθροισμα τριών τετραγώνων ακεραίων.</div>
+</article>
+```
+Evidence: script: τα x²+y²+z² με x≤3, y,z≤1 είναι 1–6, 9, 10, 11· είδα έξι καρέ του GIF
+
+## 39 — Η √5 ως άπειρη παράσταση με το 1/5 και διαδοχικά τετράγωνα
+OLD:
+```
+</article>
+```
+NEW:
+```
+<div style="text-align: justify;">Ο τύπος της εικόνας:
+\[\begin{aligned}&\sqrt5=3-{}\\&10\left(\frac15+\left(\frac15+\left(\frac15+\cdots\right)^2\right)^2\right)^2\end{aligned}\]</div>
+<details><summary>Απάντηση</summary>
+<div style="text-align: justify;">Έστω \(x\) η τιμή της άπειρης παράστασης \(\frac15+\left(\frac15+\cdots\right)^2\). Είναι το όριο της ακολουθίας με \(x_0=0\) και \[x_{k+1}=\frac15+x_k^2,\] που είναι αύξουσα και μένει κάτω από τη μικρότερη ρίζα της
+\[x=\frac15+x^2.\]
+Άρα συγκλίνει σε αυτή τη ρίζα, δηλαδή \(x=\frac{5-\sqrt5}{10}\). Τότε \(x^2=x-\frac15\) και
+\[\begin{aligned}3-10x^2&=3-10x+2\\&=5-(5-\sqrt5)=\sqrt5.\end{aligned}\]</div></details>
+</article>
+```
+Evidence: mpmath: 400 επαναλήψεις δίνουν √5 με σφάλμα 10⁻⁴⁰
+
+## 40 — Ποιος υπολόγισε το συν(2π/17) μόνο με τετραγωνικές ρίζες;
+OLD:
+```
+υπολογιαμό
+```
+NEW:
+```
+υπολογισμό
+```
+Evidence: ορθογραφία
+
+## 40 — Ποιος υπολόγισε το συν(2π/17) μόνο με τετραγωνικές ρίζες;
+OLD:
+```
+</article>
+```
+NEW:
+```
+<div style="text-align: justify;">Ο τύπος της εικόνας:
+\[\begin{aligned}\text{συν}\frac{2\pi}{17}={}&\frac{-1+\sqrt{17}+\sqrt{34-2\sqrt{17}}}{16}\\&+\frac18\sqrt{17+3\sqrt{17}-A-2B},\\ A={}&\sqrt{34-2\sqrt{17}},\\ B={}&\sqrt{34+2\sqrt{17}}\end{aligned}\]</div>
+<details><summary>Απάντηση</summary>
+<div style="text-align: justify;">Ο Carl Friedrich Gauss. Το 1796 έδειξε ότι το κανονικό 17-γωνο κατασκευάζεται με κανόνα και διαβήτη, και τον τύπο τον έδωσε στο βιβλίο του «Disquisitiones Arithmeticae» (άρθρο 365). Η κατασκευή είναι δυνατή ακριβώς επειδή το \(\text{συν}\frac{2\pi}{17}\) γράφεται μόνο με τις τέσσερις πράξεις και τετραγωνικές ρίζες.</div></details>
+</article>
+```
+Evidence: mpmath: ο τύπος ισχύει με σφάλμα κάτω από 10⁻¹²· Wikipedia «Heptadecagon» (1796, Disquisitiones, άρθρο 365)
+
+## 41 — Κύβος που γυρίζει πάνω σε κορυφή: Τα μήκη √2, √3, √(2/3) και 1/√3
+OLD:
+```
+</article>
+```
+NEW:
+```
+<div style="text-align: justify;"><b>Τι δείχνει η κινούμενη εικόνα.</b> Ένας κύβος ακμής 1 ισορροπεί πάνω σε μία κορυφή του και περιστρέφεται γύρω από την κατακόρυφη διαγώνιό του. Το χρωματισμένο τρίγωνο είναι ορθογώνιο, με κάθετες πλευρές την ακμή \(1\) και τη διαγώνιο έδρας \(\sqrt2\). Η υποτείνουσά του είναι η διαγώνιος του κύβου \(\sqrt3\).<br />
+Το ύψος προς την υποτείνουσα είναι
+\[\frac{1\cdot\sqrt2}{\sqrt3}=\sqrt{\frac23}.\]
+Αυτή είναι η ακτίνα του κύκλου που διαγράφει η κορυφή καθώς γυρίζει. Η απόστασή της από το έδαφος είναι η προβολή της ακμής πάνω στη διαγώνιο:
+\[\sqrt{1-\frac23}=\frac1{\sqrt3}.\]</div>
+</article>
+```
+Evidence: sympy: √2/√3=√(2/3), 1−2/3=1/3· είδα έξι καρέ του GIF
+
+## 42 — Γιατί το √7 χρειάζεται τέταρτη διάσταση; Πυθαγόρειο θεώρημα σε κύβους
+OLD:
+```
+Στον τρισδιάστατο χώρο, <strong data-end="787" data-start="669">δεν υπάρχει τρόπος να φτιάξουμε ορθογώνιο τρίγωνο με κάθετες πλευρές μήκους 1, 1 και 1 που να δίνει υποτείνουσα $\sqrt{7}$</strong>.
+```
+NEW:
+```
+Ανάμεσα σε κορυφές μοναδιαίων κύβων οι αποστάσεις έχουν τη μορφή $\sqrt{x^2+y^2+z^2}$ με ακεραίους $x,y,z$, και <strong>το 7 δεν γράφεται ως άθροισμα τριών τετραγώνων</strong>: με ένα 4 φτάνουμε το πολύ στο $4+1+1=6$, ενώ με δύο 4 έχουμε ήδη 8.
+```
+Evidence: script: το 7 λείπει από τα αθροίσματα τριών τετραγώνων· η αρχική φράση με πλευρές 1, 1, 1 δεν είχε νόημα
+
+## 42 — Γιατί το √7 χρειάζεται τέταρτη διάσταση; Πυθαγόρειο θεώρημα σε κύβους
+OLD:
+```
+το $\sqrt{7}$ εμφανίζεται ως η απόσταση από το (0,0,0,0) στο (1,1,1,1).
+```
+NEW:
+```
+το $\sqrt{7}$ εμφανίζεται ως η απόσταση από το $(0,0,0,0)$ στο $(2,1,1,1)$, αφού $2^2+1^2+1^2+1^2=7$.
+```
+Evidence: το (1,1,1,1) απέχει √4=2, όχι √7
+
+## 43 — Η απόδειξη του Estermann ότι ο √2 είναι άρρητος χωρίς άρτιους και περιττούς
+OLD:
+```
+ Επαληθεύσαμε συμβολικά κάθε βήμα αυτής της απόδειξης, και είναι πλήρως ορθή.
+```
+NEW:
+```
+
+```
+Evidence: κατάλοιπο κειμένου AI· τα βήματα ελέγχθηκαν
+
+## 43 — Η απόδειξη του Estermann ότι ο √2 είναι άρρητος χωρίς άρτιους και περιττούς
+OLD:
+```
+Η ίδια βασική ιδέα —η σύγκριση παρονομαστών αντί για αρτιότητα— χρησιμοποιήθηκε αργότερα και για την απόδειξη της αρρητότητας της τετραγωνικής ρίζας οποιουδήποτε μη τέλειου τετραγώνου φυσικού αριθμού.
+```
+NEW:
+```
+Η ίδια ιδέα δουλεύει για κάθε φυσικό \(n\) που δεν είναι τέλειο τετράγωνο: στη θέση του \(\sqrt2-1\) παίρνουμε τη διαφορά του \(\sqrt n\) από το ακέραιο μέρος του.
+```
+Evidence: Crossref: Math. Gazette 59 (408), 1975, σ. 110· γενίκευση: αν b√n ακέραιος, τότε b(√n−⌊√n⌋) μικρότερος θετικός ακέραιος
+
+## 44 — Κατασκευή της √15 με κανόνα και διαβήτη από τέσσερις ίσους κύκλους
+OLD:
+```
+<p data-sourcepos="28:1-28:36"><strong>3. Βρίσκοντας τα Σημεία A και B:</strong></p><ul data-sourcepos="29:1-31:0"><li data-sourcepos="29:1-29:134" style="text-align: justify;"><span class="hide-tail" style="height: 1.08em; min-width: 0.853em;"></span>Στις τομές αυτών των κύκλων μεταξύ τους ή με τους άξονες, φέρνουμε κάθετες γραμμές (όπως οι διακεκομμένες στην εικόνα μας).<br /></li>
+<li data-sourcepos="30:1-31:0" style="text-align: justify;">Εντοπίζουμε τα σημεία <strong>Α</strong> και <strong>Β</strong>, που είναι οι τομές αυτών των κάθετων.&nbsp;</li>
+</ul><p data-sourcepos="32:1-32:51"><strong>4. Κατασκευάζοντας τους "Μεγαλύτερους" Κύκλους:</strong></p><ul data-sourcepos="33:1-37:0">
+<li data-sourcepos="33:1-35:74">Με κέντρο ξανά το <strong>O</strong>, σχεδιάζουμε δύο νέους κύκλους:
+<ul data-sourcepos="34:5-35:74">
+<li data-sourcepos="34:5-34:72" style="text-align: justify;">Ο <strong>πρώτος</strong> έχει ακτίνα το μήκος του ευθύγραμμου τμήματος <strong>OA</strong>.</li>
+<li data-sourcepos="35:5-35:74" style="text-align: justify;">Ο <strong>δεύτερος</strong> έχει ακτίνα το μήκος του ευθύγραμμου τμήματος <strong>OB</strong>.</li>
 </ul>
-<p style="text-align: justify;">Στο καζίνο είναι χειρότερα. Στο κόκκινο της ευρωπαϊκής ρουλέτας η πιθανότητα ήττας είναι 19/37, οπότε οι τρεις ήττες στη σειρά έχουν πιθανότητα 13,5% και η αναμενόμενη αξία του ίδιου παιχνιδιού είναι περίπου −0,08€. Κανένας τρόπος πονταρίσματος δεν αλλάζει το πρόσημο: άθροισμα στοιχημάτων με αρνητική αναμενόμενη αξία έχει αρνητική αναμενόμενη αξία.</p>
-<h3>
-```
-Evidence: Computed: p = 1/2: 0.875 − 7·0.125 = 0; p = 18/37: P(3 losses) = 0.1354, EV = −0.0833. https://en.wikipedia.org/w/index.php?title=Martingale_(betting_system)&action=raw : «the sum of many negative numbers will also always be negative».
-
-OLD:
-```
-Για παιχνίδια με θετική αναμενόμενη αξία (πιθανότητα νίκης &gt;50%), το κείμενο προτείνει το κριτήριο Kelly:
-```
-NEW:
-```
-Για στοιχήματα με απόδοση 1 προς 1 και πιθανότητα νίκης πάνω από 50%, που στο καζίνο δεν υπάρχουν, το κριτήριο του Kelly δίνει το ποσοστό του κεφαλαίου που μεγιστοποιεί τον μακροπρόθεσμο ρυθμό αύξησης:
-```
-Evidence: Leftover «the text proposes»; 2p−1 holds only for even-money bets: maximise p·ln(1+f)+(1−p)·ln(1−f) ⇒ f = 2p−1.
-
-OLD:
-```
-Καλύτερη εναλλακτική: Κριτήριο Kelly
-```
-NEW:
-```
-Όταν έχετε πλεονέκτημα: το κριτήριο του Kelly
-```
-Evidence: It is not an alternative for casino games.
-
-OLD:
-```
-2×0.6 - 1 = 0.2
-```
-NEW:
-```
-2 × 0,6 − 1 = 0,2
-```
-Evidence: Greek decimals.
-
-OLD:
-```
-Το σύστημα Martingale είναι μια κλασική "πλάνη του τζογαδόρου" που φαίνεται λογική αλλά καταρρέει στην πράξη λόγω των περιορισμών του πραγματικού κόσμου.
-```
-NEW:
-```
-Το σύστημα Martingale φαίνεται λογικό, αλλά απλώς ανταλλάσσει πολλά μικρά κέρδη με μια σπάνια, πολύ μεγάλη ζημιά.
-```
-Evidence: The gambler’s fallacy is another thing (belief that past outcomes change the next one, live post 3284270242629313658).
-
-OLD:
-```
-Η καλύτερη στρατηγική για τα καζίνο παραμένει αυτή που εφάρμοσαν οι φυσικοί στο Λας Βέγκας: <strong>να μην παίξουν καθόλου</strong>.</p><p class="whitespace-normal break-words" style="text-align: justify;">"Κατά τη διάρκεια ενός συνεδρίου φυσικής στο Λας Βέγκας το 1986, μια τοπική εφημερίδα δημοσίευσε τον τίτλο <b>«Φυσικοί στην πόλη, η χαμηλότερη πληρωμή των καζίνο»</b>. Φημολογείται ότι οι φυσικοί εφάρμοσαν την πιο αποτελεσματική στρατηγική: να μην παίξουν καθόλου."</p>
+</li>
+<li data-sourcepos="36:1-37:0" style="text-align: justify;">Αυτοί οι κύκλοι θα τέμνουν τους άξονες σε δύο σημεία, τα οποία ονομάζουμε <strong>C</strong> και <strong>D</strong>.&nbsp;</li>
+</ul><p data-sourcepos="38:1-38:39"><strong>5. Το Μήκος CD!</strong></p><ul data-sourcepos="39:1-41:0">
+<li data-sourcepos="39:1-39:87" style="text-align: justify;">Μετρήστε το ευθύγραμμο τμήμα <strong>CD</strong>. Το μήκος του είναι... η τετραγωνική ρίζα του 15!</li>
+<li data-sourcepos="40:1-41:0"><strong>CD ≈ 3,87298</strong>, που είναι ακριβώς το <span class="katex"><span class="strut" style="height: 1.04em; vertical-align: -0.1328em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height: 0.9072em;"><span class="svg-align" style="top: -3em;"><span class="pstrut" style="height: 3em;"></span><span class="mord" style="padding-left: 0.833em;"><span class="mord">15</span></span></span><span style="top: -2.8672em;"><span class="pstrut" style="height: 3em;"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height: 0.1328em;"><span></span></span></span></span></span></span>!</li></ul><p style="text-align: justify;"></p><h3 data-end="1946" data-start="1933">🎓 Σχόλιο</h3>
+<p data-end="1994" data-start="1948"><span style="color: #990000;">Η μέθοδος αυτή βασίζεται στoν γνωτό μας τύπο:</span></p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow></mrow></semantics></math><span style="color: #990000;"><msqrt><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></msqrt><mo>=</mo><mrow><mtext>απόσταση από την αρχή στο σημείο&nbsp;</mtext></mrow><mo stretchy="false">(</mo><mi>a</mi><mo separator="true">,</mo><mi>b</mi><mo stretchy="false">)</mo></span></span></span></span><p data-end="2254" data-start="2069"><span style="color: #990000;">Άρα, για να κατασκευάσουμε το&nbsp;<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>15</mn></msqrt><mo>=</mo><msqrt><mrow><mn>9</mn><mo>+</mo><mn>6</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{15} = \sqrt{9 + 6}</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist"></span></span></span></span></span></span></span>, μπορούμε να φτάσουμε στο σημείο <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>3</mn><mo separator="true">,</mo><msqrt><mn>6</mn></msqrt><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(3, \sqrt{6})</annotation></semantics></math></span></span>, ή γενικά να εφαρμόσουμε το Πυθαγόρειο θεώρημα με κατάλληλους κάθετους άξονες.</span></p>
 
 ```
 NEW:
 ```
-Η πιο αποτελεσματική στρατηγική στο καζίνο είναι <strong>να μην παίξει κανείς καθόλου</strong>. Λέγεται ότι την εφάρμοσαν οι φυσικοί που πήγαν το 1986 στο Λας Βέγκας για το συνέδριο της Αμερικανικής Φυσικής Εταιρείας, και ότι μια τοπική εφημερίδα έγραψε: <b>«Φυσικοί στην πόλη, οι χαμηλότερες εισπράξεις των καζίνο»</b>. Το συνέδριο έγινε πράγματι· η ιστορία με τις εισπράξεις είναι μάλλον θρύλος.</p>
+<p><strong>3. Βρίσκοντας τα σημεία A και B</strong></p>
+<p style="text-align: justify;">Φέρνουμε τις διακεκομμένες ευθείες που εφάπτονται στους κύκλους στα άκρα του σχήματος. Αριστερά και πάνω είναι οι \(x=-1\) και \(y=1\), που τέμνονται στο \(A(-1,1)\). Δεξιά και κάτω είναι οι \(x=3\) και \(y=-2\), που τέμνονται στο \(B(3,-2)\).</p>
+<p><strong>4. Οι δύο μεγαλύτεροι κύκλοι</strong></p>
+<p style="text-align: justify;">Με κέντρο το O γράφουμε δύο τόξα. Το πρώτο έχει ακτίνα \(OA\) και τέμνει τον άξονα Y στο \(C\). Το δεύτερο έχει ακτίνα \(OB\) και τέμνει τον άξονα X στο \(D\).</p>
+<p><strong>5. Το μήκος CD</strong></p>
+<p style="text-align: justify;">Από το Πυθαγόρειο θεώρημα:</p>
+\[\begin{aligned}OC&=OA=\sqrt{1^2+1^2}=\sqrt2,\\ OD&=OB=\sqrt{3^2+2^2}=\sqrt{13}.\end{aligned}\]
+<p style="text-align: justify;">Το τρίγωνο \(COD\) είναι ορθογώνιο στο O, άρα</p>
+\[\begin{aligned}CD&=\sqrt{OC^2+OD^2}=\sqrt{2+13}\\&=\sqrt{15}\approx3{,}87298.\end{aligned}\]
 
 ```
-Evidence: The same paragraph stood twice, once as a pasted quotation. Physics Today, March 1986: APS meeting in Las Vegas 31 March – 4 April 1986 (https://aip.brightspotcdn.com/PTO.v39.i3.83_1.online.pdf, via WebSearch); https://physicsworld.com/a/high-rolling-on-high-tc-dispatches-from-las-vegas/ : «Ancient lore, likely untrue, has it that the last time the meeting took place in Vegas – back in 1986 – physicists … avoided gambling». Headline «Physicists in town, lowest casino take ever» (https://www.nature.com/articles/s41567-019-0474-z); «take» = εισπράξεις, not πληρωμή.
+Evidence: συντεταγμένες από την εικόνα: A(−1,1), B(3,−2)· √(2+13)=3,872983· το παλιό σχόλιο με (3, √6) δεν αντιστοιχούσε στο σχήμα
 
+## 45 — Σταθερά του Liouville: Ο αριθμός 0,110001… και οι υπερβατικοί αριθμοί
 OLD:
 ```
-alt="Τι είναι το σύστημα Martingale"
+με ασύλληπτη ταχύτητα.
 ```
 NEW:
 ```
-alt="Στήλες από μάρκες που διπλασιάζονται: x2, x2, x2"
+με ασύλληπτη ταχύτητα. Η αρχική εικόνα είναι μόνο συμβολική: οι μονάδες της δεν βρίσκονται στις πραγματικές τους θέσεις.
 ```
-Evidence: Alt text.
+Evidence: στην εικόνα οι μονάδες 1! και 2! χωρίζονται από τέσσερα μηδενικά, ενώ είναι διπλανές
 
-## 19 — Asch
+## 45 — Σταθερά του Liouville: Ο αριθμός 0,110001… και οι υπερβατικοί αριθμοί
 OLD:
 ```
-Στο πείραμα, οι συμμετέχοντες καλούνται
+με δημοσίευση του <strong>1850
 ```
 NEW:
 ```
-Στο πείραμα, που ο Asch έκανε πρώτη φορά το 1951, οι συμμετέχοντες καλούνται
+με δημοσίευση του <strong>1851
 ```
-Evidence: https://en.wikipedia.org/w/index.php?title=Asch_conformity_experiments&action=raw : «In 1951, Asch conducted his first conformity laboratory experiments at Swarthmore College».
+Evidence: Wikipedia «Transcendental number»: πρώτα δεκαδικά παραδείγματα το 1851
 
+## 45 — Σταθερά του Liouville: Ο αριθμός 0,110001… και οι υπερβατικοί αριθμοί
 OLD:
 ```
-<h3 data-end="880" data-start="854" style="text-align: justify;">Τι δείχνει το πείραμα;</h3>
+το 1850 τη γνωστή
 ```
 NEW:
 ```
-<h3>Οι αριθμοί</h3>
-<p style="text-align: justify;">Κάθε συμμετέχων βρισκόταν ανάμεσα σε 7 συνεργάτες του ερευνητή, που έδιναν όλοι την ίδια λάθος απάντηση σε 12 από τις 18 δοκιμές. Σε αυτές τις 12 δοκιμές περίπου το ένα τρίτο των απαντήσεων ήταν λάθος, ενώ χωρίς πίεση τα λάθη ήταν κάτω από 1%. Το 74% των συμμετεχόντων έκανε τουλάχιστον ένα λάθος, αλλά το 26% δεν υποχώρησε ποτέ. Όταν ένας μόνο συνεργάτης έδινε τη σωστή απάντηση, η συμμόρφωση έπεφτε κατακόρυφα.</p>
-<h3 style="text-align: justify;">Τι δείχνει το πείραμα;</h3>
+το 1851 τη γνωστή
 ```
-Evidence: https://en.wikipedia.org/w/index.php?title=Asch_conformity_experiments&action=raw : «the 7 actors»; «These 12 "critical trials"» (3rd trial + 11 of the remaining 15; 18 in total); «one-third of all responses were incorrect»; «In the control group … the error rate on the critical stimuli was less than 0.7%»; «74% of participants gave at least one incorrect answer out of the 12 critical trials»; «26% of the sample consistently defied majority opinion»; «the presence of a "true partner" … decreased conformity».
+Evidence: ίδια πηγή
 
+## 47 — Ψευδορητοί αριθμοί: Άρρητες ρίζες με μεγάλες ομάδες ίδιων ψηφίων
 OLD:
 ```
-Το πείραμα αποδεικνύει ότι η ανάγκη
+Ποιο αριθμητικό μοτίβο παρατηρείτε;</p>
 ```
 NEW:
 ```
-Το πείραμα δείχνει ότι η ανάγκη
+Ποιο αριθμητικό μοτίβο παρατηρείτε;</p>
+<details><summary>Απάντηση</summary>
+<div style="text-align: justify;">\(f(6)=123456\), \(f(7)=1234567\) και \(f(8)=12345678\). Για τον περιττό δείκτη 7:
+\[\sqrt{1234567}\approx1111{,}1107055554815\ldots\]
+Η ρίζα αρχίζει με έξι συνεχόμενα 1 και λίγο αργότερα έχει μια ομάδα από συνεχόμενα 5. Είναι το ίδιο μοτίβο με τη \(\sqrt{f(9)}\), με μικρότερες ομάδες. Για τον άρτιο δείκτη 8 είναι \(\sqrt{12345678}\approx3513{,}6417\ldots\), χωρίς τέτοιες επαναλήψεις στην αρχή.</div></details>
 ```
-Evidence: One experiment shows, it does not prove.
+Evidence: mpmath: √1234567=1111,1107055554815…, √12345678=3513,64170057…
 
+## 47 — Ψευδορητοί αριθμοί: Άρρητες ρίζες με μεγάλες ομάδες ίδιων ψηφίων
 OLD:
 ```
-alt="Το Πείραμα Συμμόρφωσης του Asch και η Δύναμη της Κοινότητας"
+123456,\quad1234567,\quad12345678,\quad123456789,\ldots
 ```
 NEW:
 ```
-alt="Μαθητές γράφουν εξετάσεις σε σειρές θρανίων"
-```
-Evidence: The picture shows an examination room, not the experiment.
-
-## 21 — Trust game
-OLD:
-```
-είναι το πείραμα της κοινωνικής εμπιστοσύνης που σχεδίασε ο οικονομολόγος Joyce Berg από το Πανεπιστήμιο της Αϊόβα.
-```
-NEW:
-```
-είναι το «παιχνίδι της εμπιστοσύνης» που σχεδίασαν οι Joyce Berg, John Dickhaut και Kevin McCabe και δημοσίευσαν το 1995. Η Berg ήταν καθηγήτρια στο Πανεπιστήμιο της Αϊόβα.
-```
-Evidence: Joyce Berg is a woman: https://tippie.uiowa.edu/news/2022/11/professor-joyce-e-berg-retires (link of ar1#20). Three authors; paper of 1995 (https://iro.uiowa.edu/esploro/outputs/journalArticle/Trust-reciprocity-and-social-history/9984962889802771).
-
-OLD:
-```
-<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY2myceei-h8D1hgNYXN5edtbpeJAyrw53PXz9HUVf0ukCrromyDtom30wGXtvt90GxlzQASFf_sJgj8jqo3tcJUXjgOXLbIPxx7Wo2pQ96C17bCTtKiDGMC10WXMFvkYlpEIuypqAMOZ0uGzV0B1VK_5hNyOih__jpXBO0jjILUn_48rp9H2ZFct5JJY/s1024/9eadfc0f-504e-45f6-8976-67180e9047e7.webp" style="margin-left: 1em; margin-right: 1em;"><img style="display:block;margin-left:auto;margin-right:auto;height:auto;width:560px;max-width:100%;" border="0" data-original-height="1024" data-original-width="1024" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY2myceei-h8D1hgNYXN5edtbpeJAyrw53PXz9HUVf0ukCrromyDtom30wGXtvt90GxlzQASFf_sJgj8jqo3tcJUXjgOXLbIPxx7Wo2pQ96C17bCTtKiDGMC10WXMFvkYlpEIuypqAMOZ0uGzV0B1VK_5hNyOih__jpXBO0jjILUn_48rp9H2ZFct5JJY/s1600/9eadfc0f-504e-45f6-8976-67180e9047e7.webp" alt="Η Δοκιμασία της Κοινωνικής Εμπιστοσύνης: Το Πείραμα του Joyce Berg"/></a>
-```
-NEW:
-```
-<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh84cuCh-aftbRXOOAQ6KjGgWG_MBJX_GWkLFTwZXanBdWywc8B2i4J4opw7wRwpIDpIvHkx2A75jl2WsJj2OuADAoIIxZkpxu2hNPgQj3-kClFD_xmHA8rts7KHwPDRZqs-kTnV-jCsLW9S5rvKidcgZb_pMJVeMFAVJUXvsngQIknRoi2SQNmByWXEFA/s1024/a5f6de0f-a0c8-47a8-80af-c97130b9b694.webp"><img style="display:block;margin-left:auto;margin-right:auto;height:auto;width:560px;max-width:100%;" border="0" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh84cuCh-aftbRXOOAQ6KjGgWG_MBJX_GWkLFTwZXanBdWywc8B2i4J4opw7wRwpIDpIvHkx2A75jl2WsJj2OuADAoIIxZkpxu2hNPgQj3-kClFD_xmHA8rts7KHwPDRZqs-kTnV-jCsLW9S5rvKidcgZb_pMJVeMFAVJUXvsngQIknRoi2SQNmByWXEFA/s1600/a5f6de0f-a0c8-47a8-80af-c97130b9b694.webp" alt="Σχέδιο: ένα χέρι δίνει χαρτονομίσματα σε ένα άλλο"/></a>
-```
-Evidence: The AI picture has garbled words («TRULE», «IIUNAGER», «MANAGER»). Replaced by the picture of the duplicate ar1#20, which has no text.
-
-OLD:
-```
-οι οποίοι δεν γνωρίζουν ο ένας τον άλλον και δεν έχουν τη δυνατότητα επικοινωνίας. Ο πρώτος παίκτης, τον οποίο αποκαλούμε "trustor", έχει την επιλογή να δώσει οποιοδήποτε ποσό από τα χρήματά του στον δεύτερο παίκτη, τον "διαχειριστή". Το ποσό που δίνεται τριπλασιάζεται.
-```
-NEW:
-```
-οι οποίοι δεν γνωρίζουν ο ένας τον άλλον και δεν έχουν τη δυνατότητα επικοινωνίας. Ο πρώτος παίκτης, ο αποστολέας (trustor), μπορεί να δώσει οποιοδήποτε ποσό από τα χρήματά του στον δεύτερο, τον παραλήπτη (trustee). Το ποσό που δίνεται τριπλασιάζεται.
-```
-Evidence: «trustee» is here the one who is trusted, not a «διαχειριστής» (manager).
-
-OLD:
-```
-Για παράδειγμα, αν ο trustor δώσει $5, ο διαχειριστής θα λάβει $15. Στη συνέχεια, ο διαχειριστής αποφασίζει πόσα από αυτά τα χρήματα θα επιστρέψει στον trustor. 
-```
-NEW:
-```
-Για παράδειγμα, αν ο αποστολέας δώσει 5 δολάρια, ο παραλήπτης θα λάβει 15 δολάρια. Στη συνέχεια, ο παραλήπτης αποφασίζει πόσα από αυτά τα χρήματα θα επιστρέψει. 
-```
-Evidence: Same terms.
-
-OLD:
-```
-ο trustor δεν θα έπρεπε να δώσει τίποτα, καθώς ο διαχειριστής θα μπορούσε να κρατήσει όλα τα χρήματα, αφήνοντας τον trustor χωρίς τίποτα. 
-```
-NEW:
-```
-ο παραλήπτης δεν θα επέστρεφε τίποτα. Ο αποστολέας το προβλέπει και άρα δεν στέλνει τίποτα. 
-```
-Evidence: Backward induction, in the right order; same terms.
-
-OLD:
-```
-30 από τους 32 trustors έστειλαν κάποιο ποσό χρημάτων, με μέσο όρο $5,16. 
-```
-NEW:
-```
-30 από τους 32 αποστολείς έστειλαν κάποιο ποσό χρημάτων, με μέσο όρο 5,16 δολάρια. Οι παραλήπτες επέστρεψαν κατά μέσο όρο λίγο λιγότερα από όσα είχαν σταλεί: η εμπιστοσύνη, δηλαδή, μόλις που δεν απέδωσε. 
-```
-Evidence: Figures of Berg, Dickhaut & McCabe, Games and Economic Behavior 10 (1995) 122–142, as reported in https://econport.gsu.edu/content/handbook/trustreciprocity/experiments/TRSHistory.html and https://web.stanford.edu/~niederle/trust.pdf (WebSearch): 32 first movers, 30 sent something, mean $5.16; mean returned $4.56 or $4.66 according to the source, in both cases less than $5.16.
-
-OLD:
-```
-μπορεί να δρουν με βάση την εμπιστοσύνη ή την προσδοκία αμοιβαιότητας, παρά την ορθολογική αναζήτηση μέγιστης απόδοσης.
-```
-NEW:
-```
-μπορεί να δρουν με βάση την εμπιστοσύνη ή την προσδοκία αμοιβαιότητας και όχι μόνο με βάση το μέγιστο ατομικό κέρδος.
-```
-Evidence: Syntax.
-
-OLD:
-```
-"Trust, Reciprocity, and Social History," <a href="https://x.com/i/grok?text=Games%20and%20Economic%20Behavior">Games and Economic Behavior</a>
-```
-NEW:
-```
-«Trust, Reciprocity, and Social History», Games and Economic Behavior 10 (1995), σ. 122–142
-```
-Evidence: The link on the journal name went to a Grok prompt (x.com/i/grok?text=…).
-
-OLD:
-```
-δίνονται $10 σε κάθε έναν από δύο παίκτες
-```
-NEW:
-```
-δίνονται 10 δολάρια σε καθέναν από δύο παίκτες
-```
-Evidence: The theme treats $…$ as math delimiters (inlineMath [["$","$"]] in the live page), so two dollar signs in one block swallow the text between them; amounts are written «δολάρια».
-
-OLD:
-```
-τα αρχικά του $10.
-```
-NEW:
-```
-τα αρχικά του 10 δολάρια.
-```
-Evidence: The theme treats $…$ as math delimiters (inlineMath [["$","$"]] in the live page), so two dollar signs in one block swallow the text between them; amounts are written «δολάρια».
-
-## 22 — Dinner optimisation
-OLD:
-```
-Αυτό είναι το κλασικό <strong>πρόβλημα του σακιδίου 0-1</strong>. Το παράδοξο; Σχεδόν πάντα
-```
-NEW:
-```
-Αυτό είναι το κλασικό <strong>πρόβλημα του σακιδίου 0-1</strong>, με δύο περιορισμούς αντί για έναν, όταν η ικανοποίηση είναι απλώς το άθροισμα της ικανοποίησης από κάθε πιάτο. Το παράδοξο; Συχνά
-```
-Evidence: The classical 0-1 knapsack has a linear objective and ONE capacity; with Σpx ≤ B and Σvx ≤ C it is the two-dimensional knapsack.
-
-OLD:
-```
-Μόλις έρθουν τα ορεκτικά, ο ρυθμός κατανάλωσης r(t) = dF/dt ακολουθεί μια καμπύλη τύπου <strong>logistic</strong>:
-</p>
-<p style="background: rgb(255, 255, 255); border-radius: 6px; font-family: monospace; margin: 16px 0px; padding: 12px; text-align: center;">
-r(t) = K / (1 + e^(-λ(t - t₀)))
-
-```
-NEW:
-```
-Μόλις έρθουν τα ορεκτικά, η συνολική ποσότητα F(t) που έχετε φάει ακολουθεί περίπου μια <strong>λογιστική</strong> (logistic) καμπύλη:
-</p>
-<p>
-F(t) = K / (1 + e<sup>−λ(t − t₀)</sup>)
-
-```
-Evidence: A logistic RATE never falls: r = K/(1+e^(−λ(t−t₀))) increases for all t towards K, so the text «after t₀ the rate slows down» contradicted its own formula. With F logistic, r = F′ = λF(1 − F/K) is maximal at t₀ (F = K/2) and falls afterwards, which is what the text describes.
-
-OLD:
-```
-Στα πρώτα λεπτά, η επιτάχυνση είναι θετική (r'(t) &gt; 0). Στο σημείο καμπής t₀, φτάνετε στο μέγιστο ρυθμό.
-```
-NEW:
-```
-Στα πρώτα λεπτά ο ρυθμός r(t) = F′(t) αυξάνεται. Στο σημείο καμπής t₀ φτάνετε στον μέγιστο ρυθμό, έχοντας φάει ακριβώς τα μισά, K/2.
-```
-Evidence: F(t₀) = K/2, F″(t₀) = 0.
-
-OLD:
-```
-Αυτό είναι το θεμελιώδες <strong>νόμο της φθίνουσας οριακής ωφέλειας</strong>, και ισχύει ακριβώς όπως στα οικονομικά.
-```
-NEW:
-```
-Αυτός είναι ο <strong>νόμος της φθίνουσας οριακής ωφέλειας</strong> από τα οικονομικά.
-```
-Evidence: Grammar.
-
-OLD:
-```
-Το γλυκό και ο μη-Ευκλείδειος χώρος
-```
-NEW:
-```
-Το γλυκό και ο περιορισμός που αλλάζει
-```
-Evidence: Nothing non-Euclidean in the section.
-
-OLD:
-```
-Δεν είναι μαγεία — είναι <strong>διαφορετικός υποχώρος</strong>.
-
-```
-NEW:
-```
-Δεν είναι μαγεία: άλλαξε ο <strong>περιορισμός</strong>.
-
-```
-Evidence: «Different subspace» has no meaning here.
-
-OLD:
-```
-Σκεφτείτε το στομάχι όχι ως έναν κάδο όγκου V, αλλά ως ένα <strong>πολυδιάστατο σύστημα</strong>: έχει ξεχωριστή χωρητικότητα για πρωτεΐνες, υδατάνθρακες και λίπη. Το γλυκό ενεργοποιεί έναν διαφορετικό "πυρήνα" — αυτόν των υδατανθράκων — που είχε μείνει αδρανής. Στα μαθηματικά, αυτό μοιάζει με τη μετάβαση από έναν περιορισμό σε έναν άλλο, όπου ο ενεργός περιορισμός (active constraint) αλλάζει.
-
-```
-NEW:
-```
-Ο χορτασμός δεν είναι μόνο θέμα όγκου. Οι ψυχολόγοι μιλούν για <strong>αισθητηριακά ειδικό κορεσμό</strong>: χορταίνουμε κυρίως τη γεύση που μόλις φάγαμε, ενώ μια διαφορετική γεύση μένει ελκυστική. Στο μοντέλο μας, στα αλμυρά ο ενεργός περιορισμός (active constraint) ήταν η γεύση και όχι ο όγκος C. Με το γλυκό ο περιορισμός αυτός χαλαρώνει.
-
-```
-Evidence: «separate capacity for proteins, carbohydrates and fats» and a «carbohydrate core» are invented. Sensory-specific satiety: the decline in pleasantness of a food as it is eaten relative to foods not eaten (Rolls et al. 1981, https://pubmed.ncbi.nlm.nih.gov/7267792/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4910838 ).
-
-OLD:
-```
-Κάθε παίκτης πληρώνει Σ/N. Είναι Nash equilibrium αν όλοι έχουν παρόμοια κατανάλωση. Αν κάποιος έφαγε 3 φορές περισσότερο, το equilibrium διασπάται.
-```
-NEW:
-```
-Κάθε παίκτης πληρώνει Σ/N. Αν το ξέρετε από την αρχή, κάθε επιπλέον πιάτο των 12 € σας κοστίζει μόνο 12/N €, οπότε όλοι έχουν κίνητρο να παραγγείλουν ακριβότερα. Στην ισορροπία Nash όλοι παραγγέλνουν το ακριβό πιάτο, παρότι όλοι θα προτιμούσαν να είχαν παραγγείλει το φθηνό: είναι το «δίλημμα του δείπνου».
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Unscrupulous_diner%27s_dilemma&action=raw : «an n-player prisoner’s dilemma»; «the expensive meal is strictly dominant and thus the unique Nash equilibrium»; field experiment Gneezy, Haruvy & Yafe 2004: consumption larger with an even split. The old statement («Nash equilibrium if all consume alike») is not a statement about strategies.
-
-OLD:
-```
-<strong>παιχνίδι μη πλήρους πληροφόρησης</strong>
-```
-NEW:
-```
-<strong>παιχνίδι με ελλιπή πληροφόρηση</strong>
-```
-Evidence: Usual term.
-
-OLD:
-```
-Το ενδιαφέρον; Η ταχύτητα με την οποία κινείται το χέρι προς την απόδειξη είναι αντιστρόφως ανάλογη του κόστους που αισθάνεται ο παίκτης ότι "χρωστάει". Αυτό είναι μια <strong>συνάρτηση απόκρισης</strong> που θα ζήλευε κάθε μοντέλο οικονομικής συμπεριφοράς.
-
-```
-NEW:
-```
-Και μια παρατήρηση που δεν έχει ελεγχθεί πειραματικά: το χέρι κινείται προς την απόδειξη τόσο πιο αργά, όσο περισσότερα πιστεύει ο κάτοχός του ότι χρωστάει.
-
-```
-Evidence: Joke presented as a law («αντιστρόφως ανάλογη», «response function»); now marked as a joke.
-
-OLD:
-```
-CLV = Σ RevPASHᵢ × p(return)ⁱ
-```
-NEW:
-```
-CLV = Σ Rᵢ · pⁱ, για i = 0, 1, 2, …
-```
-Evidence: RevPASH is revenue per seat-hour of the whole restaurant, not the revenue from one customer; the lifetime value sums the revenue Rᵢ of the i-th visit, weighted by the probability pⁱ that the customer has come back i times.
-
-OLD:
-```
-Η συνολική αξία του πελάτη (Customer Lifetime Value) είναι:
-```
-NEW:
-```
-Αν ο πελάτης επιστρέφει κάθε φορά με πιθανότητα p και στην i-οστή επιστροφή αφήνει έσοδο Rᵢ, η αναμενόμενη συνολική αξία του (Customer Lifetime Value) είναι:
-```
-Evidence: Same.
-
-OLD:
-```
-Λύνετε ένα σύστημα εξισώσεων με άγνωστους συντελεστές, υπό πίεση
-```
-NEW:
-```
-Λύνετε ένα πρόβλημα βελτιστοποίησης με άγνωστους συντελεστές, υπό πίεση
-```
-Evidence: Consistent with the article: an optimisation problem, not a system of equations.
-
-OLD:
-```
-Το budget σας είναι B.
-```
-NEW:
-```
-Ο προϋπολογισμός σας είναι B.
-```
-Evidence: Greek word.
-
-OLD:
-```
-alt="🍽️ Το Δείπνο Που Δεν Ξέρατε ότι Είναι Πρόβλημα Βελτιστοποίησης!"
-```
-NEW:
-```
-alt="Ποτήρια κρασιού σε στρωμένο τραπέζι εστιατορίου"
-```
-Evidence: Alt text.
-
-## 23 — Checkers and computers
-OLD:
-```
-για να εξετάσεις τα πάντα.
-```
-NEW:
-```
-για να εξετάσεις τα πάντα: οι θέσεις είναι περίπου 5 × 10²⁰, δηλαδή πάνω από 1.000 φορές η ηλικία του σύμπαντος σε δευτερόλεπτα.
-```
-Evidence: Schaeffer et al., Science 317 (2007): «roughly 500 billion billion possible positions (5 × 10²⁰)»; 5e20 s = 1.58e13 years = 1148 · 13.8e9 years (computed).
-
-OLD:
-```
-έπαιξε σε ανθρώπινα πρωταθλήματα, κέρδισε τον τίτλο τη δεκαετία του ’90 και το <strong data-end="888" data-start="880">2007</strong> ανακηρύχθηκε <strong data-end="913" data-start="902">αήττητο</strong>: ουσιαστικά <strong data-end="939" data-start="926">εξάντλησε</strong> τον χώρο όλων των παρτίδων (με τεράστια <strong data-end="994" data-start="980">tablebases</strong>), επιβεβαιώνοντας ότι <strong data-end="1055" data-start="1017">τέλειο εναντίον τέλειου = ισοπαλία</strong>. Αυτό απαίτησε ~<strong data-end="1085" data-start="1072">20 χρόνια</strong> συνεχών υπολογισμών σε δεκάδες/εκατοντάδες υπολογιστές.
-```
-NEW:
-```
-έπαιξε σε ανθρώπινα πρωταθλήματα και το <strong>1994</strong> έγινε παγκόσμιος πρωταθλητής ανθρώπου–μηχανής, όταν ο κορυφαίος Marion Tinsley αποσύρθηκε για λόγους υγείας μετά από έξι ισοπαλίες. Το <strong>2007</strong> η ομάδα του Jonathan Schaeffer δημοσίευσε στο <em>Science</em> την απόδειξη ότι <strong>τέλειο εναντίον τέλειου = ισοπαλία</strong>. Δεν χρειάστηκε να ελέγξει όλες τις θέσεις: συνδύασε μια βάση με τα 39 τρισεκατομμύρια θέσεις που έχουν ως 10 πιόνια (<strong>tablebases</strong>) με μια αναζήτηση από την αρχή, και τελικά υπολόγισε περίπου 10¹⁴ θέσεις. Το έργο είχε ξεκινήσει το 1989, <strong>18 χρόνια</strong> νωρίτερα, και στις περιόδους αιχμής δούλευαν πάνω από 200 υπολογιστές.
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Chinook_(computer_program)&action=raw : «In a 1994 rematch, Chinook was declared the Man-Machine World Champion in a match against Tinsley after six drawn games and Tinsley’s withdrawal due to pancreatic cancer»; https://spectrum.ieee.org/checkers-solved : «a database of 39 trillion positions»; «Of the 5 x 10²⁰ possible positions, Schaeffer needed to evaluate only 10¹⁴»; «from 1989 to 1996 … in 1997 he [stopped]»; «completing his 18-year task» https://www.scientificamerican.com/article/computers-solve-checkers-its-a-draw/ ; about 50 machines, more than 200 at peak: https://plus.maths.org/news-world-maths-game-over-checkers ; paper of 19 July 2007. The old text said that Chinook «exhausted the space of all games»: false.
-
-OLD:
-```
-διαισθητικά σωστή, <strong data-end="1529" data-start="1506">αποδείχθηκε το 1953</strong> από τον <strong data-end="1555" data-start="1538"><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=L.+Fejes+T%C3%B3th+mathematician&amp;bbid=7136655045781905113&amp;bpid=271418141479176717" target="_blank">L. Fejes Tóth</a></strong> με λεπτομερή γεωμετρική ανάλυση που <strong data-end="1620" data-start="1592">αποκλείει όλες τις άλλες</strong> διατάξεις.
-```
-NEW:
-```
-το 1890 ο <strong>Axel Thue</strong> έδωσε μια απόδειξη που θεωρήθηκε ελλιπής, και η πρώτη αυστηρή απόδειξη αποδίδεται στον <strong>László Fejes Tóth</strong> (1942). Εδώ δεν χρειάστηκε υπολογιστής.
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Circle_packing&action=raw : «In 1890, Axel Thue published a proof … considered by some to be incomplete. The first rigorous proof is attributed to László Fejes Tóth in 1942». The year 1953 belongs to his work on Kepler’s conjecture.
-
-OLD:
-```
- τυποποίησε/επαλήθευσε μηχανικά την απόδειξη.</span>
-```
-NEW:
-```
- επαλήθευσε μηχανικά ολόκληρη την απόδειξη (2014, δημοσίευση 2017). Ο δρόμος είχε ανοίξει το 1953, όταν ο Fejes Tóth έδειξε ότι το πρόβλημα ανάγεται σε πεπερασμένο πλήθος υπολογισμών.</span>
-```
-Evidence: https://en.wikipedia.org/w/index.php?title=Kepler_conjecture&action=raw : «In 2014, the Flyspeck project team, headed by Hales, announced the completion of a formal proof»; paper of 29 May 2017; «Fejes Tóth (1953) showed that the problem … could be reduced to a finite (but very large) number of calculations».
-
-OLD:
-```
-Η ίδια ιδέα μεταφέρθηκε σε κλασικά προβλήματα της γεωμετρίας:
-```
-NEW:
-```
-Και στη γεωμετρία υπάρχουν προβλήματα όπου πρέπει να αποκλειστούν όλες οι άλλες περιπτώσεις, άλλοτε με το χέρι και άλλοτε με υπολογιστή:
-```
-Evidence: The circle-packing proof used no computer.
-
-OLD:
-```
-Γιατί το σκάκι δεν «λύνθηκε» ακόμα (και τι σημαίνει «λύνεται»)
-```
-NEW:
-```
-Γιατί το σκάκι δεν έχει «λυθεί» ακόμα (και τι σημαίνει «λυμένο»)
-```
-Evidence: Wrong verb form.
-
-OLD:
-```
-(ασθενής έννοια) όταν γνωρίζουμε, με τέλειο παιχνίδι, αν το <strong data-end="3138" data-start="3100">πρώτο χέρι κερδίζει/χάνει/ισοπαλεί</strong>
-```
-NEW:
-```
-(με την ασθενή έννοια) όταν ξέρουμε αν το <strong>πρώτο χέρι κερδίζει, χάνει ή φέρνει ισοπαλία</strong> με τέλειο παιχνίδι, και έχουμε και τη στρατηγική που το πετυχαίνει από την αρχική θέση
-```
-Evidence: Knowing only the value is «ultra-weakly solved»; weakly solved needs a strategy from the start position (Schaeffer et al. 2007; https://en.wikipedia.org/w/index.php?title=Chinook_(computer_program)&action=raw : link «Solved game#Weak-solves»).
-
-OLD:
-```
-πέρα από τις αδρές ανθρώπινες δυνατότητες
-```
-NEW:
-```
-πέρα από τις ανθρώπινες δυνατότητες
-```
-Evidence: Wording.
-
-OLD:
-```
-μέχρι την <strong data-end="3952" data-start="3941">αήττητη</strong>
-```
-NEW:
-```
-μέχρι τη <strong>λυμένη</strong>
-```
-Evidence: Checkers is a draw, not «unbeatable».
-
-OLD:
-```
-alt="Από την Τρίλιζα στη Ντάμα: Όταν οι Υπολογιστές Νικούν τη Λογική"
-```
-NEW:
-```
-alt="Πιόνια σκακιού πάνω σε ύφασμα με ασπρόμαυρα τετράγωνα"
-```
-Evidence: Alt text.
-
-OLD:
-```
-alt="Υπολογιστές και «εξαντλητικές» αποδείξεις στα μαθηματικά"
-```
-NEW:
-```
-alt="Άνδρας μπροστά σε οθόνη με σκακιέρα"
-```
-Evidence: Alt text.
-
-## TITLE 0: Lagrange και Φρειδερίκος ο Μέγας: Η πρόσκληση στο Βερολίνο το 1766
-
-## TITLE 20: Πείραμα εμπιστοσύνης της Joyce Berg: Πόσοι από τους 32 παίκτες έστειλαν χρήματα;
-
-## IMG 7: remove (done by an edit); AI blackboard with a false chain of equalities «Σ k(k+1) = √(k²+k + ·√) … = n(n+1)(n+2)/3».
-
-## IMG 9: remove (done by an edit); AI picture with f = S + Δ·T for n variables (true only for n = 2), Δ as a sum, a non-symmetric «symmetric invariant».
-
-## IMG 13: remove all three (done by the edit): a 320×32 banner «Eisatopon Math Editorial» and two AI group portraits with invented faces presented as U.S. presidents (the second has a man who looks like Einstein). Replaced by an SVG drawing of Garfield's trapezium.
-
-## IMG 21: replaced by an edit (garbled words «TRULE», «IIUNAGER»).
-
-## IMG 6: keep, decorative; the little diagram has an uneven y-axis and the pair (4, 1) means nothing. A picture showing 47 cm against 50 cm would be better.
-
-## IMG 23: keep, decorative; both pictures show chess, not checkers (the first is AI-made: chess pawns on a cloth).
-
-## IMG 11: keep, decorative AI picture without scale or names.
-
-## UNVERIFIED
-- 0: Frederick's French sentence «Il est nécessaire que le plus grand géomètre d'Europe…» as an exact quotation: the biographies give only its content. Irrelevant if the post is deleted.
-- 21: mean amount returned is $4.56 (GSU handbook) or $4.66 (Stanford slides); the original paper is behind a paywall. The text says only «λίγο λιγότερα από όσα είχαν σταλεί».
-- 4: no source states that Eiffel or Koechlin never thought of bones; the text says that no documented proof exists (searches: Eiffel/Koechlin + femur, von Meyer, Culmann, Vincent).
-
-- 1: the page numbers «σ. 586–589» of the Monopoly paper could not be read in the OCR of the scan; volume, number and year are confirmed.
-- 21: when ar1#20 is deleted, its picture file must stay in the Blogger album (it does by default).
-
-## NOTES
-- Order: apply the edits before the automatic unwrapping of the google.com/search links (in 23 one OLD block contains such a link).
-- 16, 21: dollar signs in running text were read as MathJax delimiters by the theme; all amounts are now «δολάρια». Other posts with «$» prices need the same check.
-- 8, 14: the button «Ελληνικά» was broken (setLang('el') against a test for 'gr'); after a click both versions disappeared. Corrected; tested in Chromium. Other posts of the same period may have the same fault: search for `setLang('el')` together with `lang === 'gr'`.
-- 11: the post loaded a second MathJax; removed, the theme's MathJax does the job.
-- 13: the English YouTube audio (EisatoponAI) was probably made from the old text and may repeat its errors (Grant, Garfield «sitting president»). The link is kept; the owner may prefer to remove it.
-- 15: all statistics were invented or unsourced and are replaced by averages computed from 5,829 box scores (ar1A_nba.py). EuroLeague figures dropped.
-- 16: Mega Millions changed in April 2025 ($5, 24 Mega Balls); if the format changes again the numbers must be recomputed (ar1A_calc.py).
-- 2: political satire, no mathematics; opinion left as it is, only captions with source and date added.
-- 6–10, 12, 14: bilingual posts, both versions corrected alike.
-- Neighbours that are NOT duplicates: 17 (gambler's ruin), 18 (Martingale), 3284270242629313658 (gambler's fallacy); 12, 424949162418134262 and 4546277956435012877 (three different angles on Wiener); 13 and the three Garfield posts (proof only).
-
-## TITLE 1: Στρατηγική στη Monopoly: Ποια ακίνητα συμφέρει να αγοράζετε;
-
-## TITLE 2: Γροιλανδία σαν οικόπεδο της Monopoly: Η εικόνα AI του Τραμπ και η ματιά της Ευρώπης
-
-## TITLE 3: Ο Πύργος της Βαβέλ και τα κοινωνικά δίκτυα: Πολλές φωνές, λίγη κατανόηση
-
-## TITLE 4: Εμπνεύστηκε ο Πύργος του Άιφελ από τα οστά μας; Η ιστορία της γραφικής στατικής
-
-## TITLE 5: Κεκλιμένος Πύργος της Πίζας: Γιατί έγειρε και πώς σταθεροποιήθηκε στις 3,97 μοίρες
-
-## TITLE 6: Ποσοστό σφάλματος: Τύπος και παράδειγμα με μέτρηση 47 cm αντί για 50 cm
-
-## TITLE 7: Μέθοδος απροσδιόριστων συντελεστών: Το άθροισμα 1·2 + 2·3 + … + n(n+1)
-
-## TITLE 8: Φαινόμενο Runge: Γιατί τα πολλά ισαπέχοντα σημεία χαλούν την πολυωνυμική παρεμβολή
-
-## TITLE 9: Κάθε πολυώνυμο με συμμετρικούς συντελεστές: Αναλλοίωτα, συναναλλοίωτα και Vandermonde
-
-## TITLE 10: Γενίκευση και αφαίρεση στα μαθηματικά: Από το 1 + 3 = 4 στον τύπο 4n
-
-## TITLE 11: Κανόνας Titius–Bode: Η ακολουθία 0, 3, 6, 12, 24 και οι αποστάσεις των πλανητών
-
-## TITLE 12: Norbert Wiener: Κυβερνητική, κίνηση Brown και το «λουκάνικο του Wiener»
-
-## TITLE 13: Πρόεδροι των ΗΠΑ και μαθηματικά: Garfield, Jefferson, Grant και Washington
-
-## TITLE 14: Νίκη στο τένις με λιγότερους πόντους από τον αντίπαλο και το παράδοξο του Simpson
-
-## TITLE 15: Ποια στατιστικά κρίνουν έναν αγώνα μπάσκετ; Νικητές και ηττημένοι σε 5.829 αγώνες NBA
-
-## TITLE 16: Πιθανότητα να κερδίσεις το Mega Millions: Τζάκποτ, κεραυνός και αναμενόμενη απώλεια
-
-## TITLE 17: Η καταστροφή του τζογαδόρου: Πόσο πιθανό είναι να διπλασιάσεις τα χρήματά σου στη ρουλέτα;
-
-## TITLE 18: Σύστημα Martingale: Γιατί ο διπλασιασμός του πονταρίσματος δεν νικά το καζίνο
-
-## TITLE 19: Πείραμα του Asch: Πόσοι συμφωνούν με μια φανερά λάθος απάντηση της ομάδας;
-
-## TITLE 21: Παιχνίδι εμπιστοσύνης (Berg, Dickhaut, McCabe): Πόσα από τα 10 δολάρια στέλνεις;
-
-## TITLE 22: Δείπνο σε εστιατόριο: Πρόβλημα σακιδίου, λογιστική καμπύλη και μοίρασμα του λογαριασμού
-
-## TITLE 23: Γιατί η ντάμα έχει λυθεί και το σκάκι όχι; Αποδείξεις με υπολογιστή και εικασία του Kepler
+\begin{aligned}&123456,\quad1234567,\\&12345678,\quad123456789,\ldots\end{aligned}
+```
+Evidence: σπάσιμο γραμμής για οθόνη 390 px
+
+## TITLE 0: Γιατί το 1/√2 ισούται με άπειρη σειρά με δυνάμεις του π/4;
+## TITLE 1: Τα πρώτα 685 δεκαδικά ψηφία του άρρητου αριθμού e = 2,71828…
+## TITLE 2: Η κλασική απόδειξη ότι η √2 είναι άρρητη με άρτιους αριθμούς
+## TITLE 3: Σπείρα τετραγωνικών ριζών από το 1 ως το √17 με ομόκεντρους κύκλους
+## TITLE 4: Γιατί ο √2 είναι άρρητος; Απόδειξη με ανθυφαίρεση σε ορθογώνιο τρίγωνο
+## TITLE 5: Γιατί ο √2 είναι άρρητος; Απόδειξη με πίνακες, ιδιοτιμές και κλάσματα
+## TITLE 6: Γιατί ο √2 είναι άρρητος; Απόδειξη με διαδοχικά μικρότερα τετράγωνα
+## TITLE 7: Η γεωμετρική απόδειξη του Tennenbaum ότι ο √2 είναι άρρητος
+## TITLE 8: Η σπείρα του Θεόδωρου με χρωματιστά ορθογώνια τρίγωνα ως το √17
+## TITLE 9: Η √2 είναι άρρητη: Βίντεο απόδειξης με αφορμή την Taylor Swift
+## TITLE 10: Σύντομη απόδειξη ότι √2 ∉ ℚ με τον μικρότερο φυσικό αριθμό
+## TITLE 11: Η απόδειξη του Apostol για την αρρητότητα της √2 με δύο τόξα κύκλου
+## TITLE 12: Γιατί 1/(√2 − 1) = √2 + 1; Ρητοποίηση με συζυγή παράσταση
+## TITLE 13: Απόδειξη ότι ο αριθμός e είναι άρρητος με τη σειρά των 1/n!
+## TITLE 14: Θεώρημα τριών τετραγώνων: Γιατί το √7 λείπει από το πλέγμα κύβων
+## TITLE 15: Γιατί η √2 είναι άρρητη; Απόδειξη με άτοπο και άρτιους αριθμούς
+## TITLE 16: Γιατί η √2 είναι άρρητη; Απόδειξη με πρώτους παράγοντες
+## TITLE 17: Γιατί ο √2 είναι άρρητος; Απόδειξη με άπειρη κάθοδο σε τετράγωνο
+## TITLE 18: Πόσες ημέρες έχει το έτος και πόσο σφάλμα κάνει το Γρηγοριανό ημερολόγιο;
+## TITLE 19: Μικρό θεώρημα του Fermat: Η επιστολή του 1640 και οι αριθμοί Carmichael
+## TITLE 20: Γιατί οι ρητοί αριθμοί δεν γεμίζουν την ευθεία; Η ανακάλυψη του √2
+## TITLE 21: Γιατί η √3 είναι άρρητος αριθμός; Απόδειξη με άτοπο βήμα προς βήμα
+## TITLE 22: Τα δόντια του καρχαρία: Κατασκευή τετραγωνικών ριζών με κύκλους
+## TITLE 23: Δέκα αποδείξεις ότι ο √2 είναι άρρητος: Άρθρο της Μαθηματικής Επιθεώρησης
+## TITLE 24: Σπείρα του Θεόδωρου: Κατασκευή των ριζών και γιατί σταμάτησε στο √17
+## TITLE 25: Η √2 είναι άρρητη: Απόδειξη με διαφορά τετραγώνων
+## TITLE 26: Η √2 είναι άρρητη: Απόδειξη με το θεώρημα ρητών ριζών
+## TITLE 27: Η √2 είναι άρρητη: Απόδειξη με τον ελάχιστο ακέραιο
+## TITLE 28: Πώς βρίσκουμε τα √2, √3 και √5 με δύο ίσους κύκλους σε πλέγμα;
+## TITLE 29: Τετραγωνικές ρίζες από το √1 ως το √6 σε δύο διπλανούς κύβους
+## TITLE 30: Οι άρρητοι αριθμοί στα σχολικά βιβλία Β΄ Γυμνασίου και Α΄ Λυκείου: Έρευνα
+## TITLE 31: Άπειρες σειρές και άπειρα γινόμενα που δίνουν τη √2 και το 1/√2
+## TITLE 32: Είναι η ρίζα τάξης √2 του 2 ίση με τη δύναμη √2^√2; Έλεγχος με εκθέτες
+## TITLE 33: Γεωμετρική απόδειξη του Tom Apostol ότι ο √2 είναι άρρητος αριθμός
+## TITLE 34: Μπορούμε να κατασκευάσουμε το √7; Τι ισχύει με τους κύβους και τι όχι
+## TITLE 35: Ο αριθμός e είναι άρρητος: Σύντομη απόδειξη με το φράγμα 11/12
+## TITLE 36: Πώς προσεγγίζουμε άρρητους αριθμούς με κλάσματα; Το π, το 22/7 και το 355/113
+## TITLE 37: Τα πρώτα 638 δεκαδικά ψηφία της τετραγωνικής ρίζας του 2
+## TITLE 38: Τετραγωνικές ρίζες ως μήκη σε τρεις κύβους: Από το √1 ως το √11
+## TITLE 39: Η √5 ως άπειρη παράσταση με το 1/5 και διαδοχικά τετράγωνα
+## TITLE 40: Ποιος υπολόγισε το συν(2π/17) μόνο με τετραγωνικές ρίζες;
+## TITLE 41: Κύβος που γυρίζει πάνω σε κορυφή: Τα μήκη √2, √3, √(2/3) και 1/√3
+## TITLE 42: Γιατί το √7 χρειάζεται τέταρτη διάσταση; Πυθαγόρειο θεώρημα σε κύβους
+## TITLE 43: Η απόδειξη του Estermann ότι ο √2 είναι άρρητος χωρίς άρτιους και περιττούς
+## TITLE 44: Κατασκευή της √15 με κανόνα και διαβήτη από τέσσερις ίσους κύκλους
+## TITLE 45: Σταθερά του Liouville: Ο αριθμός 0,110001… και οι υπερβατικοί αριθμοί
+## TITLE 46: Τύπος του Binet: Απόδειξη και υπολογισμός αριθμών Fibonacci με στρογγυλοποίηση
+## TITLE 47: Ψευδορητοί αριθμοί: Άρρητες ρίζες με μεγάλες ομάδες ίδιων ψηφίων
 
 ## DESC
-- 0: Το 1766, μετά την αναχώρηση του Euler, ο Φρειδερίκος ο Μέγας προσκαλεί τον Lagrange στο Βερολίνο, όπου εκείνος θα μείνει περίπου 20 χρόνια.
-- 1: Προσομοίωση του 1983 συγκρίνει τέσσερις στρατηγικές αγοράς στη Monopoly και κατατάσσει τα ακίνητα με βάση επισκέψεις, ενοίκιο και τιμή.
-- 2: Σατιρικό σχόλιο για την εικόνα τεχνητής νοημοσύνης με την αμερικανική σημαία στη Γροιλανδία, που ανέβασε ο πρόεδρος Τραμπ τον Ιανουάριο του 2026.
-- 3: Ένα σύντομο κείμενο που παραλληλίζει τα κοινωνικά δίκτυα με τον Πύργο της Βαβέλ, με αφορμή τον πίνακα του Μπρέγκελ.
-- 4: Τι είναι τεκμηριωμένο στη σύνδεση του Πύργου του Άιφελ με τα οστά: ο Culmann, ο von Meyer, ο Koechlin και η γραφική στατική.
-- 5: Η ιστορία του Πύργου της Πίζας από το 1173 ως τη σταθεροποίηση του 1993–2001, που μείωσε την κλίση από 5,5 σε 3,97 μοίρες.
-- 6: Τι είναι το ποσοστό σφάλματος, γιατί λέει περισσότερα από το απόλυτο σφάλμα και πώς υπολογίζεται, με ένα παράδειγμα μήκους.
-- 7: Πώς βρίσκουμε κλειστό τύπο για το άθροισμα των k(k+1) με άγνωστους συντελεστές, και δύο ασκήσεις με κύβους και τετράγωνα.
-- 8: Γιατί η παρεμβολή σε ισαπέχοντα σημεία ταλαντώνεται στα άκρα και πώς τα σημεία Chebyshev διορθώνουν το πρόβλημα.
-- 9: Από τη διάσπαση σε συμμετρικό και αντισυμμετρικό μέρος ως τη βάση n! πολυωνύμων από τις παραγώγους της ορίζουσας Vandermonde.
-- 10: Πώς περνάμε από παραδείγματα, όπως 1 + 3 + 5 = 3², σε γενικό κανόνα με απόδειξη και ξανά πίσω στο συγκεκριμένο.
-- 11: Ο εμπειρικός κανόνας των Titius και Bode, πίνακας σύγκρισης με τις πραγματικές αποστάσεις και η αποτυχία του στον Ποσειδώνα.
-- 12: Ο θεμελιωτής της κυβερνητικής, ένα ανέκδοτο με τον Littlewood που ο ίδιος διέψευσε, και το Wiener sausage της κίνησης Brown.
-- 13: Ποιοι πρόεδροι των ΗΠΑ είχαν σχέση με τα μαθηματικά, και η απόδειξη του Πυθαγορείου θεωρήματος του Garfield με ένα τραπέζιο.
-- 14: Πώς κερδίζεται αγώνας τένις με το 35% περίπου των πόντων και πώς τα ποσοστά του σερβίς αντιστρέφονται στο σύνολο.
-- 15: Ευστοχία, ριμπάουντ, λάθη, ασίστ και πόντοι ανά 100 κατοχές: οι μέσοι όροι νικητών και ηττημένων σε πέντε σεζόν του NBA.
-- 16: Οι πιθανότητες του Mega Millions με τους κανόνες του 2025, η αναμενόμενη απόδοση ανά δολάριο και η σύγκριση με μια αποταμίευση.
-- 17: Τι λέει το πρόβλημα της καταστροφής του τζογαδόρου, ο τύπος της πιθανότητας και ένα παράδειγμα με το κόκκινο της ρουλέτας.
-- 18: Πώς λειτουργεί το σύστημα Martingale, γιατί η αναμενόμενη αξία του δεν γίνεται ποτέ θετική στο καζίνο και τι λέει το κριτήριο Kelly.
-- 19: Το πείραμα συμμόρφωσης του Solomon Asch από το 1951, με τα ποσοστά όσων ακολούθησαν τη λάθος απάντηση της ομάδας.
-- 20: Το πείραμα εμπιστοσύνης της Joyce Berg με δύο παίκτες, 10 δολάρια και ένα ποσό που τριπλασιάζεται όταν αλλάζει χέρια.
-- 21: Το παιχνίδι εμπιστοσύνης του 1995: τι προβλέπει η θεωρία, τι έκαναν οι 32 αποστολείς και τι επέστρεψαν οι παραλήπτες.
-- 22: Ένα δείπνο σε πέντε φάσεις ως μοντέλο: σακίδιο 0-1, λογιστική καμπύλη, κορεσμός, δίλημμα του λογαριασμού και RevPASH.
-- 23: Τι σημαίνει ότι η ντάμα λύθηκε το 2007, γιατί το σκάκι δεν έχει λυθεί και πώς αποδείχθηκε με υπολογιστή η εικασία του Kepler.
+- 0: Η σειρά Taylor του συνημιτόνου για x = π/4 δίνει το 1/√2 ως άπειρο άθροισμα· δείτε τον τύπο και από πού προκύπτει.
+- 1: Ο κατάλογος με τα πρώτα 686 ψηφία του αριθμού e, δηλαδή το 2 και 685 δεκαδικά, χωρισμένα σε πεντάδες.
+- 2: Η κλασική απόδειξη με άτοπο ότι η √2 δεν γράφεται ως κλάσμα δύο ακεραίων χωρίς κοινούς παράγοντες.
+- 3: Σχήμα με διαδοχικά ορθογώνια τρίγωνα και ομόκεντρους κύκλους που δίνει τις τετραγωνικές ρίζες ως το √17.
+- 4: Οι διαδοχικές αφαιρέσεις σε ορθογώνιο ισοσκελές τρίγωνο δεν τελειώνουν ποτέ, άρα η υποτείνουσα και η πλευρά είναι ασύμμετρες.
+- 5: Τα κλάσματα 1/1, 3/2, 7/5, 17/12 πλησιάζουν τον √2· με πίνακες και ιδιοτιμές φτάνουμε στην αρρητότητά του.
+- 6: Αν διαγώνιος και πλευρά τετραγώνου είχαν κοινή μονάδα, θα φτιάχναμε όλο και μικρότερα τετράγωνα με την ίδια μονάδα, άτοπο.
+- 7: Ένα τετράγωνο πλευράς a και δύο πλευράς b αρκούν για να δείξουμε με σχήμα ότι ο √2 δεν είναι ρητός αριθμός.
+- 8: Η σπείρα του Θεόδωρου σε έγχρωμο σχήμα με δεκαέξι ορθογώνια τρίγωνα και υποτείνουσες ως το √17.
+- 9: Βίντεο του καναλιού Mr. Schuler στο YouTube για την αρρητότητα της √2, με αφορμή την Taylor Swift.
+- 10: Χειρόγραφη απόδειξη λίγων γραμμών ότι η √2 δεν είναι ρητή, με τον μικρότερο φυσικό k για τον οποίο ο k√2 είναι φυσικός.
+- 11: Με δύο τόξα σε ορθογώνιο ισοσκελές τρίγωνο προκύπτει μικρότερο ακέραιο τρίγωνο, άρα η √2 είναι άρρητη.
+- 12: Πολλαπλασιάζοντας με τη συζυγή παράσταση βλέπουμε γιατί ο αντίστροφος του √2 − 1 είναι ο √2 + 1.
+- 13: Αναλυτική απόδειξη με άτοπο ότι ο e δεν είναι ρητός: πολλαπλασιάζουμε τη σειρά με q! και φράσσουμε το υπόλοιπο.
+- 14: Σε πλέγμα μοναδιαίων κύβων εμφανίζονται πολλές τετραγωνικές ρίζες, όχι όμως το √7· η εξήγηση με το θεώρημα τριών τετραγώνων.
+- 15: Αν η √2 ήταν ανάγωγο κλάσμα μ/ν, τότε και ο μ και ο ν θα ήταν άρτιοι· η κλασική απόδειξη με άτοπο.
+- 16: Στην ισότητα μ² = 2ν² ο εκθέτης του 2 θα έπρεπε να είναι άρτιος και περιττός μαζί· απόδειξη με πρώτους παράγοντες.
+- 17: Από πλευρά και διαγώνιο τετραγώνου φτιάχνουμε όλο και μικρότερα μήκη με τον ίδιο λόγο και καταλήγουμε σε άτοπο.
+- 18: Το έτος δεν έχει ακέραιο πλήθος ημερών· πόσο κοντά φτάνει το μέσο Γρηγοριανό έτος των 365,2425 ημερών.
+- 19: Στις 18 Οκτωβρίου 1640 ο Fermat έγραψε στον Frenicle το μικρό θεώρημα· τι δείχνουν το κριτήριο του Korselt και ο 561.
+- 20: Οι ρητοί βρίσκονται παντού πυκνά, αλλά η διαγώνιος του μοναδιαίου τετραγώνου δείχνει ότι δεν καλύπτουν την ευθεία.
+- 21: Απόδειξη με άτοπο ότι η √3 δεν είναι λόγος δύο ακεραίων, με χρήση της διαιρετότητας με το 3.
+- 22: Κύκλοι με κέντρα εναλλάξ τα (0,0) και (0,1) τέμνουν δύο παράλληλες ευθείες στις διαδοχικές τετραγωνικές ρίζες.
+- 23: Άρθρο του Χρήστου Δ. Στατερά (τεύχος 63, 2005) με δέκα αποδείξεις ότι ο √2 είναι άρρητος και ιστορική εισαγωγή.
+- 24: Πώς χτίζονται οι ρίζες √2, √3, √4 και οι επόμενες με ορθογώνια τρίγωνα και τι ξέρουμε για τον Θεόδωρο τον Κυρηναίο.
+- 25: Γράφουμε ν² = (μ + ν)(μ − ν) και με έναν πρώτο διαιρέτη του ν καταλήγουμε σε άτοπο για την √2.
+- 26: Οι μόνες πιθανές ρητές ρίζες του x² − 2 είναι οι ±1 και ±2· ο έλεγχός τους αποδεικνύει ότι η √2 είναι άρρητη.
+- 27: Αν υπήρχε ελάχιστος θετικός ακέραιος q με q√2 ακέραιο, θα βρίσκαμε μικρότερο· απόδειξη ότι η √2 είναι άρρητη.
+- 28: Δύο κύκλοι ακτίνας 1 σε πλέγμα δίνουν τα μήκη √1, √2, √3, √4 και √5· από πού βγαίνει το καθένα.
+- 29: Δύο κύβοι ακμής 1 δίπλα δίπλα δίνουν ως αποστάσεις κορυφών τις τετραγωνικές ρίζες από το √1 ως το √6.
+- 30: Έρευνα του Θωμά Καραλιά για τον τρόπο που παρουσιάζονται οι άρρητοι αριθμοί στα ελληνικά σχολικά βιβλία Μαθηματικών.
+- 31: Δύο άπειρες σειρές και δύο άπειρα γινόμενα για τη √2 και το 1/√2, με εξήγηση από πού προκύπτει το καθένα.
+- 32: Μια ισότητα με άρρητη τάξη ρίζας και άρρητο εκθέτη: ελέγχουμε αν ισχύει γράφοντας και τα δύο μέλη ως δυνάμεις του 2.
+- 33: Από ένα ορθογώνιο ισοσκελές τρίγωνο με ακέραιες πλευρές προκύπτει πάντα μικρότερο· η απόδειξη του Apostol με σχήμα.
+- 34: Το √7 κατασκευάζεται με ορθογώνιο τρίγωνο πλευρών 2 και √3, αλλά δεν εμφανίζεται ως απόσταση κορυφών σε πλέγμα κύβων.
+- 35: Αν ο e ήταν κλάσμα m/n, θα υπήρχε θετικός ακέραιος μικρότερος από 1· η απόδειξη με όρια και γεωμετρική σειρά.
+- 36: Τι σημαίνει να προσεγγίζουμε έναν άρρητο με κλάσμα και πόσο κοντά στο π βρίσκονται τα 22/7 και 355/113.
+- 37: Ο κατάλογος με τα πρώτα 638 δεκαδικά ψηφία του √2, που δεν τελειώνουν και δεν γίνονται ποτέ περιοδικά.
+- 38: Κινούμενη εικόνα με τρεις μοναδιαίους κύβους: ποιες τετραγωνικές ρίζες εμφανίζονται ως μήκη και γιατί λείπει το √7.
+- 39: Ένας τύπος για τη √5 με το 1/5 μέσα σε άπειρα τετράγωνα και η απόδειξή του με μια δευτεροβάθμια εξίσωση.
+- 40: Ο ακριβής τύπος του συν(2π/17) με τετραγωνικές ρίζες και το ερώτημα ποιος μεγάλος μαθηματικός τον βρήκε.
+- 41: Κινούμενη εικόνα κύβου που ισορροπεί σε κορυφή, με εξήγηση για τα μήκη √2, √3, √(2/3) και 1/√3.
+- 42: Οι αποστάσεις σε ενωμένους κύβους δίνουν √2, √3, √5, √6, όχι όμως √7· τι αλλάζει στις τέσσερις διαστάσεις.
+- 43: Η απόδειξη που δημοσίευσε ο Theodor Estermann το 1975 συγκρίνει παρονομαστές αντί για άρτιους και περιττούς.
+- 44: Τέσσερις κύκλοι ακτίνας 1 και δύο μεγαλύτερα τόξα δίνουν τμήμα μήκους √15· η κατασκευή βήμα προς βήμα.
+- 45: Μονάδες στις θέσεις 1!, 2!, 3!, 4! και παντού αλλού μηδέν: γιατί ο αριθμός του Liouville είναι υπερβατικός.
+- 46: Ο τύπος του Binet δίνει κάθε αριθμό Fibonacci χωρίς τους προηγούμενους· απόδειξη, στρογγυλοποίηση και παραδείγματα.
+- 47: Η αναδρομή f(n) = 10f(n−1) + n δίνει ρίζες που μοιάζουν περιοδικές αλλά είναι άρρητες· παραδείγματα και άσκηση με λύση.
+
+## DUP 2 — 2480816406284006035, 6996759440538164721, ίδια κλασική απόδειξη με άρτιους, μόνο σε αγγλική εικόνα
+## DUP 3 — 855727243762185268, 7143856856538956145, ίδια σπείρα τετραγωνικών ριζών ως το √17, μόνο εικόνα χωρίς κείμενο
+## DUP 8 — 428801487276468996, 7143856856538956145, ίδια εικόνα «Spiral of Theodorus» και μόνο σύνδεσμος Wikipedia
+## DUP 10 — 8412384326933713431, 3993813953230988913, ίδια απόδειξη με τον ελάχιστο ακέραιο, μόνο σε χειρόγραφη αγγλική εικόνα
+## DUP 11 — 7217165187883890643, 6512869553665078085, ίδια απόδειξη του Apostol με το ίδιο σχήμα, στα αγγλικά από Wikipedia· οι υπολογισμοί μπήκαν στην 33
+## DUP 14 — 598428531935561632, 2766751813451768459, ίδιο πλέγμα κύβων και ίδια εξήγηση με το θεώρημα τριών τετραγώνων
+## DUP 29 — 6104970624032043205, 6812953140538190292, ίδιο σχήμα δύο κύβων με √1 ως √6, μία πρόταση
+## DUP (εκτός παρτίδας, η 32 μένει) — 3457553561159516048, 2612649258227138660, ίδια ισότητα √2-οστής ρίζας, χωρίς λύση· η 32 έχει τώρα λύση
+
+## IMG 7 — η εικόνα του miro.medium.com επιστρέφει 403 στον έλεγχο (δεν την είδα)· αντικαταστάθηκε με ακριβές inline SVG του σχήματος Tennenbaum
+## IMG 45 — οι μονάδες στην εικόνα δεν βρίσκονται στις θέσεις 1!, 2!, 4!· διακοσμητική, μένει με διευκρίνιση στο κείμενο
+## IMG 36 — ο e γράφεται 2,718281822 στην εικόνα· μένει με διόρθωση στο κείμενο
+
+## NOTES
+- 9: το βίντεο δεν το είδα· περιγράφονται μόνο τίτλος, κανάλι και εξώφυλλο.
+- 11_1, 11_2, 20_1: οι σύνδεσμοι Wikimedia έδωσαν 429 στον έλεγχο, δεν θεωρούνται νεκροί. Το σχήμα YBC 7289 της 20 δεν το είδα· περιγραφή, δημιουργός και χρονολογία συμφωνούν με τη σελίδα του αρχείου στο Commons.
+- 19: το θέμα είναι θεωρία αριθμών, όχι άρρητοι· οι ετικέτες «Άρρητοι αριθμοί» και «Υπερβατικοί αριθμοί» δεν ταιριάζουν. Το παράθεμα του Carmichael (1912) και η εργασία του Chernick (1939) δεν επαληθεύτηκαν σε πηγή.
+- 30: το PDF της διπλωματικής έδωσε 403· δεν το άνοιξα και δεν άλλαξα το κείμενο.
+- 36: ο ισχυρισμός για τα ψηφία του π που χρησιμοποιεί η NASA δεν επαληθεύτηκε σε πηγή.
+- 3240123797706877488 (εκτός παρτίδας): στην εικόνα ο τύπος του συν(2π/17) φαίνεται λάθος, λείπει το μεγάλο ριζικό· ο σωστός είναι στην 40.
