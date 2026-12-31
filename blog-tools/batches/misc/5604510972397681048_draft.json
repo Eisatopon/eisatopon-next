@@ -1,0 +1,31 @@
+{
+ "kind": "blogger#post",
+ "id": "5604510972397681048",
+ "status": "LIVE",
+ "blog": {
+  "id": "7136655045781905113"
+ },
+ "published": "2024-03-22T08:14:00+03:00",
+ "updated": "2026-11-26T11:05:17+03:00",
+ "url": "https://www.eisatopon.gr/2024/03/blog-post_995.html",
+ "selfLink": "https://www.googleapis.com/blogger/v3/blogs/7136655045781905113/posts/5604510972397681048",
+ "title": "📘 Αν",
+ "content": "<article style=\"color:#263238;font-family:Arial,sans-serif;font-size:17px;line-height:1.8;margin:0 auto;max-width:930px;\">\n<div style=\"text-align: justify;\">Αν ο Άλμπερτ. Αϊνστάιν είχε πρόσβαση στη σημερινή τεχνολογία, σε ποιον τομέα πιστεύετε ότι θα έκανε ανακαλύψεις;</div><div class=\"separator\" style=\"clear: both; text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVuEey99Q1DCcipg_GI-tml_bNi49SgFCxT_pLHlzCqw9rkE_qsq-xxc89rAOmFghdVDrKRBXCCfs3aly23iiZSmZdnlvPgqIoZCgxbpaW57FWbOAf0dzTrI6nndjoLowMH0ll7b5sKKKMamasKC0iiCTnEzKOpm3rIYxb2zRz9HgMerLqRb-LynuqefU/s680/GJNYdAjW8AAIMn0.jpeg\" style=\"margin-left: 1em; margin-right: 1em;\"><img style=\"display:block;margin-left:auto;margin-right:auto;height:auto;width:340px;max-width:100%;\" border=\"0\" data-original-height=\"680\" data-original-width=\"680\" src=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVuEey99Q1DCcipg_GI-tml_bNi49SgFCxT_pLHlzCqw9rkE_qsq-xxc89rAOmFghdVDrKRBXCCfs3aly23iiZSmZdnlvPgqIoZCgxbpaW57FWbOAf0dzTrI6nndjoLowMH0ll7b5sKKKMamasKC0iiCTnEzKOpm3rIYxb2zRz9HgMerLqRb-LynuqefU/s1600/GJNYdAjW8AAIMn0.jpeg\" alt=\"Αν\"/></a></div>\n</article>\n",
+ "author": {
+  "id": "05364191669604847034",
+  "displayName": "Sokratis Romanidis",
+  "url": "https://www.blogger.com/profile/05364191669604847034",
+  "image": {
+   "url": "//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9ePtdqRjJ8jZ4XhyphenhyphenMrs6adJjnEXoeLE69NsXQa3weihaAL8a3wVuV45_C5R9FZl3HV6sGkWy3o9uNudIYb6I3WgwTwxi9kLFVf4fYwReKejF_AGMdmsnLn_ySA3kE4GjX2k11Etydi8rT53B2YtnFBtLe1cb1CZrcqstjDCmtsPocNw/s35/image%20(8).jpg"
+  }
+ },
+ "replies": {
+  "totalItems": "0",
+  "selfLink": "https://www.googleapis.com/blogger/v3/blogs/7136655045781905113/posts/5604510972397681048/comments"
+ },
+ "labels": [
+  "Αϊνστάϊν"
+ ],
+ "readerComments": "ALLOW",
+ "etag": "\"dGltZXN0YW1wOiAxNzk1NjgwMzE3MTAyCm9mZnNldDogMTA4MDAwMDAK\""
+}
